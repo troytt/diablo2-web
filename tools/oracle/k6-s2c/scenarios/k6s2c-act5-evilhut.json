@@ -1,0 +1,84 @@
+{
+  "name": "k6s2c-act5-evilhut",
+  "description": "Act 5 Harrogath to Frigid Highlands waypoint traversal: takes Harrogath waypoint (#5) to Frigid Highlands (level 111) and teleports northwest across the plateau to encounter an Evil Hut monster unit (classId 0x210, S2C 0x98 EvilHut).",
+  "seed": 12345,
+  "save": "tests/fixtures/oracle/k6-s3/saves/k6s3-act5-shenk-anya-ancients-baal.d2s",
+  "difficulty": 0,
+  "frames": 270,
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "inputs": [
+    {
+      "frame": 8,
+      "c2s": "03ed13ae13",
+      "note": "step southeast toward Harrogath waypoint"
+    },
+    {
+      "frame": 40,
+      "c2s": "03ef13b913",
+      "note": "continue toward waypoint"
+    },
+    {
+      "frame": 72,
+      "c2s": "03f413c413",
+      "note": "approach Harrogath waypoint"
+    },
+    {
+      "frame": 104,
+      "c2s": "03f713ca13",
+      "note": "stand beside waypoint (#5)"
+    },
+    {
+      "frame": 136,
+      "c2s": "130200000005000000",
+      "note": "0x13 interact Harrogath waypoint (#5)"
+    },
+    {
+      "frame": 148,
+      "c2s": "49050000006f000000",
+      "note": "0x49 warp to Frigid Highlands (level 111)"
+    },
+    {
+      "frame": 154,
+      "c2s": "3c36000000ffffffff",
+      "note": "0x3C select Teleport (0x36)"
+    },
+    {
+      "frame": 160,
+      "c2s": "0cb40ee613",
+      "note": "teleport northwest hop 1"
+    },
+    {
+      "frame": 173,
+      "c2s": "0ca40ed613",
+      "note": "teleport northwest hop 2"
+    },
+    {
+      "frame": 186,
+      "c2s": "0c940ec613",
+      "note": "teleport northwest hop 3"
+    },
+    {
+      "frame": 199,
+      "c2s": "0c840eb613",
+      "note": "teleport northwest hop 4"
+    },
+    {
+      "frame": 212,
+      "c2s": "0c740ea613",
+      "note": "teleport northwest hop 5"
+    },
+    {
+      "frame": 225,
+      "c2s": "0c640e9613",
+      "note": "teleport northwest hop 6"
+    },
+    {
+      "frame": 238,
+      "c2s": "0c540e8613",
+      "note": "teleport northwest hop 7 (sync Evil Hut 0x210 -> S2C 0x98)"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "name": "k6s4-world-act12-drlg-eclipse",
+  "description": "Act 1 & Act 2 multi-zone waypoint tour exercising Jail/Crypts/Orifice DRLG builders, barrel cluster spawning, Ghostly champion mods, and Lost City Tainted Sun eclipse scheduling",
+  "seed": 12345,
+  "difficulty": 0,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-world-act12-drlg-eclipse.d2s",
+  "frames": 447,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 4,
+      "c2s": "030c161417",
+      "note": "run toward Act 1 waypoint"
+    },
+    {
+      "frame": 24,
+      "c2s": "0304160817"
+    },
+    {
+      "frame": 46,
+      "c2s": "0302160317"
+    },
+    {
+      "frame": 62,
+      "c2s": "13020000000f000000",
+      "note": "open Rogue Encampment waypoint"
+    },
+    {
+      "frame": 72,
+      "c2s": "490f00000003000000",
+      "note": "waypoint to level 3"
+    },
+    {
+      "frame": 76,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 98,
+      "c2s": "130200000014000000"
+    },
+    {
+      "frame": 106,
+      "c2s": "491400000005000000",
+      "note": "waypoint to level 5"
+    },
+    {
+      "frame": 132,
+      "c2s": "13020000001a000000"
+    },
+    {
+      "frame": 140,
+      "c2s": "491a00000006000000",
+      "note": "waypoint to level 6"
+    },
+    {
+      "frame": 166,
+      "c2s": "130200000029000000"
+    },
+    {
+      "frame": 174,
+      "c2s": "49290000001b000000",
+      "note": "waypoint to level 27"
+    },
+    {
+      "frame": 200,
+      "c2s": "13020000002f000000"
+    },
+    {
+      "frame": 208,
+      "c2s": "492f0000001d000000",
+      "note": "waypoint to level 29"
+    },
+    {
+      "frame": 234,
+      "c2s": "13020000005a000000"
+    },
+    {
+      "frame": 242,
+      "c2s": "495a00000020000000",
+      "note": "waypoint to level 32"
+    },
+    {
+      "frame": 268,
+      "c2s": "130200000081000000"
+    },
+    {
+      "frame": 276,
+      "c2s": "49810000002a000000",
+      "note": "waypoint to level 42"
+    },
+    {
+      "frame": 302,
+      "c2s": "130200000092000000"
+    },
+    {
+      "frame": 310,
+      "c2s": "499200000039000000",
+      "note": "waypoint to level 57"
+    },
+    {
+      "frame": 336,
+      "c2s": "130200000093000000"
+    },
+    {
+      "frame": 344,
+      "c2s": "49930000002b000000",
+      "note": "waypoint to level 43"
+    },
+    {
+      "frame": 370,
+      "c2s": "130200000099000000"
+    },
+    {
+      "frame": 378,
+      "c2s": "49990000002c000000",
+      "note": "waypoint to level 44"
+    },
+    {
+      "frame": 404,
+      "c2s": "1302000000a2000000"
+    },
+    {
+      "frame": 412,
+      "c2s": "49a200000034000000",
+      "note": "waypoint to level 52"
+    }
+  ]
+}

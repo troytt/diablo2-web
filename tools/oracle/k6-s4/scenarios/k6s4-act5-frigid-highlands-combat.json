@@ -1,0 +1,287 @@
+{
+  "name": "k6s4-act5-frigid-highlands-combat",
+  "description": "Act 5 Frigid Highlands Teleport + Nova sweep exercising Demon Imp mount/teleport AI, Putrid Defiler impregnation AI, Siege Beast skills, and D2Common unit path copy",
+  "seed": 12345,
+  "difficulty": 0,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-act5-frigid-highlands-combat.d2s",
+  "frames": 463,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 4,
+      "c2s": "030c161417"
+    },
+    {
+      "frame": 24,
+      "c2s": "0304160817"
+    },
+    {
+      "frame": 46,
+      "c2s": "0302160317"
+    },
+    {
+      "frame": 62,
+      "c2s": "13020000000f000000"
+    },
+    {
+      "frame": 72,
+      "c2s": "490f0000006f000000"
+    },
+    {
+      "frame": 76,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 82,
+      "c2s": "0cc60ef813"
+    },
+    {
+      "frame": 92,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 93,
+      "c2s": "0cc60ef813"
+    },
+    {
+      "frame": 102,
+      "c2s": "0cc60ef813"
+    },
+    {
+      "frame": 111,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 113,
+      "c2s": "0cb60ee813"
+    },
+    {
+      "frame": 123,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 124,
+      "c2s": "0cb60ee813"
+    },
+    {
+      "frame": 133,
+      "c2s": "0cb60ee813"
+    },
+    {
+      "frame": 142,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 144,
+      "c2s": "0cc60edd13"
+    },
+    {
+      "frame": 154,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 155,
+      "c2s": "0cc60edd13"
+    },
+    {
+      "frame": 164,
+      "c2s": "0cc60edd13"
+    },
+    {
+      "frame": 173,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 175,
+      "c2s": "0cb50edb13"
+    },
+    {
+      "frame": 185,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 186,
+      "c2s": "0cb50edb13"
+    },
+    {
+      "frame": 195,
+      "c2s": "0cb50edb13"
+    },
+    {
+      "frame": 204,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 206,
+      "c2s": "0caa0edc13"
+    },
+    {
+      "frame": 216,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 217,
+      "c2s": "0caa0edc13"
+    },
+    {
+      "frame": 226,
+      "c2s": "0caa0edc13"
+    },
+    {
+      "frame": 235,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 237,
+      "c2s": "0c9a0ee813"
+    },
+    {
+      "frame": 247,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 248,
+      "c2s": "0c9a0ee813"
+    },
+    {
+      "frame": 257,
+      "c2s": "0c9a0ee813"
+    },
+    {
+      "frame": 266,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 268,
+      "c2s": "0ca70ef513"
+    },
+    {
+      "frame": 278,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 279,
+      "c2s": "0ca70ef513"
+    },
+    {
+      "frame": 288,
+      "c2s": "0ca70ef513"
+    },
+    {
+      "frame": 297,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 299,
+      "c2s": "0c930ef313"
+    },
+    {
+      "frame": 309,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 310,
+      "c2s": "0c930ef313"
+    },
+    {
+      "frame": 319,
+      "c2s": "0c930ef313"
+    },
+    {
+      "frame": 328,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 330,
+      "c2s": "0c8e0edc13"
+    },
+    {
+      "frame": 340,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 341,
+      "c2s": "0c8e0edc13"
+    },
+    {
+      "frame": 350,
+      "c2s": "0c8e0edc13"
+    },
+    {
+      "frame": 359,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 361,
+      "c2s": "0c8c0ecc13"
+    },
+    {
+      "frame": 371,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 372,
+      "c2s": "0c8c0ecc13"
+    },
+    {
+      "frame": 381,
+      "c2s": "0c8c0ecc13"
+    },
+    {
+      "frame": 390,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 392,
+      "c2s": "0c8e0ec013"
+    },
+    {
+      "frame": 402,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 403,
+      "c2s": "0c8e0ec013"
+    },
+    {
+      "frame": 412,
+      "c2s": "0c8e0ec013"
+    },
+    {
+      "frame": 421,
+      "c2s": "3c36000000ffffffff"
+    }
+  ]
+}
