@@ -1,0 +1,2703 @@
+{
+  "schema_version": "depth-2030-ledger-v1",
+  "issue": "#2030",
+  "phase": "4B",
+  "base_commit_sha": "5925dcd4901fbef9a5324599991dd754de2a34ce",
+  "manifest_d2game_total": 3331,
+  "manifest_d2common_total": 1479,
+  "d2game_105_total": 105,
+  "d2common_16_total": 16,
+  "issue_2030_named_10_total": 10,
+  "deepened_count": 105,
+  "ge1000_total": 22,
+  "ge1000_deepened_count": 22,
+  "flagged_count": 0,
+  "issue_2030_closed_count": 10,
+  "global_all_fog_assert_count": 0,
+  "k6_vector_suite_count": 38,
+  "d2game_105": [
+    {
+      "va": "0x6FC2B9A0",
+      "name": "OBJRGN_AllocObjectControl_6FC2B9A0",
+      "size": 569,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w11"
+      ]
+    },
+    {
+      "va": "0x6FC2DE70",
+      "name": "SKILLS_SrvDo139_ChanneledHoseTick_6FC2DE70",
+      "size": 560,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC335E0",
+      "name": "ITEMS_AddStaffModSkillsByTier_6FC335E0",
+      "size": 517,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w11"
+      ]
+    },
+    {
+      "va": "0x6FC337F0",
+      "name": "ITEMS_ApplyLowQualityItemMods_6FC337F0",
+      "size": 569,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w11"
+      ]
+    },
+    {
+      "va": "0x6FC348A0",
+      "name": "ITEMS_RollAutoMagicAffixId_6FC348A0",
+      "size": 585,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC34BF0",
+      "name": "ITEMS_RollAndApplyCraftedItemAffixes_6FC34BF0",
+      "size": 810,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC34F20",
+      "name": "ITEMS_RollAndApplyTemperedOrRareItemAffixes_6FC34F20",
+      "size": 798,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC366D0",
+      "name": "AI_ThinkImpregnatedMonster_6FC366D0",
+      "size": 669,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC36E30",
+      "name": "AI_ThinkPatrolAndAttack_6FC36E30",
+      "size": 1137,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC373D0",
+      "name": "AI_ThinkPackIdlePatrol_6FC373D0",
+      "size": 726,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC38730",
+      "name": "AI_Thinker_PutridDefiler_6FC38730",
+      "size": 683,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC38A90",
+      "name": "AI_Thinker_MeleeRangedApproachStall_6FC38A90",
+      "size": 590,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC39E70",
+      "name": "AI_ThinkHomeLeashedCaster_6FC39E70",
+      "size": 1757,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC3A550",
+      "name": "AI_ThinkPutridDefiler_6FC3A550",
+      "size": 1170,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC3AF80",
+      "name": "AI_ThinkCurseCaster_6FC3AF80",
+      "size": 865,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC3B2F0",
+      "name": "AI_ThinkMinionCommandSkirmisher_6FC3B2F0",
+      "size": 1168,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC3C1E0",
+      "name": "AI_StepTurnAndCastSkill4_6FC3C1E0",
+      "size": 761,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC43E20",
+      "name": "MONUMOD_EventReviveOrCorpseCheck_6FC43E20",
+      "size": 518,
+      "subsystem": "Combat/SUnitDmg",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w11"
+      ]
+    },
+    {
+      "va": "0x6FC4C2D0",
+      "name": "GAME_CreateSinglePlayerOrTcpIpGame_6FC4C2D0",
+      "size": 670,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC4C570",
+      "name": "GAME_CreateMultiClientGame_6FC4C570",
+      "size": 691,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC4FA90",
+      "name": "OBJECTS_PopulateRoomEdgeObjects_6FC4FA90",
+      "size": 1066,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC4FEC0",
+      "name": "OBJECTS_PopulateGridObjectsInRect_6FC4FEC0",
+      "size": 642,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC50150",
+      "name": "OBJECTS_PopulateCrateClustersInRoom_6FC50150",
+      "size": 1709,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC50800",
+      "name": "OBJECTS_PopulateBarrelClustersInRoom_6FC50800",
+      "size": 1607,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC548A0",
+      "name": "QUESTS_AllocAndInitGameQuests_6FC548A0",
+      "size": 506,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC60070",
+      "name": "MISSILE_SrvDo_ScatterSubMissile_6FC60070",
+      "size": 514,
+      "subsystem": "Missiles",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC608D0",
+      "name": "MISSILES_SrvDo_StashGoldFountain_6FC608D0",
+      "size": 590,
+      "subsystem": "Missiles",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC61FB0",
+      "name": "SKILLS_AbsorbDamageByManaShield_6FC61FB0",
+      "size": 625,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC65850",
+      "name": "SKILLS_Event05_PeriodicAuraRandomMissileStrike_6FC65850",
+      "size": 672,
+      "subsystem": "Skills",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC671E0",
+      "name": "REGPOP_SpawnMonsterFormation_6FC671E0",
+      "size": 616,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC6AE90",
+      "name": "CLIENTS_BuildPlayerPortraitDescString_6FC6AE90",
+      "size": 528,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC6B7F0",
+      "name": "CLIENTS_RemoveClientFromGameAndFree_6FC6B7F0",
+      "size": 1228,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC6CE10",
+      "name": "SKILLS_SrvDo_LightningStrikeBounce_6FC6CE10",
+      "size": 551,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC6D040",
+      "name": "SKILLS_SrvDo_ChargedStrikeBolts_6FC6D040",
+      "size": 545,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix3"
+      ]
+    },
+    {
+      "va": "0x6FC6F090",
+      "name": "SKILLS_IronMaidenThornsReflectDamage_6FC6F090",
+      "size": 732,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC71340",
+      "name": "SKILLS_SrvDo_MonsterConvert_6FC71340",
+      "size": 509,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC74000",
+      "name": "PLAYERSAVE_WriteAndCommitRealmCharSave_6FC74000",
+      "size": 786,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC74810",
+      "name": "ITEMS_DeserializeAndPlaceItemListFromJMStream_6FC74810",
+      "size": 514,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 7,
+      "cases_now": 11,
+      "distinct_ok_base": 7,
+      "distinct_ok_now": 11,
+      "distinct_out_ok_base": 5,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-p2",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC7A310",
+      "name": "ACT5Q2_Callback02_MonsterKilled_6FC7A310",
+      "size": 543,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC7B9B0",
+      "name": "ACT5Q2_RescueBarbarianSoldierGroup_6FC7B9B0",
+      "size": 1014,
+      "subsystem": "Quests",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC7CD50",
+      "name": "ACT5Q3_Callback02_OnFrozenAnyaObjectActivate_6FC7CD50",
+      "size": 533,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC85760",
+      "name": "ACT1Q1_OnMonsterKilled_6FC85760",
+      "size": 560,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC85B40",
+      "name": "ACT1Q4_OperateInifussTree_6FC85B40",
+      "size": 509,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC85E90",
+      "name": "ACT1Q3_SpawnCairnStonePortalLightning_6FC85E90",
+      "size": 563,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC864F0",
+      "name": "ACT1Q4_Callback02_OnCairnStoneActivate_6FC864F0",
+      "size": 1136,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC8BF00",
+      "name": "OBJ_SpawnCompanionObjectsA2AndA0_6FC8BF00",
+      "size": 757,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC8C200",
+      "name": "OBJ_ShrineEffectPoisonPotionsAndClouds_6FC8C200",
+      "size": 888,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC8C580",
+      "name": "OBJ_ShrineEffectExplodingPotionsAndMissiles_6FC8C580",
+      "size": 888,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC8C900",
+      "name": "OBJ_ShrineEffectFireNovaAndHpDamage_6FC8C900",
+      "size": 768,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-fix4"
+      ]
+    },
+    {
+      "va": "0x6FC8F040",
+      "name": "OBJ_OperateChestAndSparkyChest_6FC8F040",
+      "size": 1193,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC90D90",
+      "name": "PLRTRADE_TryInitiatePlayerTrade_6FC90D90",
+      "size": 530,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC91330",
+      "name": "PLRTRADE_RemoveTradeItemToCursorAndResetAccept_6FC91330",
+      "size": 685,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 3,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC91B00",
+      "name": "PLRTRADE_MirrorItemToPartnerTradeGrid_6FC91B00",
+      "size": 780,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC91E10",
+      "name": "D2GAME_Sub_6FC91E10",
+      "size": 1016,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC93570",
+      "name": "D2GAME_Sub_6FC93570",
+      "size": 715,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 5,
+      "cases_now": 10,
+      "distinct_ok_base": 5,
+      "distinct_ok_now": 10,
+      "distinct_out_ok_base": 5,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FC93D90",
+      "name": "PLRTRADE_ExecutePlayerTradeSwap_6FC93D90",
+      "size": 1126,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC9C910",
+      "name": "AI_CardinalBeamTurret_6FC9C910",
+      "size": 503,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC9D910",
+      "name": "AI_PackBroadcastOrMeleeApproach_6FC9D910",
+      "size": 595,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC9DB70",
+      "name": "AI_SelfBuffOrSkillAndStrafe_6FC9DB70",
+      "size": 909,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FC9E640",
+      "name": "AI_AuraBuffAndLineOfSightSkillCaster_6FC9E640",
+      "size": 962,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC9F370",
+      "name": "AI_MeleeStrafeOrStepApproach_6FC9F370",
+      "size": 548,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC9F760",
+      "name": "AI_ComboMeleeAndDualSkill_6FC9F760",
+      "size": 566,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FC9FB30",
+      "name": "AI_ChargeRunOrTripleSkillMelee_6FC9FB30",
+      "size": 806,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA00C0",
+      "name": "AI_ThinkThreePhaseMeleeRetreat_6FCA00C0",
+      "size": 909,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA08A0",
+      "name": "AI_ThinkMultiStrikeComboMelee_6FCA08A0",
+      "size": 598,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA0F20",
+      "name": "MONAI_GloamPackLightningDanceThink_6FCA0F20",
+      "size": 3410,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 10,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 10,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 10,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA1C80",
+      "name": "MONAI_SandMaggotThink_6FCA1C80",
+      "size": 718,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA20D0",
+      "name": "AI_ThinkPackLeaderCommand1Melee_6FCA20D0",
+      "size": 858,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA2990",
+      "name": "AI_ThinkRegenBoostRetreatMelee_6FCA2990",
+      "size": 1317,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA2EC0",
+      "name": "AI_ThinkChargerRunOrAttack_6FCA2EC0",
+      "size": 623,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA3550",
+      "name": "AI_Skeleton",
+      "size": 856,
+      "subsystem": "MonAI",
+      "cases_base": 7,
+      "cases_now": 11,
+      "distinct_ok_base": 7,
+      "distinct_ok_now": 11,
+      "distinct_out_ok_base": 7,
+      "distinct_out_ok_now": 11,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-p2",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA4800",
+      "name": "AI_ThinkPackFollowerMelee_6FCA4800",
+      "size": 655,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA77B0",
+      "name": "AI_ThinkBurrowerSpawner_6FCA77B0",
+      "size": 674,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA7BB0",
+      "name": "AI_ThinkFetishShaman_6FCA7BB0",
+      "size": 680,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCA8810",
+      "name": "AI_ThinkBloodLord_6FCA8810",
+      "size": 602,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA8A70",
+      "name": "MONAI_SuccubusThink_6FCA8A70",
+      "size": 772,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA8D80",
+      "name": "MONAI_FetishShamanOrCasterThink_6FCA8D80",
+      "size": 794,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA9870",
+      "name": "AI_Think_SandMaggot_6FCA9870",
+      "size": 958,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCA9C30",
+      "name": "AI_Think_BurrowingScarabOrFrog_6FCA9C30",
+      "size": 1571,
+      "subsystem": "MonAI",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FCAFBE0",
+      "name": "NPCS_InitGameNpcControl_6FCAFBE0",
+      "size": 1104,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCB4370",
+      "name": "SKILLS_SpawnNovaRingOfGuidedProjectiles_6FCB4370",
+      "size": 1531,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w15"
+      ]
+    },
+    {
+      "va": "0x6FCBC270",
+      "name": "PARTY_DistributeGoldPickupAndReturnRemainder_6FCBC270",
+      "size": 634,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w11"
+      ]
+    },
+    {
+      "va": "0x6FCC4FD0",
+      "name": "AI_ReverseCheckAndCastRandomPosSkill_6FCC4FD0",
+      "size": 598,
+      "subsystem": "MonAI",
+      "cases_base": 7,
+      "cases_now": 11,
+      "distinct_ok_base": 7,
+      "distinct_ok_now": 11,
+      "distinct_out_ok_base": 7,
+      "distinct_out_ok_now": 11,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCC5350",
+      "name": "AI_TickSummonedFollowTeleportSkill292_6FCC5350",
+      "size": 549,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCC66E0",
+      "name": "MONAI_SiegeRunnerThink_6FCC66E0",
+      "size": 967,
+      "subsystem": "MonAI",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix3"
+      ]
+    },
+    {
+      "va": "0x6FCC7580",
+      "name": "MONAI_NihlathakThink_6FCC7580",
+      "size": 1162,
+      "subsystem": "MonAI",
+      "cases_base": 7,
+      "cases_now": 12,
+      "distinct_ok_base": 7,
+      "distinct_ok_now": 12,
+      "distinct_out_ok_base": 7,
+      "distinct_out_ok_now": 12,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix2",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCC7A10",
+      "name": "MONAI_RescuedBarbarianSoldierThink_6FCC7A10",
+      "size": 517,
+      "subsystem": "MonAI",
+      "cases_base": 7,
+      "cases_now": 11,
+      "distinct_ok_base": 7,
+      "distinct_ok_now": 11,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 8,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix2",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCCE200",
+      "name": "ITEMEVENT_ReanimateCorpseAsReturned_6FCCE200",
+      "size": 714,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCCEA40",
+      "name": "ITEMS_UseFlatOrBuffPotion_6FCCEA40",
+      "size": 891,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w10"
+      ]
+    },
+    {
+      "va": "0x6FCD3B20",
+      "name": "SKILLS_DoFeralRageOrHungerHit_6FCD3B20",
+      "size": 566,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 3,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-fix3"
+      ]
+    },
+    {
+      "va": "0x6FCD4DE0",
+      "name": "SKILLS_DoTeethOrMultipleShotFan_6FCD4DE0",
+      "size": 519,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-fix3"
+      ]
+    },
+    {
+      "va": "0x6FCD60C0",
+      "name": "SKILLS_SrvDo_MonsterLeapStep_6FCD60C0",
+      "size": 703,
+      "subsystem": "Skills",
+      "cases_base": 5,
+      "cases_now": 9,
+      "distinct_ok_base": 5,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 5,
+      "distinct_out_ok_now": 9,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCD6380",
+      "name": "SKILLS_DoChargeOrSmiteKnockbackStart_6FCD6380",
+      "size": 594,
+      "subsystem": "Skills",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth3",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCD6840",
+      "name": "SKILLS_SrvDoInfernoChannelTick_6FCD6840",
+      "size": 539,
+      "subsystem": "Skills",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-fix3"
+      ]
+    },
+    {
+      "va": "0x6FCDB6A0",
+      "name": "ACT4Q2_ProcessHellforgeSmashRewardWave_6FCDB6A0",
+      "size": 531,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCE1030",
+      "name": "D2GAME_Sub_6FCE1030",
+      "size": 531,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w10"
+      ]
+    },
+    {
+      "va": "0x6FCE76B0",
+      "name": "ACT2Q3_OperateTaintedSunAltar_6FCE76B0",
+      "size": 1166,
+      "subsystem": "Quests",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-fix3"
+      ]
+    },
+    {
+      "va": "0x6FCEA760",
+      "name": "MONREG_SelectRegionMonsterTypes_6FCEA760",
+      "size": 972,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 0,
+      "cases_now": 7,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 0,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "zero-cases",
+        "too-few-non-assert-cases(0<2)"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1"
+      ]
+    },
+    {
+      "va": "0x6FCEC030",
+      "name": "PLAYER_SyncClientLifeManaStaminaGoldAndCoords_6FCEC030",
+      "size": 698,
+      "subsystem": "Party/Player/Client",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 9,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w10"
+      ]
+    },
+    {
+      "va": "0x6FCF3A10",
+      "name": "ITEMS_AutoStackGroundScrollIntoInventoryTome_6FCF3A10",
+      "size": 547,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 1,
+      "asserted_now": 1,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w10"
+      ]
+    },
+    {
+      "va": "0x6FCF3CB0",
+      "name": "ITEMS_AutoStackGroundItemIntoBeltOrInventory_6FCF3CB0",
+      "size": 1082,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCF57F0",
+      "name": "ITEMS_EquipStoredItemToBodyLoc_6FCF57F0",
+      "size": 527,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "asserted_base": 2,
+      "asserted_now": 2,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FCF6760",
+      "name": "ITEMS_TransferCorpseItemsToPlayer_6FCF6760",
+      "size": 1116,
+      "subsystem": "Items/Cube/Trade",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth2",
+        "k6-w12"
+      ]
+    },
+    {
+      "va": "0x6FD00D00",
+      "name": "SUNIT_PlaceUnitAtRoomAndCoords_6FD00D00",
+      "size": 544,
+      "subsystem": "DRLG/Room/SUnit",
+      "cases_base": 4,
+      "cases_now": 9,
+      "distinct_ok_base": 1,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 6,
+      "asserted_base": 3,
+      "asserted_now": 3,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w10"
+      ]
+    },
+    {
+      "va": "0x6FD06190",
+      "name": "ACT3Q3_OnKhalimRelicPickedUp_6FD06190",
+      "size": 652,
+      "subsystem": "Quests",
+      "cases_base": 4,
+      "cases_now": 8,
+      "distinct_ok_base": 4,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 4,
+      "distinct_out_ok_now": 7,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "deepened": true,
+      "suites": [
+        "k6-depth4",
+        "k6-w12"
+      ]
+    }
+  ],
+  "d2common_16": [
+    {
+      "va": "0x6FD5AFD0",
+      "name": "DRLGPRESET_SpawnMapAIPathPresets",
+      "size": 648,
+      "subsystem": "DRLG",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-B037-drlg-room.test.ts (4 real-DLL vectors; 44 total in tests/fixtures/oracle/k1/b037-vectors.ndjson via k1r2-laneC-it6-emitter.c)"
+    },
+    {
+      "va": "0x6FD60EB0",
+      "name": "DRLGMAZE_FinalizeAct1JailConnect",
+      "size": 691,
+      "subsystem": "DRLG",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneA-I14A-2.test.ts (real-DLL vectors via k1r13-laneA-it14-emitter.c -> i14a-2-vectors.ndjson)"
+    },
+    {
+      "va": "0x6FD64F90",
+      "name": "DRLGOUTPLACE_LinkAct1Rotating",
+      "size": 666,
+      "subsystem": "DRLG",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-B022-out-place.test.ts (11 real-DLL vectors via k1r2-laneC-it4-emitter.c)"
+    },
+    {
+      "va": "0x6FD65250",
+      "name": "DRLGOUTPLACE_LinkAct1FixedSize",
+      "size": 520,
+      "subsystem": "DRLG",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-B022-out-place.test.ts (11 real-DLL vectors via k1r2-laneC-it4-emitter.c)"
+    },
+    {
+      "va": "0x6FD6E920",
+      "name": "INVENTORY_InitItemGfxCodeTable",
+      "size": 780,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "Real D2Common.dll differential vectors in tests/fixtures/oracle/k1/laneA/b005-gfx-cache-vectors.json replayed in tests/oracle/k1/laneA-B005-gfx-cache.test.ts"
+    },
+    {
+      "va": "0x6FD751C0",
+      "name": "ITEMS_GetItemColorColormap",
+      "size": 1588,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "Real D2Common.dll differential vectors in tests/fixtures/oracle/k1/i13b-1-vectors.ndjson (emitted by tools/oracle/vectors/k1r11-laneB-it13-emitter.c) replayed in tests/oracle/k1/laneB-I13B-1.test.ts"
+    },
+    {
+      "va": "0x6FD79F30",
+      "name": "ITEMS_EnsureMinimumBaseDamageAndACStats",
+      "size": 531,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "14 real D2Common.dll differential vectors (86 total in tests/fixtures/oracle/k1/b030-vectors.ndjson) replayed in tests/oracle/k1/laneB-B030-items.test.ts"
+    },
+    {
+      "va": "0x6FD92EB0",
+      "name": "DRLGOUTDOORS_PlaceClosestOutdoorPresetToRect",
+      "size": 591,
+      "subsystem": "DRLG",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "Real D2Common.dll differential vectors in tests/fixtures/oracle/k1/i14b-3-vectors.ndjson (emitted by tools/oracle/vectors/k1r13-laneB-it14-emitter.c) replayed in tests/oracle/k1/laneB-I14B-3.test.ts"
+    },
+    {
+      "va": "0x6FD98BD0",
+      "name": "ITEMMODS_ApplyStateSkillTripletMod",
+      "size": 669,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneA-I13A-2.test.ts (real-DLL vectors via k1r11-laneA-it13-emitter.c -> i13a-2-vectors.ndjson)"
+    },
+    {
+      "va": "0x6FD997E0",
+      "name": "ITEMMODS_ApplyEnhancedDamageProperty",
+      "size": 780,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "Real D2Common.dll differential vectors in tests/fixtures/oracle/k1/i12b-1-vectors.ndjson (emitted by tools/oracle/vectors/k1r9-laneB-it12-emitter.c) replayed in tests/oracle/k1/laneB-I12B-1.test.ts"
+    },
+    {
+      "va": "0x6FD99AF0",
+      "name": "ITEMMODS_ApplyItemModProperty",
+      "size": 1073,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneA-I13A-2.test.ts (real-DLL vectors via k1r11-laneA-it13-emitter.c -> i13a-2-vectors.ndjson)"
+    },
+    {
+      "va": "0x6FD99F30",
+      "name": "ITEMMODS_RemoveItemModProperty",
+      "size": 1073,
+      "subsystem": "Items/Inventory",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneA-I13A-2.test.ts (real-DLL vectors via k1r11-laneA-it13-emitter.c -> i13a-2-vectors.ndjson)"
+    },
+    {
+      "va": "0x6FD9CB90",
+      "name": "COLLISION_FindFreeCoordsNear",
+      "size": 502,
+      "subsystem": "Path/Collision",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-B066-collision.test.ts (9 real-DLL vectors; 155 total in tests/fixtures/oracle/k1/b066-vectors.ndjson via k1r4-laneC-it9-emitter.c)"
+    },
+    {
+      "va": "0x6FDC08F0",
+      "name": "PATH_IdaStar_SearchLoop",
+      "size": 691,
+      "subsystem": "Path/Collision",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-I10C-2.test.ts (6 real-DLL vectors; 79 total in tests/fixtures/oracle/k1/i10c-2-vectors.ndjson via k1r7-laneC-it10-emitter.c)"
+    },
+    {
+      "va": "0x6FDC0BB0",
+      "name": "PATH_IdaStar_ComputeInRoomBounds",
+      "size": 646,
+      "subsystem": "Path/Collision",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-I11C-1.test.ts (6 real-DLL vectors; 101 total in tests/fixtures/oracle/k1/i11c-1-vectors.ndjson via k1r8-laneC-it11-emitter.c)"
+    },
+    {
+      "va": "0x6FDD4890",
+      "name": "DRLGTILESUB_StampMatchedTemplates",
+      "size": 566,
+      "subsystem": "DRLG",
+      "cases_base": 0,
+      "cases_now": 0,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 0,
+      "k1_diff_evidence": "tests/oracle/k1/laneC-I14C-3.test.ts (3 real-DLL vectors in tests/fixtures/oracle/k1/i14c-3-vectors.ndjson via k1r13-laneC-it14-emitter.c)"
+    }
+  ],
+  "issue_2030_named_10": [
+    {
+      "va": "0x6FC89C00",
+      "name": "OBJ_RestoreUnitLifeAndManaToMax_6FC89C00",
+      "size": 91,
+      "subsystem": "DRLG/Room/SUnit",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 3,
+      "cases_now": 6,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 6,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w2"
+      ]
+    },
+    {
+      "va": "0x6FC8B930",
+      "name": "OBJECTS_LinkHellPortalToDestinationLevel_6FC8B930",
+      "size": 116,
+      "subsystem": "DRLG/Room/SUnit",
+      "role": "issue_2030_degenerate_3_all_fog_assert",
+      "cases_base": 3,
+      "cases_now": 6,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 3,
+      "distinct_out_ok_base": 0,
+      "distinct_out_ok_now": 3,
+      "distinct_raw_out_base": 0,
+      "distinct_raw_out_now": 3,
+      "asserted_base": 3,
+      "asserted_now": 3,
+      "flags_base": [
+        "all-fog-assert",
+        "too-few-non-assert-cases(0<2)"
+      ],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w14"
+      ]
+    },
+    {
+      "va": "0x6FC8BB60",
+      "name": "OBJ_OperateFn_CowAndSpecialPortal_6FC8BB60",
+      "size": 330,
+      "subsystem": "DRLG/Room/SUnit",
+      "role": "issue_2030_degenerate_3_all_fog_assert",
+      "cases_base": 4,
+      "cases_now": 7,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 3,
+      "distinct_out_ok_base": 0,
+      "distinct_out_ok_now": 3,
+      "distinct_raw_out_base": 0,
+      "distinct_raw_out_now": 3,
+      "asserted_base": 4,
+      "asserted_now": 4,
+      "flags_base": [
+        "all-fog-assert",
+        "too-few-non-assert-cases(0<2)"
+      ],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w13"
+      ]
+    },
+    {
+      "va": "0x6FCB3990",
+      "name": "SKILLS_SpawnScatteredProjectilesAtTarget_6FCB3990",
+      "size": 545,
+      "subsystem": "Skills",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 3,
+      "cases_now": 6,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 6,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 5,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-p10"
+      ]
+    },
+    {
+      "va": "0x6FCB8BA0",
+      "name": "SKILLS_SrvDo_ApplyClawsOfThunderOrElementalCombo_6FCB8BA0",
+      "size": 647,
+      "subsystem": "Skills",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 6,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-p10"
+      ]
+    },
+    {
+      "va": "0x6FCBFC00",
+      "name": "SKILLS_ValidateSkillTargetAlignment113c",
+      "size": 244,
+      "subsystem": "Skills",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 3,
+      "cases_now": 8,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 8,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 2,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 6,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-p10"
+      ]
+    },
+    {
+      "va": "0x6FCC3980",
+      "name": "MONAI_ClearAiControlParam0_6FCC3980",
+      "size": 16,
+      "subsystem": "MonAI",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 2,
+      "cases_now": 5,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 5,
+      "distinct_out_ok_base": 2,
+      "distinct_out_ok_now": 5,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w2"
+      ]
+    },
+    {
+      "va": "0x6FCC3990",
+      "name": "MONAI_InitAiControlDefaultParams_6FCC3990",
+      "size": 30,
+      "subsystem": "MonAI",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 2,
+      "cases_now": 5,
+      "distinct_ok_base": 2,
+      "distinct_ok_now": 5,
+      "distinct_out_ok_base": 1,
+      "distinct_out_ok_now": 4,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 4,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [
+        "all-outputs-identical"
+      ],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w2"
+      ]
+    },
+    {
+      "va": "0x6FCDAD40",
+      "name": "ACT4Q2_InitQuestData_6FCDAD40",
+      "size": 245,
+      "subsystem": "Quests",
+      "role": "issue_2030_degenerate_7_ident",
+      "cases_base": 3,
+      "cases_now": 7,
+      "distinct_ok_base": 3,
+      "distinct_ok_now": 7,
+      "distinct_out_ok_base": 3,
+      "distinct_out_ok_now": 7,
+      "distinct_raw_out_base": 1,
+      "distinct_raw_out_now": 5,
+      "asserted_base": 0,
+      "asserted_now": 0,
+      "flags_base": [],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-fix2"
+      ]
+    },
+    {
+      "va": "0x6FD01C00",
+      "name": "DUNGEON_ExecuteRoomTileWarpTransition_6FD01C00",
+      "size": 397,
+      "subsystem": "DRLG/Room/SUnit",
+      "role": "issue_2030_degenerate_3_all_fog_assert",
+      "cases_base": 3,
+      "cases_now": 6,
+      "distinct_ok_base": 0,
+      "distinct_ok_now": 3,
+      "distinct_out_ok_base": 0,
+      "distinct_out_ok_now": 3,
+      "distinct_raw_out_base": 0,
+      "distinct_raw_out_now": 3,
+      "asserted_base": 3,
+      "asserted_now": 3,
+      "flags_base": [
+        "all-fog-assert",
+        "too-few-non-assert-cases(0<2)"
+      ],
+      "flags_now": [],
+      "closed": true,
+      "suites": [
+        "k6-depth1",
+        "k6-w10"
+      ]
+    }
+  ]
+}

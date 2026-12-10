@@ -1,0 +1,240 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/druid-l40-base.d2s",
+      "charClass": 5,
+      "level": 40,
+      "stats": [
+        [0, 25],
+        [1, 60],
+        [2, 25],
+        [3, 60]
+      ],
+      "skills": [
+        [225, 1],
+        [229, 1],
+        [230, 1],
+        [234, 1],
+        [235, 1],
+        [240, 1],
+        [244, 1],
+        [245, 1],
+        [250, 1],
+        [249, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-dru-elemental.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/druid-l40-base.d2s",
+      "charClass": 5,
+      "level": 40,
+      "stats": [
+        [0, 25],
+        [1, 50],
+        [2, 40],
+        [3, 60]
+      ],
+      "skills": [
+        [223, 1],
+        [224, 5],
+        [228, 1],
+        [232, 1],
+        [233, 1],
+        [238, 1],
+        [239, 1],
+        [242, 1],
+        [243, 1],
+        [248, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-dru-shapeshift.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/druid-l40-base.d2s",
+      "charClass": 5,
+      "level": 40,
+      "stats": [
+        [0, 25],
+        [1, 60],
+        [2, 25],
+        [3, 60]
+      ],
+      "skills": [
+        [221, 2],
+        [222, 1],
+        [226, 1],
+        [227, 2],
+        [231, 1],
+        [236, 1],
+        [237, 2],
+        [241, 1],
+        [246, 1],
+        [247, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-dru-summon.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/assassin-l40-base.d2s",
+      "charClass": 6,
+      "level": 40,
+      "stats": [
+        [0, 25],
+        [1, 50],
+        [2, 40],
+        [3, 60]
+      ],
+      "unequip": [5],
+      "skills": [
+        [254, 1],
+        [255, 1],
+        [259, 1],
+        [260, 1],
+        [265, 1],
+        [269, 1],
+        [270, 1],
+        [274, 1],
+        [275, 1],
+        [280, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "ktr", "bodyLoc": 5, "quality": 2, "ilvl": 40 },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-ass-martial.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/assassin-l40-base.d2s",
+      "charClass": 6,
+      "level": 40,
+      "stats": [
+        [0, 25],
+        [1, 60],
+        [2, 25],
+        [3, 60]
+      ],
+      "skills": [
+        [252, 1],
+        [253, 1],
+        [258, 1],
+        [263, 1],
+        [264, 1],
+        [267, 1],
+        [268, 1],
+        [273, 5],
+        [278, 1],
+        [279, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-ass-shadow.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/assassin-l40-base.d2s",
+      "charClass": 6,
+      "level": 40,
+      "stats": [
+        [0, 25],
+        [1, 60],
+        [2, 25],
+        [3, 60]
+      ],
+      "skills": [
+        [251, 1],
+        [256, 1],
+        [257, 1],
+        [261, 1],
+        [262, 1],
+        [266, 1],
+        [271, 1],
+        [272, 1],
+        [276, 1],
+        [277, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-ass-traps.d2s"
+    }
+  ]
+}

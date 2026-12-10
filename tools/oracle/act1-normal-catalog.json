@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "act": 1,
+  "difficulty": 0,
+  "excludedLevels": [39],
+  "cells": [
+    {
+      "cellId": "g1-town-and-blood-moor",
+      "group": "G1",
+      "title": "Rogue Encampment and Blood Moor wilderness combat (Sorceress)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 1800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [1, 2],
+      "expectedMonsters": [5, 19, 63],
+      "expectedSkills": [36, 47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 2,
+        "returnToTown": true,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g1-blood-moor-paladin",
+      "group": "G1",
+      "title": "Rogue Encampment and Blood Moor aura melee combat (Paladin)",
+      "prereqSave": "tests/fixtures/oracle/saves/paladin-l40-auras.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 1800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [1, 2],
+      "expectedMonsters": [5, 19, 63],
+      "expectedSkills": [98, 106, 113, 122],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 2,
+        "returnToTown": true,
+        "primarySkillId": 106
+      }
+    },
+    {
+      "cellId": "g1-a1q1-den-of-evil",
+      "group": "G1",
+      "title": "A1Q1 Den of Evil full quest chain through Akara +1 skill point reward",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5200,
+      "goal": "quest-a1q1-den-of-evil",
+      "targetLevels": [1, 2, 8],
+      "expectedMonsters": [5, 19, 28, 58, 63],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 1,
+          "requiredBitsMask": 16,
+          "milestoneId": "a1q1-enter-den",
+          "description": "Enter Level 8 Den of Evil (D2Game 0x6FC85040 -> 0x6FC82370 sets word 1 bit 4 = 0x0010)"
+        },
+        {
+          "questWordIndex": 1,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a1q1-clear-den",
+          "description": "Clear all monsters in Den of Evil including Corpsefire (0x6FC85760 sets word 1 bit 1 | bit 13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 1,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q1-akara-reward",
+          "description": "Talk to Akara in Rogue Encampment for +1 skill point reward (0x6FC85260 sets word 1 bit 0 | bit 13 = 0x2001 and word 41 respec 0x2002)"
+        }
+      ],
+      "params": {
+        "primarySkillId": 47,
+        "claimAkaraReward": true
+      }
+    },
+    {
+      "cellId": "g2-cold-plains",
+      "group": "G2",
+      "title": "Cold Plains primary seed wilderness sweep (numMon=3 pool)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-coldplains.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [3],
+      "expectedMonsters": [28, 43, 58, 165],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 3,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g2-cold-plains-alt-seed",
+      "group": "G2",
+      "title": "Cold Plains secondary seed for full 4-class pool coverage (numMon=3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-coldplains.d2s",
+      "seed": 23457,
+      "difficulty": 0,
+      "maxFrames": 2200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [3],
+      "expectedMonsters": [28, 43, 58, 165],
+      "expectedSkills": [38, 49, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 3,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g2-cave-l1-l2",
+      "group": "G2",
+      "title": "Cave Level 1 and Cave Level 2 descent and combat",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-coldplains.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [3, 9, 13],
+      "expectedMonsters": [0, 6, 160],
+      "expectedSkills": [44, 55, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 3,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g2-a1q2-blood-raven",
+      "group": "G2",
+      "title": "A1Q2 Sisters' Burial Grounds full quest chain (Blood Raven -> Kashya merc reward)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-coldplains.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "quest-a1q2-blood-raven",
+      "targetLevels": [3, 17],
+      "expectedMonsters": [0, 6, 267],
+      "expectedSkills": [47, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 2,
+          "requiredBitsMask": 16,
+          "milestoneId": "a1q2-enter-burial-grounds",
+          "description": "Enter Level 17 Burial Grounds (D2Game 0x6FC84ED0 -> 0x6FC82040 sets word 2 bit 4 = 0x0010)"
+        },
+        {
+          "questWordIndex": 2,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a1q2-kill-blood-raven",
+          "description": "Kill Blood Raven (hcIdx=267) in Burial Grounds (0x6FC85620 -> 0x6FC81EC0 sets word 2 bit 1 | bit 13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 2,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q2-kashya-reward",
+          "description": "Talk to Kashya in Rogue Encampment for Rogue Scout hireling reward (0x6FC88920 sets word 2 bit 0 | bit 13 = 0x2001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 3,
+        "primarySkillId": 47,
+        "claimKashyaReward": true
+      }
+    },
+    {
+      "cellId": "g2-crypt-and-mausoleum",
+      "group": "G2",
+      "title": "Burial Grounds Crypt and Mausoleum dungeon clear",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-coldplains.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [3, 17, 18, 19],
+      "expectedMonsters": [0, 6],
+      "expectedSkills": [39, 45, 59, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 3,
+        "clearRoomsPerLevel": 1,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g3-stony-field",
+      "group": "G3",
+      "title": "Stony Field primary seed wilderness sweep (numMon=3 pool)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [4],
+      "expectedMonsters": [0, 6, 15, 53, 160, 206],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 4,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g3-stony-field-alt-seed",
+      "group": "G3",
+      "title": "Stony Field secondary seed for goatman1/crownest1/foulcrow1 coverage (numMon=3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s",
+      "seed": 34567,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [4],
+      "expectedMonsters": [0, 6, 15, 53, 160, 206],
+      "expectedSkills": [53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 4,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g3-underground-passage-l1-l2",
+      "group": "G3",
+      "title": "Underground Passage Level 1 and Level 2 traversal and combat",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [4, 10, 14],
+      "expectedMonsters": [12, 20, 44, 170],
+      "expectedSkills": [47, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 4,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g3-dark-wood",
+      "group": "G3",
+      "title": "Dark Wood primary seed wilderness sweep (numMon=3 pool)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [5],
+      "expectedMonsters": [20, 44, 64, 166, 170],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 5,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g3-dark-wood-alt-seed",
+      "group": "G3",
+      "title": "Dark Wood secondary seed for corruptrogue2/cr_lancer2/quillrat2 coverage (numMon=3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s",
+      "seed": 45684,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [5],
+      "expectedMonsters": [20, 44, 64, 166, 170],
+      "expectedSkills": [53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 5,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g3-a1q3-search-for-cain",
+      "group": "G3",
+      "title": "A1Q3 The Search for Cain full quest chain (Inifuss -> Akara -> Cairn Stones -> Tristram -> Akara/Cain)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4500,
+      "goal": "quest-a1q3-search-for-cain",
+      "targetLevels": [5, 4, 38],
+      "expectedMonsters": [1, 20, 54, 59, 170, 365],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 8,
+          "milestoneId": "a1q3-inifuss-scroll",
+          "description": "Operate Tree of Inifuss in L5 Dark Wood and pick up Scroll of Inifuss 'bks ' (0x6FC85B40 -> 0x6FC83570 -> 0x6FC819B0 sets word 4 bit 3 = 0x0008)"
+        },
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 8,
+          "milestoneId": "a1q3-akara-decode-scroll",
+          "description": "Talk to Akara in L1 to decode 'bks ' into 'bkd ' (0x6FC86CE0 scroll 0x70 advances quest state 4->5 and sets word 4 bit 3 = 0x0008)"
+        },
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 16,
+          "milestoneId": "a1q3-cairn-stones-portal",
+          "description": "Activate all 5 Cairn Stones in L4 Stony Field to open red portal to L38 Tristram (0x6FC864F0 sets word 4 bit 4 = 0x0010)"
+        },
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a1q3-rescue-cain-gibbet",
+          "description": "Enter L38 Tristram, engage Griswold (hcIdx=365), and operate Cain's Gibbet (0x6FC861D0 sets word 4 bit 1 | bit 13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q3-akara-ring-and-cain-town",
+          "description": "Return to L1, claim Akara magic ring reward (0x6FC86CE0 scroll 0x76 sets word 4 bit 0 | bit 13 = 0x2001), and talk to Cain"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 5,
+        "primarySkillId": 47,
+        "claimAkaraRing": true,
+        "talkToCainInTown": true
+      }
+    },
+    {
+      "cellId": "g4-black-marsh",
+      "group": "G4",
+      "title": "Black Marsh primary seed wilderness sweep (numMon=3 pool)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-blackmarsh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [6],
+      "expectedMonsters": [1, 16, 24, 54, 59, 161, 207],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 6,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g4-black-marsh-alt-seed-1",
+      "group": "G4",
+      "title": "Black Marsh secondary seed #1 for 7-class pool coverage (numMon=3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-blackmarsh.d2s",
+      "seed": 56789,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [6],
+      "expectedMonsters": [1, 16, 24, 54, 59, 161, 207],
+      "expectedSkills": [53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 6,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g4-black-marsh-alt-seed-2",
+      "group": "G4",
+      "title": "Black Marsh secondary seed #2 for crownest2/foulcrow2 full coverage (numMon=3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-blackmarsh.d2s",
+      "seed": 67894,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [6],
+      "expectedMonsters": [1, 16, 24, 54, 59, 161, 207],
+      "expectedSkills": [47, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 6,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g4-hole-l1-l2",
+      "group": "G4",
+      "title": "Hole Level 1 and Hole Level 2 descent and combat",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-blackmarsh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [6, 11, 15],
+      "expectedMonsters": [12, 20, 24, 161],
+      "expectedSkills": [47, 59, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 6,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g4-a1q4-forgotten-tower",
+      "group": "G4",
+      "title": "A1Q4 The Forgotten Tower full quest chain (Moldy Tome -> Tower Cellar L1-L5 -> Countess & chest burst)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-blackmarsh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4500,
+      "goal": "quest-a1q4-forgotten-tower",
+      "targetLevels": [6, 20, 21, 22, 23, 24, 25],
+      "expectedMonsters": [21, 38, 45, 55, 162],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 5,
+          "requiredBitsMask": 4,
+          "milestoneId": "a1q4-activate-tower",
+          "description": "Activate Forgotten Tower quest via Moldy Tome or entering L20 Forgotten Tower (0x6FC84430 / 0x6FC842D0 -> 0x6FC81250 sets word 5 bit 2 = 0x0004)"
+        },
+        {
+          "questWordIndex": 5,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q4-kill-countess-chest",
+          "description": "Descend L20..L25, kill The Countess (corruptrogue3 hcIdx=45), and trigger tower chest burst (0x6FC88B90 -> 0x6FC80F70 sets word 5 bit 0 | bit 13 = 0x2001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 6,
+        "primarySkillId": 53,
+        "readMoldyTome": true
+      }
+    },
+    {
+      "cellId": "g5-tamoe-highland",
+      "group": "G5",
+      "title": "Tamoe Highland primary seed wilderness sweep (numMon=3 pool)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [27, 26, 7],
+      "expectedMonsters": [45, 65, 167, 171, 383],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 27,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g5-tamoe-highland-alt-seed",
+      "group": "G5",
+      "title": "Tamoe Highland secondary seed for quillrat3/cr_lancer3/skmage_fire1 coverage (numMon=3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 78901,
+      "difficulty": 0,
+      "maxFrames": 2800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [27, 26, 7],
+      "expectedMonsters": [45, 65, 167, 171, 383],
+      "expectedSkills": [53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 27,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g5-pit-l1-l2",
+      "group": "G5",
+      "title": "Pit Level 1 and Pit Level 2 descent and combat",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 3400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [27, 26, 7, 12, 16],
+      "expectedMonsters": [2, 21, 45, 162],
+      "expectedSkills": [47, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 27,
+        "clearRoomsPerLevel": 1,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g5-monastery-and-outer-cloister",
+      "group": "G5",
+      "title": "Outer Cloister and Monastery Gate primary seed clear (numMon=3 pools)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [27, 26],
+      "expectedMonsters": [13, 25, 45, 46, 60, 66, 171, 387],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 27,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "g5-monastery-and-outer-cloister-alt-seed",
+      "group": "G5",
+      "title": "Outer Cloister and Monastery Gate secondary seed for bighead4/skmage_ltng1/brute3/quillrat4 coverage",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 89012,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [27, 26],
+      "expectedMonsters": [13, 25, 45, 46, 60, 66, 171, 387],
+      "expectedSkills": [53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 27,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g5-a1q5-tools-of-the-trade",
+      "group": "G5",
+      "title": "A1Q5 Tools of the Trade full quest chain (The Smith -> Malus -> Charsi turn-in -> Imbue)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4000,
+      "goal": "quest-a1q5-tools-of-the-trade",
+      "targetLevels": [27, 28],
+      "expectedMonsters": [46, 57, 60, 172, 384, 402],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 3,
+          "requiredBitsMask": 64,
+          "milestoneId": "a1q5-pickup-malus",
+          "description": "Kill The Smith (hcIdx=402) in L28 Barracks, operate Malus Stand, and pick up Horadric Malus 'hdm ' (0x6FC83730 sets word 3 bit 6 = 0x0040)"
+        },
+        {
+          "questWordIndex": 3,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a1q5-charsi-malus-turnin",
+          "description": "Return to L1 and hand Horadric Malus to Charsi (0x6FC87000 scroll 0xA3 sets word 3 bit 1 | bit 13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 3,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q5-charsi-imbue-reward",
+          "description": "Imbue normal white item via Charsi C2S 0x19 + 0x38 (0x6FC837E0 sets word 3 bit 0 | bit 13 = 0x2001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 27,
+        "primarySkillId": 47,
+        "imbueItemCode": "cap"
+      }
+    },
+    {
+      "cellId": "g5-jail-l1-l2-l3",
+      "group": "G5",
+      "title": "Jail Level 1, Level 2, and Level 3 traversal and combat (seed=12354 covers full 6-class pool including skmage_pois1 #388)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s",
+      "seed": 12354,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [29, 30, 31],
+      "expectedMonsters": [22, 39, 57, 172, 384, 388],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 29,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "g6-inner-cloister-cathedral-cata1",
+      "group": "G6",
+      "title": "Inner Cloister, Cathedral (Bone Ash), and Catacombs Level 1 clear (seed=12355 covers L32 full 3-class pool including cr_archer4 #163)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-innercloister-cata2.d2s",
+      "seed": 12355,
+      "difficulty": 0,
+      "maxFrames": 3400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [32, 33, 34],
+      "expectedMonsters": [11, 22, 39, 61, 141, 163, 276, 388],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 32,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "g6-a1q6-andariel-and-act2",
+      "group": "G6",
+      "title": "A1Q6 Sisters to the Slaughter full quest chain (Catacombs L2-L4 -> Andariel -> Warriv Act 2 travel)",
+      "prereqSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-innercloister-cata2.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4500,
+      "goal": "quest-a1q6-andariel-and-act2",
+      "targetLevels": [35, 36, 37],
+      "expectedMonsters": [7, 10, 11, 61, 122, 135, 156],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 6,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a1q6-kill-andariel",
+          "description": "Descend L35..L37 and kill Andariel (hcIdx=156) in Catacombs L4 (0x6FC87E00 -> 0x6FC82640 sets word 6 bit 1 | bit 13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 6,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q6-warriv-talk-complete",
+          "description": "Return to L1 and talk to Warriv (0x6FC83F90 scroll 0xB7 sets word 6 bit 0 | bit 13 = 0x2001 and unlocks travel east)"
+        },
+        {
+          "questWordIndex": 7,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a1q6-warriv-travel-act2",
+          "description": "Travel east with Warriv via C2S 0x38 to L40 Lut Gholein (0x6FC56890 sets word 7 bit 0 | bit 13 = 0x2001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 35,
+        "primarySkillId": 47,
+        "travelToAct2": true
+      }
+    }
+  ]
+}

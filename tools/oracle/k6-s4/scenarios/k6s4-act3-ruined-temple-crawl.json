@@ -1,0 +1,291 @@
+{
+  "name": "k6s4-act3-ruined-temple-crawl",
+  "description": "Act 3 Kurast Bazaar -> Ruined Temple descent and Nova clear, exercising preset room replacement, Sewers/Kurast DRLG, and Temple AI",
+  "seed": 12345,
+  "difficulty": 0,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-act3-ruined-temple-crawl.d2s",
+  "frames": 556,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 4,
+      "c2s": "030c161417"
+    },
+    {
+      "frame": 24,
+      "c2s": "0304160817"
+    },
+    {
+      "frame": 46,
+      "c2s": "0302160317"
+    },
+    {
+      "frame": 62,
+      "c2s": "13020000000f000000"
+    },
+    {
+      "frame": 72,
+      "c2s": "490f00000050000000"
+    },
+    {
+      "frame": 76,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 82,
+      "c2s": "0c3914890a"
+    },
+    {
+      "frame": 92,
+      "c2s": "0c2914790a"
+    },
+    {
+      "frame": 102,
+      "c2s": "0c39146d0a"
+    },
+    {
+      "frame": 112,
+      "c2s": "0c29145d0a"
+    },
+    {
+      "frame": 122,
+      "c2s": "0c1d146d0a"
+    },
+    {
+      "frame": 132,
+      "c2s": "0c0d14790a"
+    },
+    {
+      "frame": 142,
+      "c2s": "0c1d14890a"
+    },
+    {
+      "frame": 152,
+      "c2s": "0c0d14790a"
+    },
+    {
+      "frame": 162,
+      "c2s": "0c0114890a"
+    },
+    {
+      "frame": 172,
+      "c2s": "0c0014780a"
+    },
+    {
+      "frame": 182,
+      "c2s": "0c01146d0a"
+    },
+    {
+      "frame": 194,
+      "c2s": "0cf513610a"
+    },
+    {
+      "frame": 204,
+      "c2s": "0ce613520a"
+    },
+    {
+      "frame": 214,
+      "c2s": "0ce613460a"
+    },
+    {
+      "frame": 224,
+      "c2s": "0cf6133c0a"
+    },
+    {
+      "frame": 236,
+      "c2s": "130500000001000000"
+    },
+    {
+      "frame": 262,
+      "c2s": "0cd53a9313"
+    },
+    {
+      "frame": 272,
+      "c2s": "0cc53a9113"
+    },
+    {
+      "frame": 282,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 283,
+      "c2s": "0cc53a9113"
+    },
+    {
+      "frame": 293,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 295,
+      "c2s": "0cb93a9313"
+    },
+    {
+      "frame": 305,
+      "c2s": "0ca93a9113"
+    },
+    {
+      "frame": 315,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 316,
+      "c2s": "0ca93a9113"
+    },
+    {
+      "frame": 326,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 328,
+      "c2s": "0c9d3a9313"
+    },
+    {
+      "frame": 338,
+      "c2s": "0ca93a9113"
+    },
+    {
+      "frame": 348,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 349,
+      "c2s": "0ca93a9113"
+    },
+    {
+      "frame": 359,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 361,
+      "c2s": "0cb73a9113"
+    },
+    {
+      "frame": 371,
+      "c2s": "0cc63a9e13"
+    },
+    {
+      "frame": 381,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 382,
+      "c2s": "0cc63a9e13"
+    },
+    {
+      "frame": 392,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 394,
+      "c2s": "0cc63aac13"
+    },
+    {
+      "frame": 404,
+      "c2s": "0cb73ab113"
+    },
+    {
+      "frame": 414,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 415,
+      "c2s": "0cb73ab113"
+    },
+    {
+      "frame": 425,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 427,
+      "c2s": "0cb73abb13"
+    },
+    {
+      "frame": 437,
+      "c2s": "0cb93acb13"
+    },
+    {
+      "frame": 447,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 448,
+      "c2s": "0cb93acb13"
+    },
+    {
+      "frame": 458,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 460,
+      "c2s": "0cc53abb13"
+    },
+    {
+      "frame": 470,
+      "c2s": "0cd53acb13"
+    },
+    {
+      "frame": 480,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 481,
+      "c2s": "0cd53acb13"
+    },
+    {
+      "frame": 491,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 493,
+      "c2s": "0cc53abb13"
+    },
+    {
+      "frame": 503,
+      "c2s": "0cd53aaf13"
+    },
+    {
+      "frame": 513,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 514,
+      "c2s": "0cd53aaf13"
+    },
+    {
+      "frame": 524,
+      "c2s": "3c36000000ffffffff"
+    }
+  ]
+}

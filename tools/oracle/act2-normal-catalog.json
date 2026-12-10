@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "act": 2,
+  "difficulty": 0,
+  "excludedLevels": [133, 134, 135, 136],
+  "cells": [
+    {
+      "cellId": "a2g1-rocky-waste",
+      "group": "A2G1",
+      "title": "Lut Gholein and Rocky Waste primary seed wilderness sweep (numMon=3 pool: 91, 110, 373)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [40, 41],
+      "expectedMonsters": [78, 83, 91, 110, 373],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": true,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g1-rocky-waste-alt-seed",
+      "group": "A2G1",
+      "title": "Rocky Waste secondary seed for full 5-class pool coverage (numMon=3 pool: 78, 83, 110)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-fresh.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [40, 41],
+      "expectedMonsters": [78, 83, 91, 110, 373],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a2g1-stony-tomb-l1-l2",
+      "group": "A2G1",
+      "title": "Stony Tomb Level 1 and Level 2 descent and combat (4, 91, 276, 389)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [40, 41, 55, 59],
+      "expectedMonsters": [4, 91, 276, 389],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g1-sewers-l1-l2",
+      "group": "A2G1",
+      "title": "Sewers Level 1 and Level 2 descent and full 4-class pool clear (3, 29, 96, 173)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-fresh.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 3800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [40, 47, 48],
+      "expectedMonsters": [3, 29, 96, 173],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g1-a2q1-radament",
+      "group": "A2G1",
+      "title": "A2Q1 Radament's Lair full quest chain (Sewers L1-3 -> Radament -> Book of Skill -> Atma reward)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-fresh.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "quest-a2q1-radaments-lair",
+      "targetLevels": [40, 47, 48, 49],
+      "expectedMonsters": [3, 29, 83, 96, 173, 229, 385],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 9,
+          "requiredBitsMask": 8226,
+          "milestoneId": "a2q1-kill-radament",
+          "description": "Kill Radament (hcIdx=229) in L49 Sewers L3 (D2Game 0x6FCE7540 sets word 9 bits 1+5+13 = 0x2022 and drops Book of Skill 'ass ')"
+        },
+        {
+          "questWordIndex": 9,
+          "requiredBitsMask": 32,
+          "milestoneId": "a2q1-use-book",
+          "description": "Pick up Book of Skill ('ass ') from ground and consume via C2S 0x20 (D2Game 0x6FCF9BF0 clears word 9 bit 5 = 0x0020 and grants +1 skill point)"
+        },
+        {
+          "questWordIndex": 9,
+          "requiredBitsMask": 1,
+          "milestoneId": "a2q1-atma-reward",
+          "description": "Return to L40 Lut Gholein and talk to Atma (hcIdx=176, scroll 0x14E) to complete A2Q1 (D2Game 0x6FCE6E90 sets word 9 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a2g2-dry-hills",
+      "group": "A2G2",
+      "title": "Dry Hills primary seed wilderness sweep (numMon=3 pool: 79, 111, 394)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [42],
+      "expectedMonsters": [79, 84, 111, 394],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 42,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g2-dry-hills-alt-seed",
+      "group": "A2G2",
+      "title": "Dry Hills secondary seed for full 4-class pool coverage (numMon=3 pool: 84, 111, 394)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [42],
+      "expectedMonsters": [79, 84, 111, 394],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 42,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a2g2-far-oasis",
+      "group": "A2G2",
+      "title": "Far Oasis primary seed wilderness sweep (numMon=3 pool: 68, 87, 208 + 17:foulcrow3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [43],
+      "expectedMonsters": [17, 68, 87, 92, 111, 208],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 43,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g2-far-oasis-alt-seed",
+      "group": "A2G2",
+      "title": "Far Oasis secondary seed for full 6-class pool coverage (numMon=3 pool: 87, 92, 111)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12347,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [43],
+      "expectedMonsters": [17, 68, 87, 92, 111, 208],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 43,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g2-halls-of-the-dead-l1-l2",
+      "group": "A2G2",
+      "title": "Halls of the Dead Level 1 and Level 2 descent and 4-class pool clear (97, 101, 136, 374)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 3800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [42, 56, 57],
+      "expectedMonsters": [79, 84, 97, 101, 111, 136, 374, 394],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 42,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g2-a2q2-horadric-cube",
+      "group": "A2G2",
+      "title": "A2Q2 Milestone 1: Halls of the Dead L2->L3, operate Obj 354 and pick up Horadric Cube (box)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "quest-a2q2-horadric-staff",
+      "targetLevels": [57, 60],
+      "expectedMonsters": [83, 97, 101, 136, 374],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 57,
+        "stage": "acquire-cube",
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g2-a2q2-staff-of-kings",
+      "group": "A2G2",
+      "title": "A2Q2 Milestone 2: Maggot Lair L1-L3, kill Coldworm (284), operate Obj 356 and pick up Staff of Kings (msf)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5200,
+      "goal": "quest-a2q2-horadric-staff",
+      "targetLevels": [43, 62, 63, 64],
+      "expectedMonsters": [17, 68, 69, 87, 88, 92, 93, 111, 208, 284],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 43,
+        "stage": "acquire-staff",
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g3-lost-city",
+      "group": "A2G3",
+      "title": "Lost City primary seed wilderness sweep (numMon=3 pool: 30, 85, 395 + Dark Elder 9)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [44],
+      "expectedMonsters": [9, 30, 80, 85, 395],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 44,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g3-lost-city-alt-seed",
+      "group": "A2G3",
+      "title": "Lost City secondary seed for full 5-class pool coverage (numMon=3 pool: 9, 30, 80)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12352,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [44],
+      "expectedMonsters": [9, 30, 80, 85, 395],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 44,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g3-ancient-tunnels",
+      "group": "A2G3",
+      "title": "Ancient Tunnels trapdoor entry from Lost City and full clear (9, 31, 98, 390)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [65],
+      "expectedMonsters": [9, 31, 98, 390],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 44,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g3-claw-viper-temple",
+      "group": "A2G3",
+      "title": "Valley of Snakes and Claw Viper Temple L1 Unraveler seed sweep (74, 75, 98, 102)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12347,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [45, 58],
+      "expectedMonsters": [74, 75, 98, 102],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 44,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g3-a2q3-tainted-sun",
+      "group": "A2G3",
+      "title": "A2Q3 Tainted Sun full 3-milestone chain + A2Q2 Viper Amulet pickup (L44 eclipse -> L45/58/61 Obj 149 + vip -> Drognan 0x173)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12346,
+      "difficulty": 0,
+      "maxFrames": 6000,
+      "goal": "quest-a2q3-tainted-sun",
+      "targetLevels": [44, 45, 58, 61],
+      "expectedMonsters": [9, 30, 74, 75, 85, 98, 102, 395],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 11,
+          "requiredBitsMask": 4,
+          "milestoneId": "a2q3-enter-eclipse",
+          "description": "Enter L44 Lost City with w11 open to trigger Tainted Sun eclipse timer (D2Game 0x6FCE6AF0/0x6FCE3750 sets word 11 bit 2 = 0x0004)"
+        },
+        {
+          "questWordIndex": 11,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a2q3-smash-altar",
+          "description": "Operate Obj 149 Tainted Sun Altar in L61 Claw Viper Temple L2 (D2Game 0x6FCE76B0 sets word 11 bits 1+13 = 0x2002 and drops Viper Amulet 'vip ')"
+        },
+        {
+          "questWordIndex": 11,
+          "requiredBitsMask": 1,
+          "milestoneId": "a2q3-drognan-complete",
+          "description": "Return to L40 Lut Gholein and talk to Drognan (hcIdx=177, scroll 0x173) to complete A2Q3 (D2Game 0x6FCE6B30 sets word 11 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 44,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a2g3-harem-l2-sweep",
+      "group": "A2G3",
+      "title": "Harem Level 2 ascent from Palace Cellar L1 and full clear (174, 186, 382)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [52, 51],
+      "expectedMonsters": [31, 48, 174, 186, 382, 386],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 52,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g3-palace-cellar-sweep",
+      "group": "A2G3",
+      "title": "Palace Cellar L2-L3 combat sweep (31, 48, 186, 277, 390 + Fire Eye 31)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [53, 54],
+      "expectedMonsters": [31, 48, 174, 186, 277, 390],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 52,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g3-a2q4-harem-palace-arcane",
+      "group": "A2G3",
+      "title": "A2Q4 Milestones 1-2: Drognan 0x175 + Jerhyn 0x179 -> full walk L40->L50..L54 -> Obj 298 Arcane Portal -> L74 (w12 & 0x0020)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5600,
+      "goal": "quest-a2q4-arcane-sanctuary",
+      "targetLevels": [50, 51, 52, 53, 54],
+      "expectedMonsters": [31, 48, 174, 186, 277, 382, 386, 390],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 12,
+          "requiredBitsMask": 32,
+          "milestoneId": "a2q4-enter-arcane",
+          "description": "Walk L40 -> L50..L54 and enter Obj 298 Arcane Portal into L74 Arcane Sanctuary (D2Game 0x6FCE9190/0x6FCE3550 sets word 12 bit 5 = 0x0020)"
+        }
+      ],
+      "params": {
+        "stage": "enter-arcane",
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g4-arcane-sanctuary",
+      "group": "A2G4",
+      "title": "Arcane Sanctuary combat sweep covering full 3-class pool (40, 56, 131)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [74],
+      "expectedMonsters": [40, 56, 131],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 74,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g4-canyon-of-the-magi",
+      "group": "A2G4",
+      "title": "Canyon of the Magi primary seed wilderness sweep (numMon=3 pool: 26, 70, 376)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [46],
+      "expectedMonsters": [26, 70, 86, 94, 376],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 46,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a2g4-canyon-of-the-magi-alt-seed",
+      "group": "A2G4",
+      "title": "Canyon of the Magi secondary seed for full 5-class pool coverage (numMon=3 pool: 26, 86, 94)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12347,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [46],
+      "expectedMonsters": [26, 70, 86, 94, 376],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 46,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g4-a2q5-summoner-and-journal",
+      "group": "A2G4",
+      "title": "A2Q5 The Summoner (2/2) + A2Q4 Horazon's Journal (3/3): kill 250:summoner -> Obj 357 + C2S 0x31 0x18C -> Obj 60 to L46 -> Cain 0x1AD",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5400,
+      "goal": "quest-a2q5-the-summoner",
+      "targetLevels": [74, 46],
+      "expectedMonsters": [40, 56, 131, 250],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 13,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a2q5-kill-summoner",
+          "description": "Kill The Summoner (hcIdx=250) in L74 Arcane Sanctuary (D2Game 0x6FCE66B0/0x6FCE2F10 sets word 13 bits 1+13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 12,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a2q4-horazons-journal",
+          "description": "Operate Obj 357 Horazon's Journal + C2S 0x31 (0xFFFFFFFF, 0x18C) in L74 (D2Game 0x6FCE9A80/0x6FCE85A0 sets word 12 = 0x2001 and spawns Obj 60 portal to L46)"
+        },
+        {
+          "questWordIndex": 13,
+          "requiredBitsMask": 1,
+          "milestoneId": "a2q5-town-complete",
+          "description": "Take Obj 60 red portal to L46, return to L40 Lut Gholein, and talk to Deckard Cain (hcIdx=244, scroll 0x1AD) to complete A2Q5 (D2Game 0x6FCE67C0 sets word 13 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 74,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a2g5-tal-rasha-tomb-1-2",
+      "group": "A2G5",
+      "title": "Tal Rasha's Tomb 1 & 2 (L66, L67) false tomb sweep covering 94, 99, 103, 187",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [66, 67],
+      "expectedMonsters": [94, 99, 103, 187],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 46,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g5-tal-rasha-tomb-3-7",
+      "group": "A2G5",
+      "title": "Tal Rasha's Tomb 3 & 7 (L68, L72) sweep covering 41, 94, 99, 103, 131",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [68, 72],
+      "expectedMonsters": [41, 94, 99, 103, 131],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 46,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g5-tal-rasha-tomb-5-6",
+      "group": "A2G5",
+      "title": "Tal Rasha's Tomb 5 & 6 (L70, L71) false tomb sweep covering 94, 99, 103, 131, 187",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [70, 71],
+      "expectedMonsters": [94, 99, 103, 131, 187],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 46,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a2g5-a2q2-a2q6-true-tomb-duriel-act3",
+      "group": "A2G5",
+      "title": "A2Q2 Cube hst + Orifice Obj 152 (True Tomb L69) -> A2Q6 Duriel L73 -> Tyrael 0x12E -> Jerhyn 0x1BA -> Meshif 0x1C2 Sail to Act 3 L75",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "seed": 12358,
+      "difficulty": 0,
+      "maxFrames": 6400,
+      "goal": "quest-a2q6-seven-tombs-and-act3",
+      "targetLevels": [69, 73],
+      "expectedMonsters": [94, 99, 131, 211],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 10,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a2q2-open-orifice",
+          "description": "Insert Horadric Staff (hst) into Obj 152 Horadric Orifice in True Tomb L69 (C2S 0x13 -> 0x19 -> 0x44 sets word 10 = 0x2001, emits S2C 0x89 0x03, and spawns Obj 100 Duriel's Lair)"
+        },
+        {
+          "questWordIndex": 14,
+          "requiredBitsMask": 32,
+          "milestoneId": "a2q6-kill-duriel",
+          "description": "Enter Obj 100 into L73 Tal Rasha's Chamber and kill Duriel (hcIdx=211; D2Game 0x6FCE97D0 sets word 14 bit 5 = 0x0020 and opens Obj 153 Tyrael's Door)"
+        },
+        {
+          "questWordIndex": 14,
+          "requiredBitsMask": 8200,
+          "milestoneId": "a2q6-talk-tyrael",
+          "description": "Talk to Tyrael (hcIdx=251, scroll 0x12E) inside L73 (D2Game 0x6FCE8050/0x6FCE4C30 sets word 14 bits 3+13 = 0x2008 and spawns Obj 59 Town Portal)"
+        },
+        {
+          "questWordIndex": 14,
+          "requiredBitsMask": 16,
+          "milestoneId": "a2q6-talk-jerhyn",
+          "description": "Return to L40 Lut Gholein and talk to Jerhyn (hcIdx=201, scroll 0x1BA; D2Game 0x6FCE8050 sets word 14 bit 4 = 0x0010 and clears bit 3)"
+        },
+        {
+          "questWordIndex": 15,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a2q6-meshif-talk-and-sail",
+          "description": "Talk to Meshif (hcIdx=210, scroll 0x1C2) and sail east via C2S 0x38 menuOption=0 to L75 Kurast Docks (D2Game 0x6FCE8050/0x6FC56890 sets word 15 = 0x2001 and emits S2C 0x61 0x03)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 46,
+        "primarySkillId": 64,
+        "claimReward": true,
+        "travelToNextAct": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "k6s2c-act1-repair-merc-intro",
+  "description": "Act 1 Paladin with broken equipped buckler and Act 1 Rogue merc: repairs broken buckler at Charsi (S2C 0x7D SetItemState), then fights Blood Moor Fallen and Zombies to trigger combat level-up proc (S2C 0x9A SkillTriggeredOnLocation) and 8-bit mercenary experience (S2C 0xA1 MercExpByte).",
+  "seed": 12345,
+  "save": "tests/fixtures/oracle/k6-s2c/saves/k6s2c-act1-paladin.d2s",
+  "difficulty": 0,
+  "frames": 660,
+  "oracleSetGold": [
+    2,
+    250000
+  ],
+  "oracleSetExp": [
+    2,
+    19235251
+  ],
+  "inputs": [
+    {
+      "frame": 8,
+      "c2s": "0312160e17",
+      "note": "run north around tent"
+    },
+    {
+      "frame": 28,
+      "c2s": "0304160317",
+      "note": "pass Rogue Encampment waypoint"
+    },
+    {
+      "frame": 54,
+      "c2s": "03f2151317",
+      "note": "approach Charsi (#7)"
+    },
+    {
+      "frame": 104,
+      "c2s": "130100000007000000",
+      "note": "0x13 interact Charsi (#7)"
+    },
+    {
+      "frame": 110,
+      "c2s": "2f0100000007000000",
+      "note": "0x2F NpcInit Charsi (#7)"
+    },
+    {
+      "frame": 114,
+      "c2s": "38010000000700000000000000",
+      "note": "0x38 open Charsi trade window"
+    },
+    {
+      "frame": 118,
+      "c2s": "3507000000000000000000000000000080",
+      "note": "0x35 RepairAll broken equipped buckler (S2C 0x7D)"
+    },
+    {
+      "frame": 124,
+      "c2s": "300100000007000000",
+      "note": "0x30 close Charsi interaction"
+    },
+    {
+      "frame": 132,
+      "c2s": "0304160317",
+      "note": "run back past waypoint"
+    },
+    {
+      "frame": 162,
+      "c2s": "0312160e17",
+      "note": "run east around tent"
+    },
+    {
+      "frame": 192,
+      "c2s": "0314160617",
+      "note": "run north toward town gate"
+    },
+    {
+      "frame": 220,
+      "c2s": "032016fa16",
+      "note": "cross town bridge"
+    },
+    {
+      "frame": 248,
+      "c2s": "032116f716",
+      "note": "enter Blood Moor"
+    },
+    {
+      "frame": 278,
+      "c2s": "032216e416",
+      "note": "advance north in Blood Moor"
+    },
+    {
+      "frame": 308,
+      "c2s": "032216d316",
+      "note": "advance further north"
+    },
+    {
+      "frame": 338,
+      "c2s": "032116c316",
+      "note": "approach Blood Moor monster pack"
+    },
+    {
+      "frame": 368,
+      "c2s": "032016b916",
+      "note": "hold position outside monster pack"
+    },
+    {
+      "frame": 400,
+      "c2s": "3c71000000ffffffff",
+      "note": "0x3C select Concentration aura"
+    },
+    {
+      "frame": 406,
+      "c2s": "031e16ae16",
+      "note": "engage Blood Moor monster pack"
+    },
+    {
+      "frame": 450,
+      "c2s": "06010000000d000000",
+      "note": "attack Fallen #13"
+    },
+    {
+      "frame": 475,
+      "c2s": "06010000000e000000",
+      "note": "attack Fallen #14"
+    },
+    {
+      "frame": 500,
+      "c2s": "06010000000b000000",
+      "note": "attack Zombie #11 (level-up proc -> S2C 0x9A)"
+    },
+    {
+      "frame": 525,
+      "c2s": "06010000000c000000",
+      "note": "attack Fallen #12 (merc kills Zombie #10 -> S2C 0xA1)"
+    },
+    {
+      "frame": 550,
+      "c2s": "06010000000a000000",
+      "note": "attack Zombie #10"
+    },
+    {
+      "frame": 575,
+      "c2s": "06010000000b000000",
+      "note": "follow-up attack on Zombie #11"
+    },
+    {
+      "frame": 600,
+      "c2s": "06010000000c000000",
+      "note": "attack Fallen #12 (merc finishes #12 at f=621)"
+    },
+    {
+      "frame": 625,
+      "c2s": "06010000000d000000",
+      "note": "follow-up attack on Fallen #13"
+    }
+  ]
+}

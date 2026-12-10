@@ -1,0 +1,968 @@
+{
+  "schemaVersion": 1,
+  "act": 5,
+  "difficulty": 0,
+  "excludedLevels": [
+    133,
+    134,
+    135,
+    136
+  ],
+  "cells": [
+    {
+      "cellId": "a5g1-a5q1-shenk-larzuk",
+      "group": "A5G1",
+      "title": "A5Q1 Siege on Harrogath full 2-milestone quest chain (kill Shenk 479 SU#42 in L110 -> Larzuk 511 scroll 0x4E7A + C2S 0x38 socket white cap)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 1400,
+      "goal": "quest-a5q1-siege-on-harrogath",
+      "targetLevels": [
+        109,
+        111,
+        110
+      ],
+      "expectedMonsters": [
+        453,
+        479,
+        529
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 35,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a5q1-kill-shenk",
+          "description": "Kill Shenk the Overseer (479, SU#42) in L110 Bloody Foothills (word 35 bits 1+13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 35,
+          "requiredBitsMask": 1,
+          "milestoneId": "a5q1-larzuk-socket",
+          "description": "Complete Larzuk socket reward in Harrogath (511, scroll 0x4E7A + C2S 0x38 on cap -> word 35 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "primarySkillId": 64,
+        "itemCode": "cap",
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a5g1-bloody-foothills-seed1",
+      "group": "A5G1",
+      "title": "Harrogath town gate (Obj 449) into Bloody Foothills siege sweep + Dac Farren (494:imp3, 453:minion1, 529:deathmauler1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2900,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        109,
+        110
+      ],
+      "expectedMonsters": [
+        453,
+        494,
+        529
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g1-a5q2-rescue-barbarians",
+      "group": "A5G1",
+      "title": "A5Q2 Rescue on Mount Arreat full 2-milestone quest chain (destroy 3x 434:prisondoor in L111 -> Qual-Kehk 515 scroll 0x4E8E Ral/Ort/Tal)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4400,
+      "goal": "quest-a5q2-rescue-on-mt-arreat",
+      "targetLevels": [
+        109,
+        111
+      ],
+      "expectedMonsters": [
+        434,
+        435,
+        442,
+        492,
+        493
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 36,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a5q2-free-barbarians",
+          "description": "Destroy all 3 prison doors (434) in L111 Frigid Highlands (word 36 |= 0x2002 + reward tier bit)"
+        },
+        {
+          "questWordIndex": 36,
+          "requiredBitsMask": 1,
+          "milestoneId": "a5q2-qualkehk-runes",
+          "description": "Claim Qual-Kehk rune reward in Harrogath (515, scroll 0x4E8E -> Ral/Ort/Tal + word 36 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a5g1-arreat-plateau-thresh",
+      "group": "A5G1",
+      "title": "Arreat Plateau sweep and Thresh Socket (443:siegebeast3, 435:barricadetower, 454:minion2, 480:overseer2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        112
+      ],
+      "expectedMonsters": [
+        435,
+        443,
+        454,
+        480
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 112,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g1-abaddon-seed1",
+      "group": "A5G1",
+      "title": "Abaddon via L111 Red Portal (493:imp2, 508:bloodlord3, umon 480:overseer2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s",
+      "seed": 45678,
+      "difficulty": 0,
+      "maxFrames": 3400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        125
+      ],
+      "expectedMonsters": [
+        493,
+        508
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g1-pit-of-acheron-seed1",
+      "group": "A5G1",
+      "title": "Pit of Acheron via L112 Red Portal (481:overseer3, 507:bloodlord2, umon 509:bloodlord4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s",
+      "seed": 10029,
+      "difficulty": 0,
+      "maxFrames": 3000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        126
+      ],
+      "expectedMonsters": [
+        481,
+        507,
+        509
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 112,
+        "clearRoomsPerLevel": 14,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g2-a5q3-prison-of-ice",
+      "group": "A5G2",
+      "title": "A5Q3 Prison of Ice full 4-milestone quest chain (find Frozen Anya Obj 558 in L114 -> Malah 513 scroll 0x4E9F ice potion -> thaw Anya -> Malah 0x4EA4 tr2 + Anya 512 scroll 0x4EA8 rare)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 10044,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "quest-a5q3-prison-of-ice",
+      "targetLevels": [
+        113,
+        114
+      ],
+      "expectedMonsters": [
+        436,
+        447,
+        473,
+        501,
+        506
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 37,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a5q3-thaw-anya",
+          "description": "Thaw Frozen Anya (Obj 558) with Malah's ice potion (word 37 bits 1+13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 37,
+          "requiredBitsMask": 1793,
+          "milestoneId": "a5q3-malah-scroll-and-anya-rare",
+          "description": "Claim Malah Scroll of Resistance (513, scroll 0x4EA4 -> 0x0100 + tr2) and Anya rare (512, scroll 0x4EA8 -> 0x0601)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 113,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a5g2-crystalline-passage-seed1",
+      "group": "A5G2",
+      "title": "Crystalline Passage sweep via L113 waypoint (471:succubuswitch1, 501:frozenhorror1, 506:bloodlord1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        113
+      ],
+      "expectedMonsters": [
+        471,
+        501,
+        506
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 113,
+        "clearRoomsPerLevel": 10,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g2-glacial-trail-seed1",
+      "group": "A5G2",
+      "title": "Glacial Trail sweep via L115 waypoint (437:reanimatedhorde2, 502:frozenhorror2, 531:deathmauler3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2800,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        115
+      ],
+      "expectedMonsters": [
+        437,
+        502,
+        531
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 115,
+        "clearRoomsPerLevel": 10,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g2-drifter-cavern-seed1",
+      "group": "A5G2",
+      "title": "Drifter Cavern via L115 Warp (446:snowyeti1, 470:succubus2, umon 503:frozenhorror3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 10013,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        116
+      ],
+      "expectedMonsters": [
+        446,
+        470,
+        503
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 115,
+        "clearRoomsPerLevel": 10,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g2-drifter-cavern-seed2",
+      "group": "A5G2",
+      "title": "Drifter Cavern alt seed via L115 Warp (446:snowyeti1, 470:succubus2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 10005,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        116
+      ],
+      "expectedMonsters": [
+        446,
+        470
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 115,
+        "clearRoomsPerLevel": 10,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g2-frozen-tundra-seed1",
+      "group": "A5G2",
+      "title": "Frozen Tundra sweep via L117 waypoint (442:siegebeast2, 495:imp4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        117
+      ],
+      "expectedMonsters": [
+        442,
+        495
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 117,
+        "clearRoomsPerLevel": 8,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g2-infernal-pit-seed1",
+      "group": "A5G2",
+      "title": "Infernal Pit via L117 Red Portal (482:overseer4, 495:imp4, umon 510:bloodlord5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        127
+      ],
+      "expectedMonsters": [
+        482,
+        495,
+        510
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 117,
+        "clearRoomsPerLevel": 14,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g3-temple-pindleskin-anguish",
+      "group": "A5G3",
+      "title": "Anya Red Portal (0x4EA9 -> Obj 60) into L121 Nihlathak's Temple (Pindleskin 440) and L122 Halls of Anguish (438, 507)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-q3-done-wp-halls.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        121,
+        122
+      ],
+      "expectedMonsters": [
+        438,
+        440,
+        507
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g3-halls-of-pain-seed1",
+      "group": "A5G3",
+      "title": "L123 Halls of Pain WP sweep seed 12345 (439:reanimatedhorde4, 530:deathmauler2, 546:putriddefiler1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-q3-done-wp-halls.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        123
+      ],
+      "expectedMonsters": [
+        439,
+        530,
+        546
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 8,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g3-halls-of-pain-seed2",
+      "group": "A5G3",
+      "title": "L123 Halls of Pain WP multi-seed sweep seed 23456 (439:reanimatedhorde4, 530:deathmauler2, 546:putriddefiler1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-q3-done-wp-halls.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 3000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        123
+      ],
+      "expectedMonsters": [
+        439,
+        530,
+        546
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 8,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g3-halls-of-vaught-seed1",
+      "group": "A5G3",
+      "title": "L124 Halls of Vaught multi-wing sweep seed 23456 (458:minion6, 472:succubus4, 547:putriddefiler2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-q3-done-wp-halls.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        124
+      ],
+      "expectedMonsters": [
+        458,
+        472,
+        547
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g3-a5q4-nihlathak-personalize",
+      "group": "A5G3",
+      "title": "A5Q4 Betrayal of Harrogath full 2-milestone quest chain (kill 526:nihlathakboss in L124 -> Anya 512 scroll 0x4EB4 + C2S 0x38 personalize white cap)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-q3-done-wp-halls.d2s",
+      "seed": 99999,
+      "difficulty": 0,
+      "maxFrames": 8000,
+      "goal": "quest-a5q4-betrayal-of-harrogath",
+      "targetLevels": [
+        124
+      ],
+      "expectedMonsters": [
+        458,
+        472,
+        526,
+        547
+      ],
+      "expectedSkills": [
+        42,
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 38,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a5q4-kill-nihlathak",
+          "description": "Kill Nihlathak (526) in L124 Halls of Vaught (word 38 bits 1+13 = 0x2002)"
+        },
+        {
+          "questWordIndex": 38,
+          "requiredBitsMask": 1,
+          "milestoneId": "a5q4-anya-personalize",
+          "description": "Complete Anya personalization reward in Harrogath (512, scroll 0x4EB4 + C2S 0x38 on cap -> word 38 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "primarySkillId": 47,
+        "itemCode": "cap",
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a5g4-ancients-way-seed1",
+      "group": "A5G4",
+      "title": "L118 Ancients' Way WP sweep seed 10001 (503:frozenhorror3, 506:bloodlord1, 531:deathmauler3, elite-only 469:succubus1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-ancients.d2s",
+      "seed": 10001,
+      "difficulty": 0,
+      "maxFrames": 4000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        118
+      ],
+      "expectedMonsters": [
+        469,
+        503,
+        506,
+        531
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g4-ancients-way-seed2",
+      "group": "A5G4",
+      "title": "L118 Ancients' Way WP multi-seed sweep seed 23456 (503:frozenhorror3, 506:bloodlord1, 531:deathmauler3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-ancients.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 4000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        118
+      ],
+      "expectedMonsters": [
+        503,
+        506,
+        531
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g4-icy-cellar-seed1",
+      "group": "A5G4",
+      "title": "L119 Icy Cellar via L118 stairs seed 10002 (438:reanimatedhorde3, 449:snowyeti4, 471:succubus3, elite-only 473:succubus5 and 533:deathmauler5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-ancients-rite.d2s",
+      "seed": 10002,
+      "difficulty": 0,
+      "maxFrames": 6000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        119
+      ],
+      "expectedMonsters": [
+        438,
+        449,
+        471,
+        473,
+        533
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g4-icy-cellar-seed2",
+      "group": "A5G4",
+      "title": "L119 Icy Cellar via L118 stairs multi-seed seed 10003 (438:reanimatedhorde3, 449:snowyeti4, 471:succubus3, elite-only 473:succubus5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-ancients-rite.d2s",
+      "seed": 10003,
+      "difficulty": 0,
+      "maxFrames": 6000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        119
+      ],
+      "expectedMonsters": [
+        438,
+        449,
+        471,
+        473
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g4-a5q5-rite-of-passage",
+      "group": "A5G4",
+      "title": "A5Q5 Rite of Passage full 2-milestone quest chain (L118 -> L120 Arreat Summit, Obj 546 altar + C2S 0x31 0x4E22 wakes 540/541/542, defeat all three, open Obj 547 Worldstone Keep door)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-ancients-rite.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 12000,
+      "goal": "quest-a5q5-rite-of-passage",
+      "targetLevels": [
+        120
+      ],
+      "expectedMonsters": [
+        540,
+        541,
+        542
+      ],
+      "expectedSkills": [
+        42,
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 39,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a5q5-defeat-ancients",
+          "description": "Defeat all 3 Ancients in L120 (word 39 = 0x2001 + unlocks Obj 547)"
+        }
+      ],
+      "params": {
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g5-wsk2-and-wsk1-seed1",
+      "group": "A5G5",
+      "title": "L129 Worldstone Keep L2 (WP) and L128 Worldstone Keep L1 sweep seed 12345 (459, 466, 440, 475, 548 + 545:baaltaunt preset)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-wsk2.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        129,
+        128
+      ],
+      "expectedMonsters": [
+        440,
+        459,
+        466,
+        545,
+        548
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g5-wsk2-and-wsk1-seed2",
+      "group": "A5G5",
+      "title": "L129 Worldstone Keep L2 (WP) and L128 Worldstone Keep L1 multi-seed sweep seed 77777 (459, 466, 440, 475, 548 + 545:baaltaunt preset)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-wsk2.d2s",
+      "seed": 77777,
+      "difficulty": 0,
+      "maxFrames": 4600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        129,
+        128
+      ],
+      "expectedMonsters": [
+        440,
+        459,
+        466,
+        475,
+        545,
+        548
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g5-wsk3-seed1",
+      "group": "A5G5",
+      "title": "L130 Worldstone Keep L3 sweep seed 12345 (496:imp5, 510:bloodlord5, 549:putriddefiler4 + 545:baaltaunt preset)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-baal-ready.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        130
+      ],
+      "expectedMonsters": [
+        496,
+        510,
+        545,
+        549
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g5-wsk3-seed2",
+      "group": "A5G5",
+      "title": "L130 Worldstone Keep L3 multi-seed sweep seed 77777 (496:imp5, 510:bloodlord5, 549:putriddefiler4 + 545:baaltaunt preset)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-baal-ready.d2s",
+      "seed": 77777,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        130
+      ],
+      "expectedMonsters": [
+        496,
+        510,
+        545,
+        549
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 6,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g5-throne-sweep-seed1",
+      "group": "A5G5",
+      "title": "L131 Throne of Destruction sweep seed 77777 (476:succubuswitch3, 510:bloodlord5, 543:baalthrone)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-baal-ready.d2s",
+      "seed": 77777,
+      "difficulty": 0,
+      "maxFrames": 5400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [
+        131
+      ],
+      "expectedMonsters": [
+        476,
+        510,
+        543
+      ],
+      "expectedSkills": [
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a5g5-a5q6-baal-endgame",
+      "group": "A5G5",
+      "title": "A5Q6 Eve of Destruction full 3-milestone quest chain (L131 5 Baal waves 62/105/557/558/571 -> Obj 563 -> L132 544:baalcrab + 562:baaltentacle1 -> Obj 565 Destruction's End S2C 0x61 0x07 + w40 & 0x0400)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a5-baal-ready.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 20000,
+      "goal": "quest-a5q6-eve-of-destruction",
+      "targetLevels": [
+        131,
+        132
+      ],
+      "expectedMonsters": [
+        62,
+        105,
+        476,
+        510,
+        543,
+        544,
+        557,
+        558,
+        562,
+        571
+      ],
+      "expectedSkills": [
+        42,
+        47,
+        53,
+        64
+      ],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 40,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a5q6-kill-baal",
+          "description": "Kill Baal (544:baalcrab) in L132 Worldstone Chamber (word 40 bits 0+13 = 0x2001)"
+        },
+        {
+          "questWordIndex": 40,
+          "requiredBitsMask": 1024,
+          "milestoneId": "a5q6-destruction-end-portal",
+          "description": "Enter Obj 565 Destruction's End portal -> L109 + S2C 0x61 0x07 + word 40 bit 10 = 0x0400"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "primarySkillId": 53,
+        "travelToNextAct": true
+      }
+    }
+  ]
+}

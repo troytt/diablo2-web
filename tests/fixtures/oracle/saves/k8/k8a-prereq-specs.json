@@ -1,0 +1,140 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 1,
+      "unlockWaypointAreaIds": [1, 40],
+      "questWords": {
+        "6": 1,
+        "7": 1
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a2-fresh.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 1,
+      "unlockWaypointAreaIds": [1, 40, 48, 42, 57, 43],
+      "questWords": {
+        "6": 1,
+        "7": 1
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-dryhills-oasis.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 1,
+      "unlockWaypointAreaIds": [1, 40, 48, 42, 57, 43, 44, 52],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "11": 0,
+        "12": 0
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-lostcity-palace.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 1,
+      "unlockWaypointAreaIds": [1, 40, 48, 42, 57, 43, 44, 52, 74, 46],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "11": 1,
+        "12": 0
+      },
+      "items": [
+        {
+          "code": "box"
+        },
+        {
+          "code": "msf",
+          "quality": 2,
+          "ilvl": 12
+        },
+        {
+          "code": "vip",
+          "quality": 2,
+          "ilvl": 12
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 2,
+      "unlockWaypointAreaIds": [1, 40, 75],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 2,
+      "unlockWaypointAreaIds": [1, 40, 75, 76, 77, 78],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 2,
+      "unlockWaypointAreaIds": [1, 40, 75, 76, 77, 78, 79, 80, 81, 83],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1
+      },
+      "items": [
+        {
+          "code": "box"
+        },
+        {
+          "code": "qey"
+        },
+        {
+          "code": "qbr"
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 2,
+      "unlockWaypointAreaIds": [1, 40, 75, 76, 77, 78, 79, 80, 81, 83, 101],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "18": 1,
+        "21": 1
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-durance2.d2s"
+    }
+  ]
+}

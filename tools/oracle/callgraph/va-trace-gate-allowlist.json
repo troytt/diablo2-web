@@ -1,0 +1,1509 @@
+{
+  "description": "Individual existing statements that trip a general code-shape rule of the VA-trace gate and are accepted after review. Each entry is deduplicated and pinned to its exact enclosing top-level symbol (enclosingSymbol), exact statement text (SHA-256 of category + whitespace-normalised statement), and exact occurrence count (default 1); missing symbols, duplicates, relocated statements, stale/underused entries, and cloned/overused statements fail the gate. Entries can never accept a hit-API violation. Files with DYNAMIC_IMPORT, DYNAMIC_EVAL, or src/client/ META_ACCESS entries are additionally importer-restricted via allowedImporterPrefixes (fail-closed default []) and cannot be reached from trace-driving harnesses or Vitest setupFiles.",
+  "entries": [
+    {
+      "file": "plugins/kill-stats/kill-tracker.ts",
+      "enclosingSymbol": "KillTracker",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "d89263e0f2fc843c2f6e5c1c80a552ae065045fbf733c337a2ad7b55aee3e55c",
+      "statement": "this.windowLike = options.windowLike !== undefined ? options.windowLike : typeof globalThis.window !== 'undefined' ? (globalThis.window as unknown as KillTra..."
+    },
+    {
+      "file": "plugins/run-timer/run-timer.ts",
+      "enclosingSymbol": "formatRunSummary",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "4c0876a2abc9a5944d7d51a8fc3ee5dc172cb725a344c5b55c911528495d3001",
+      "statement": "return parts.filter(Boolean).join(' · ') || (isEnglish ? 'No runs yet' : '暂无记录')",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-inline array variable; content-pinned to prevent mutated-array builtin leaks."
+    },
+    {
+      "file": "showcase/shared/replay-widget.ts",
+      "enclosingSymbol": "mountSharedReplayWidget",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "1877c31548fa9de6697ed9439b32e5fe9bc55b4f188085a17a77f4f3dc30d976",
+      "statement": "const [ta, ia] = a.split(':').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "showcase/shared/replay-widget.ts",
+      "enclosingSymbol": "mountSharedReplayWidget",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "70d09c1ad35a3dce27849f689e2ab1d0bbfb5e615543e67f438105873ab198b5",
+      "statement": "const [tb, ib] = b.split(':').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/baker/audit/verify-audio-113c.ts",
+      "enclosingSymbol": "parseIntListExport",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "5230467411415abf6164d707ee08fb4111a9d90bac385c53ce079863a59d78a6",
+      "statement": "return m[1] .split(',') .map((s) => s.trim()) .filter((s) => s.length > 0) .map(Number) .filter((n) => Number.isInteger(n))",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/baker/audit/verify-audio-113c.ts",
+      "enclosingSymbol": "parseUnshippedMonsterIdsFromSource",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "5230467411415abf6164d707ee08fb4111a9d90bac385c53ce079863a59d78a6",
+      "statement": "return m[1] .split(',') .map((s) => s.trim()) .filter((s) => s.length > 0) .map(Number) .filter((n) => Number.isInteger(n))",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/baker/audit/verify-packs.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "48ccc16b91a9d089399108986556d3045c069a470849dae8df2e459e4b70e492",
+      "statement": "const [from, to] = key.split('>').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/baker/io/sidecar-compression.ts",
+      "enclosingSymbol": "acceptsNegotiatedToken",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "76b3d8ac912d2ea310e264bdb3b629ea603092e6fc56b2def0e7df145e241759",
+      "statement": "const segments = rawPart .split(';') .map((s) => s.trim()) .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/client/config/site-config.ts",
+      "enclosingSymbol": "loadSiteConfig",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "1ef8ad37d13e43eaf6f9847beec9c6fc80e113d6d0dbb3067f5538c321a4401a",
+      "statement": "const fetchImpl = options?.fetchFn ?? (typeof globalThis.fetch === 'function' ? globalThis.fetch.bind(globalThis) : undefined)",
+      "why": "Browser client binds native fetch to globalThis for illegal-invocation safety."
+    },
+    {
+      "file": "src/client/main.ts",
+      "enclosingSymbol": "startPlayApp",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "d35f2de037fd87a3085c5187e4d823c00bfcfe2517c3ed46f7a9de2ad6012b63",
+      "statement": "noteError(args.map(String).join(' '))",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/client/render/character-skin-cache.ts",
+      "enclosingSymbol": "CharacterSkinService",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "2ddf50e891fd284a27638e0116a744436b500b4946c7fcda62ecdf946f158075",
+      "statement": "this.fetchFn = options.fetchFn ?? (typeof globalThis.fetch === 'function' ? globalThis.fetch.bind(globalThis) : undefined)",
+      "why": "Browser client binds native fetch to globalThis for illegal-invocation safety."
+    },
+    {
+      "file": "src/client/scene/entity-art-loader.ts",
+      "enclosingSymbol": "EntityArtCache",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "cc95e685c11063aeae0233b6bab7aba81c6877362315109058879f987f998e41",
+      "statement": "this.fetchFn = rendererOrOptions.fetchFn ?? (typeof fetch !== 'undefined' ? fetch.bind(globalThis) : ((() => Promise.reject(new Error('fetch unavailable'))) ...",
+      "why": "Browser client binds native fetch to globalThis for illegal-invocation safety."
+    },
+    {
+      "file": "src/client/scene/entity-art-loader.ts",
+      "enclosingSymbol": "EntityArtCache",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "f55863b7949936df99290ecc1a692d5ecb87c684fcf3842d7a87e456dce33d39",
+      "statement": "this.fetchFn = typeof fetch !== 'undefined' ? fetch.bind(globalThis) : (() => Promise.reject(new Error('fetch unavailable'))) as unknown as typeof fetch",
+      "why": "Browser client binds native fetch to globalThis for illegal-invocation safety."
+    },
+    {
+      "file": "src/client/toolbar/toolbar.ts",
+      "enclosingSymbol": "Toolbar",
+      "category": "META_ACCESS",
+      "sha256": "b6db5dc48b4b082a74fcb5c4b3d4bbede1f767870039eedb3c4654442fe22490",
+      "statement": "const proto = Object.getPrototypeOf(root) as Record<string, unknown> | null",
+      "count": 2,
+      "allowedImporterPrefixes": [
+        "src/client/",
+        "tests/client/",
+        "tests/automap-radar-881.test.ts",
+        "tests/escape-options-menu.test.ts",
+        "tests/plugins/drop-tracker.test.ts",
+        "tests/plugins/registry.test.ts",
+        "tests/sw/asset-cache.test.ts"
+      ],
+      "why": "Browser UI walks the prototype chain of a local settings object to list its keys."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "4d034ccf877062dd655041f62ab37b37785516f7c0d558507d3ee594933aab9f",
+      "statement": "const origFetch = globalThis.fetch.bind(globalThis)",
+      "why": "Browser boot progress wraps global fetch for asset loading progress telemetry."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "META_ACCESS",
+      "sha256": "2db87c48fbab4de5de38b5daecc589e2b30a83f7fa3b50cfd2d3916511878af2",
+      "statement": "const desc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src')",
+      "count": 2,
+      "allowedImporterPrefixes": [
+        "src/client/",
+        "tests/client/",
+        "tests/boot-progress.test.ts"
+      ],
+      "why": "Browser boot progress reads HTMLImageElement.prototype.src descriptor for image progress."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "META_ACCESS",
+      "sha256": "39a34c7de186e5d9375df159eedf0bcf33b75c354425ceab7968ffd623ac3e69",
+      "statement": "Object.defineProperty(HTMLImageElement.prototype, 'src', this.originalImgSrcDescriptor)",
+      "allowedImporterPrefixes": [
+        "src/client/",
+        "tests/client/",
+        "tests/boot-progress.test.ts"
+      ],
+      "why": "Browser boot progress restores DOM HTMLImageElement.prototype.src on teardown."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "META_ACCESS",
+      "sha256": "871decafd302785d70897c4ef996910684431e8f95d6d88f79a580caa6f71019",
+      "statement": "if (typeof HTMLImageElement !== 'undefined' && HTMLImageElement.prototype) { const desc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src') ...",
+      "allowedImporterPrefixes": [
+        "src/client/",
+        "tests/client/",
+        "tests/boot-progress.test.ts"
+      ],
+      "why": "Browser boot progress checks HTMLImageElement.prototype presence in DOM environment."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "META_ACCESS",
+      "sha256": "dcc39b3a99aac5e03e133f67a744bf0b06c767aa15121216d33806fb61c3d7fc",
+      "statement": "Object.defineProperty(HTMLImageElement.prototype, 'src', { configurable: true, enumerable: desc.enumerable ?? true, get(): string { return desc.get!.call(thi...",
+      "allowedImporterPrefixes": [
+        "src/client/",
+        "tests/client/",
+        "tests/boot-progress.test.ts"
+      ],
+      "why": "Browser boot progress instruments DOM HTMLImageElement.prototype.src during boot."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "2fa25f9447c8e5319c43a145fc188fa2b51e9520f7df7a518c14e70be677d5ca",
+      "statement": "Object.defineProperty(HTMLImageElement.prototype, 'src', { configurable: true, enumerable: desc.enumerable ?? true, get(): string { return desc.get!.call(thi...",
+      "why": "Browser boot progress instruments DOM HTMLImageElement.prototype.src during boot."
+    },
+    {
+      "file": "src/client/ui/boot-progress.ts",
+      "enclosingSymbol": "BootProgressTracker",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "4cf26aafa701da2f163104f52a6f42e5f8fe38718206328aa0562de98246626e",
+      "statement": "Object.defineProperty(HTMLImageElement.prototype, 'src', this.originalImgSrcDescriptor)",
+      "why": "Browser boot progress restores DOM HTMLImageElement.prototype.src on teardown."
+    },
+    {
+      "file": "src/client/ui/character-sheet.ts",
+      "enclosingSymbol": "CharacterSheetPanel",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "5d0246e697afb167da01a319245df0bd24f2df864883c4ecfdb2dc80ba0036a9",
+      "statement": "const labelLines = rawLabel.split('\\n').map(s => s.trim()).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/client/ui/character-sheet.ts",
+      "enclosingSymbol": "CharacterSheetPanel",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "8353059f61634f6745a5d946e9a2f62b17530b6b70d37ddb72fbf328e4a2beb1",
+      "statement": "const arParts = arTemplate.replace('%s', '').trim().split('\\n').filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/client/ui/character-sheet.ts",
+      "enclosingSymbol": "CharacterSheetPanel",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "9774e80c75ba78904648314a9357fbe272300c3da6d9d8d938a632ddafb58725",
+      "statement": "return raw.split(/\\r?\\n/).filter(Boolean)",
+      "count": 2,
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/common/formats/reader.ts",
+      "enclosingSymbol": "FormatError",
+      "category": "META_ACCESS",
+      "sha256": "940d69810f4ef0118b88e58ea53ae7837c09093110cc40fcfaaa05002d1977b1",
+      "statement": "Object.setPrototypeOf(this, new.target.prototype);",
+      "why": "Custom Error subclasses restore their own prototype chain using new.target.prototype."
+    },
+    {
+      "file": "src/common/formats/reader.ts",
+      "enclosingSymbol": "InvalidFieldError",
+      "category": "META_ACCESS",
+      "sha256": "940d69810f4ef0118b88e58ea53ae7837c09093110cc40fcfaaa05002d1977b1",
+      "statement": "Object.setPrototypeOf(this, new.target.prototype);",
+      "why": "Custom Error subclasses restore their own prototype chain using new.target.prototype."
+    },
+    {
+      "file": "src/common/formats/reader.ts",
+      "enclosingSymbol": "TruncatedDataError",
+      "category": "META_ACCESS",
+      "sha256": "940d69810f4ef0118b88e58ea53ae7837c09093110cc40fcfaaa05002d1977b1",
+      "statement": "Object.setPrototypeOf(this, new.target.prototype);",
+      "why": "Custom Error subclasses restore their own prototype chain using new.target.prototype."
+    },
+    {
+      "file": "src/common/items/gems-data.ts",
+      "enclosingSymbol": "getSocketableSlotLines",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "3965d0634ebc141be5925071b41622beb75cdcae04c3037c210a95677b631e0e",
+      "statement": "return text .split(/,\\s*/) .map((s) => s.trim()) .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/common/items/gems.ts",
+      "enclosingSymbol": "parseGemsTable",
+      "category": "META_ACCESS",
+      "sha256": "16aad7b9c45d440844c2ee365749d9b2d86dbb6b13e0616f91ba633807ed4293",
+      "statement": "return Reflect.get(target, prop, receiver)",
+      "why": "Pass-through getter inside the read-only Gems.txt Proxy above."
+    },
+    {
+      "file": "src/common/items/gems.ts",
+      "enclosingSymbol": "parseGemsTable",
+      "category": "META_ACCESS",
+      "sha256": "ef1be3eaf0fa5118efae042b5a5f18ff03ea233bbd7209b40f712295976a3429",
+      "statement": "return new Proxy(tableObj, { get(target, prop, receiver) { if (typeof prop === 'string' && /^\\d+$/.test(prop)) { return all[Number(prop)] } return Reflect.ge...",
+      "why": "Read-only numeric-index adapter over Gems.txt table."
+    },
+    {
+      "file": "src/common/items/item-bridge.ts",
+      "enclosingSymbol": "onlineItemDataToUiInventoryItem",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "f2c25810736cd1966e6463625972c0d1616e52aa8831a6dc9d2a4c9d4f212b78",
+      "statement": "const childDomainItems = childUiItems && childUiItems.length > 0 ? childUiItems.map(u => u.rawItem!).filter(Boolean) : undefined",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/common/items/item-ratio.ts",
+      "enclosingSymbol": "parseItemRatioTable",
+      "category": "META_ACCESS",
+      "sha256": "ccfbe4055d956b13b07a07401a00bc75c810d28d71dda2289e0f6a1125a82338",
+      "statement": "const fn = cell(table, rawRow, 'Function')",
+      "why": "'Function' is a column header of ItemRatio.txt, passed to a table-cell reader."
+    },
+    {
+      "file": "src/common/items/runeword-advice.ts",
+      "enclosingSymbol": "ALL",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "f615d89afd0129d9fc8736b7a5c70acfc43e30e4725de88993a93dc5b9af580d",
+      "statement": "const ALL = CANONICAL_RUNES_TABLE.complete.map((rw) => ({ name: rw.runeName, runes: rw.runes.filter(Boolean), itypes: rw.itypes.filter(Boolean), levelreq: Ma...",
+      "count": 3,
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/common/skills/skill-calc-engine.ts",
+      "enclosingSymbol": "createLazyEffLevels",
+      "category": "META_ACCESS",
+      "sha256": "5c0a49df6245aed9a0fd429e224d95e35b77e94b8b12d2459e5ce8d5ecc45438",
+      "statement": "return new Proxy(cache, { get(target, prop): number | undefined { if (prop in target) { return target[prop as unknown as number] } if (typeof prop === 'strin...",
+      "why": "Lazy numeric cache lookup Proxy for skill calculation parameters."
+    },
+    {
+      "file": "src/common/skills/skill-calc-engine.ts",
+      "enclosingSymbol": "deserializeBuildFromHash",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "dc509f9f1529e4d83532c309768a6b648fc1d67b7e88347e6386ea229c0dbb6c",
+      "statement": "const t = val.split(',').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/common/units/monsters-data.ts",
+      "enclosingSymbol": "MONSTER_TABLE",
+      "category": "META_ACCESS",
+      "sha256": "65854a1a7868f73cfe62d0b7e37eb227d3275b67dd0aead5dc03ee19f673aa10",
+      "statement": "export const MONSTER_TABLE: ReadonlyMap<string, MonsterKind> & Readonly<Record<string, MonsterKind>> = new Proxy( new Map<string, MonsterKind>(), { get(_targ...",
+      "why": "Lazy-initialized read-only Map/Record facade for MonStats table."
+    },
+    {
+      "file": "src/common/units/monsters-data.ts",
+      "enclosingSymbol": "MONSTER_TABLE",
+      "category": "META_ACCESS",
+      "sha256": "c2a4d431c2ab86ca3d4acea98aaed9060e5032262da55c4f420ef37d6e1d3183",
+      "statement": "const value = Reflect.get(byId, prop, byId)",
+      "why": "Pass-through Map lookup inside MONSTER_TABLE Proxy above."
+    },
+    {
+      "file": "src/common/world/level-names-zh.ts",
+      "enclosingSymbol": "toTitleCase",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "74a1d91928193283548f8ae8e747d0d64a417520dcd4ebafdb30f5d6590fa8a2",
+      "statement": "return clean .split(/[-_\\s]+/) .filter(Boolean) .map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()) .join(' ')",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/d2kern-113c/common/items.ts",
+      "enclosingSymbol": "buildUnitAnimCodeUpper113c",
+      "category": "META_ACCESS",
+      "sha256": "16aad7b9c45d440844c2ee365749d9b2d86dbb6b13e0616f91ba633807ed4293",
+      "statement": "return Reflect.get(target, prop, receiver)",
+      "why": "Pass-through read inside the local memory view Proxy below."
+    },
+    {
+      "file": "src/d2kern-113c/common/items.ts",
+      "enclosingSymbol": "buildUnitAnimCodeUpper113c",
+      "category": "META_ACCESS",
+      "sha256": "34d636353988d2d105d7b878a9e5e590b0615ea4573c93a0aa82fe53b9a1d447",
+      "statement": "const mProxy = new Proxy(m, { get(target, prop, receiver) { if (prop === 'setU32') { return (addr: number, val: number): void => { if ((addr >>> 0) === SCRAT...",
+      "why": "Write-intercepting memory view used by one item routine; wraps local kernel memory only."
+    },
+    {
+      "file": "src/d2kern-113c/common/skills.ts",
+      "enclosingSymbol": "stateMaskWordsAt",
+      "category": "META_ACCESS",
+      "sha256": "b6952b29e3a4948652b8fc2c995ce8dc2a12766cc925210566ba04b3fbe5d243",
+      "statement": "Object.defineProperty(view, i, { get: () => m.u32((pMaskWords + i * 4) >>> 0) })",
+      "why": "Lazy indexed getter on a local array view of skill mask words."
+    },
+    {
+      "file": "src/server/engine/game-instance.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "c5a9e2a46f6c79a2ed5c909165748360ba36fe70dad727e817f578562c22756b",
+      "statement": "Object.assign( GameInstance.prototype, areaAndSessionMethods, itemStatsAndDropsMethods, worldSpawningAndAoiMethods, frameAndCommandsMethods, playerCombatAndV...",
+      "why": "Attaches modular GameInstance method mixins onto GameInstance.prototype."
+    },
+    {
+      "file": "src/server/engine/game-instance.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "0113045c3153991f1405eea7698882afdb5f46585f93a252070c5587dc164032",
+      "statement": "Object.assign( GameInstance.prototype, areaAndSessionMethods, itemStatsAndDropsMethods, worldSpawningAndAoiMethods, frameAndCommandsMethods, playerCombatAndV...",
+      "why": "Attaches modular GameInstance method mixins onto GameInstance.prototype."
+    },
+    {
+      "file": "src/server/items/cube-engine-113c.ts",
+      "enclosingSymbol": "buildCreatedOutput113c",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "a98d54d57bae3ad731b107963682e538658ba6279cc8a97150cd7c6c775f5a23",
+      "statement": "const parts = outSpec.split(',').map((s) => s.trim()).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/server/items/cube-engine-113c.ts",
+      "enclosingSymbol": "buildUseitemOutput113c",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "0bde2f5b66c19c79de1cc1dcca18f82cfadd30baa3d4a69dc001dddcc9f19599",
+      "statement": "const parts = outSpec.split(',').map((s) => s.trim().toLowerCase()).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "src/server/items/cube-engine-113c.ts",
+      "enclosingSymbol": "parseInputDescriptor113c",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "983066e1bd982e02456a6d713105bfc5250a8918ca302a2a8c23ac95c6695510",
+      "statement": "const parts = trimmed.split(',').map((s) => s.trim().toLowerCase()).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/act5-quests-audit.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "a1e43af7512c173df18c69f4e8ef13cfa9306941dbfbd724c4f693240890189e",
+      "statement": "expect(obj!.cycleAnim).toEqual(txt!.cycleAnim.map(Boolean))",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/attack-skill.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "10eb56f0da82f7e9cfb8c98c38090ca942db4a157c833b6f4e9ca976e9ec4f57",
+      "statement": "const randomSpy = vi.spyOn(Math, 'random').mockReturnValue(0.05)",
+      "count": 2
+    },
+    {
+      "file": "tests/audio/e2e/harness-113c.ts",
+      "enclosingSymbol": "loadProductModule",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "daf933f5e693512cd275e596de6117a9be9d61d00f3b925e48a839bd613bf42d",
+      "statement": "return (await import(/* @vite-ignore */ pathToFileURL(abs).href)) as Record<string, unknown>",
+      "allowedImporterPrefixes": [
+        "tests/audio/e2e/",
+        "tests/audio/d2gs-play-sound-113c.test.ts",
+        "tests/audio/music-streamer-113c.test.ts",
+        "tests/audio/sound-environ-113c-r2.test.ts",
+        "tests/audio/summon-cross-act-regression.test.ts",
+        "tests/client/perf-ground-items-lobby.test.ts"
+      ],
+      "why": "Audio end-to-end harness dynamically loads audio product modules; strictly isolated to tests/audio/e2e/ and the five explicitly listed audio/client unit test importers."
+    },
+    {
+      "file": "tests/audio/e2e/m21-p4-environ-weather.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "ed9fcd8a358b8a2a55b0cb5e5f5e9000428b8fd05cee4ed81493c05a60d54a2e",
+      "statement": "const seenActs = new Set<number>([ ...preloadedActs, ...preloadedPacks .map((p) => /^sfx-ambient-act([1-5])/.exec(p)?.[1]) .filter((x): x is string => x !== ...",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/audio/ui-object-missile-sounds-991.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "090a8fd9752933110b43d91d3068e5f44d774e9b7a2b416bc19851704a931ce8",
+      "statement": "expect(OBJECT_SOUNDS_113C.filter(Boolean)).toHaveLength(453)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/baker/sidecar-compression.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "1e6038c4d344bacc2e7efd04e36ba5be4f4ffcbe45ad79653ef3c2645330f462",
+      "statement": "vi.stubGlobal('fetch', async (url: string) => { const cleanUrl = decodeURIComponent(url) requestedUrls.push(cleanUrl) if (cleanUrl.endsWith('/manifest.json')..."
+    },
+    {
+      "file": "tests/baker/sidecar-compression.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "c19ce344ce377f73e238ea8587c7f4395a570cca3dc47ce553c10ef2742cd701",
+      "statement": "vi.stubGlobal('createImageBitmap', async () => ({ width: 64, height: 64, close: () => undefined, }))"
+    },
+    {
+      "file": "tests/baker/sidecar-compression.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "ea7febe70fb0e1d28eda44672ddbeb1c8e5ce742d9393226ebf65640aaebcdaf",
+      "statement": "const ignoredLines = gitignoreCheck.stdout.trim().split('\\n').filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/blizzard-stress.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_EVAL",
+      "sha256": "7c495b62f90af412ed7201d04b8eab069c6f7ef775480f9d14c5b2511944070e",
+      "statement": "const forceGc = vm.runInNewContext('gc') as () => void",
+      "allowedImporterPrefixes": [],
+      "why": "Memory stress test obtains the gc() hook; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/blizzard-stress.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "07fbced3d01b009c8c48f3645348309be5b324aedcd7f836f7661d5eb7eea088",
+      "statement": "import v8 from 'node:v8'",
+      "allowedImporterPrefixes": [],
+      "why": "Memory stress test exposes GC via v8; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/blizzard-stress.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "7a669304df3e8daff420123ed2e78e5186954269b51e53c1439d2dc2c4cc80fc",
+      "statement": "import vm from 'node:vm'",
+      "allowedImporterPrefixes": [],
+      "why": "Memory stress test obtains the gc() hook; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/boot-progress.test.ts",
+      "enclosingSymbol": "createMockDomEnvironment",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "20239332e4f7d39db7fecc798edb3c204cdd09d96c0eb053be5c6c6bf38b084e",
+      "statement": "(globalThis as Record<string, unknown>).window = globalThis",
+      "why": "DOM-less boot progress unit test points window to globalThis."
+    },
+    {
+      "file": "tests/boot-progress.test.ts",
+      "enclosingSymbol": "createMockDomEnvironment",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "7dad927a05fff749ff6bcef0a7740994f31cf224f85f3ad6f5df419893b27101",
+      "statement": "(globalThis as Record<string, unknown>).window = prevWin"
+    },
+    {
+      "file": "tests/classes.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "23c81533ec7282a75e73c7dff107422f79628fdea13e44873d213bdf7f4f546c",
+      "statement": "expect(() => resolveCharacterClass('constructor')).toThrowError(/Unknown character class: \"constructor\"/)",
+      "why": "Asserts that a class-name lookup rejects the literal name."
+    },
+    {
+      "file": "tests/classes.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "5fdaefec68f89fcb82344b4f02268df9284a807763a83701059042870666715c",
+      "statement": "expect(() => resolveCharacterClass('__proto__')).toThrowError(/Unknown character class: \"__proto__\"/)",
+      "why": "Asserts that a class-name lookup rejects the literal name."
+    },
+    {
+      "file": "tests/client/font6-tint-prewarm-1315.test.ts",
+      "enclosingSymbol": "stubBrowserFontEnvironment",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "031c00245e7376c387e599df8a6aee96c53dd57d5d7259e93cf7ecade9ffecee",
+      "statement": "vi.stubGlobal( 'Image', class { width = 8 height = 8 onload: (() => void) | null = null onerror: (() => void) | null = null set src(_value: string) { queueMi..."
+    },
+    {
+      "file": "tests/client/font6-tint-prewarm-1315.test.ts",
+      "enclosingSymbol": "stubBrowserFontEnvironment",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "8ecfd4fb256590388a38549cb1bf6957d9ca9db6dfe9bf7347029b80122fe487",
+      "statement": "vi.stubGlobal( 'fetch', vi.fn(async () => ({ ok: true, json: async () => metrics })), )"
+    },
+    {
+      "file": "tests/client/font6-tint-prewarm-1315.test.ts",
+      "enclosingSymbol": "stubBrowserFontEnvironment",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "f2d7610d8154d89771949819415b349613010c05038e5368a70c0ee6a4418ccc",
+      "statement": "vi.stubGlobal('document', { createElement: vi.fn(() => canvas) })"
+    },
+    {
+      "file": "tests/client/issue-1310-input-gesture-guard.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "2dfe13285d4bd2c03969c4721818cee9e05262cd34682d6c2466641ec9fe43d3",
+      "statement": "(globalThis as { window?: unknown }).window = prevWindow"
+    },
+    {
+      "file": "tests/client/issue-1310-input-gesture-guard.test.ts",
+      "enclosingSymbol": "FakeElement",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "dd4a359cebe44d609fd9b49012e29ff4e49dd627072d0c4abd2c49e5d49997b2",
+      "statement": "const tokens = selector .split(',') .map((s) => s.trim()) .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/client/item-badges.test.ts",
+      "enclosingSymbol": "recordingCtx",
+      "category": "META_ACCESS",
+      "sha256": "b2211508c79ad6858ca11fc74291d02cdcc0c00602e878777c9e77a55b5b1ec7",
+      "statement": "const ctx = new Proxy<Record<string, unknown>>({}, { get: (target, key) => (typeof key !== 'string' ? undefined : key in target ? target[key] : (fakes[key] ?...",
+      "why": "Fake CanvasRenderingContext2D Proxy for badge rendering unit test."
+    },
+    {
+      "file": "tests/client/multibox-1362-1363.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "9a1f18e91ba781b07063537d3250f115dbd761c55a943347cf8ad67ef686c6a3",
+      "statement": "vi.stubGlobal('fetch', fakeFetcher)"
+    },
+    {
+      "file": "tests/client/multibox-1362-1363.test.ts",
+      "enclosingSymbol": "FakeElement",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "9bbe295e215386edc94471111a76ff527eac8bcb511fe3b75a044489fc92f1c2",
+      "statement": "const set = new Set(this.className.split(/\\s+/).filter(Boolean))",
+      "count": 2,
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/client/multibox-1362-1363.test.ts",
+      "enclosingSymbol": "FakeElement",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "b2a20134fa1307ee4728a0e286d4e3a6d4750de6e2265f976d920c6b2e9eb1df",
+      "statement": "return this.className.split(/\\s+/).filter(Boolean).includes(token)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/client/multibox-1362-1363.test.ts",
+      "enclosingSymbol": "installFakeDom",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "59ff7d25a93e9305cbfc1cb9e95f67d104f8007f832a0c9db01c2d8977fe68b4",
+      "statement": "vi.stubGlobal('document', fakeDoc)"
+    },
+    {
+      "file": "tests/client/multibox-1362-1363.test.ts",
+      "enclosingSymbol": "installFakeDom",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "e541b1fc31512d583243fb9a7b20362d860cce221e6a3d33f679fe83eaa9162b",
+      "statement": "vi.stubGlobal('window', fakeWin)"
+    },
+    {
+      "file": "tests/client/npc-dialog-click-871.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "f4b75de1543696d3c60a40338d0e1820d7132f98c81a8463548c1b094674dd9e",
+      "statement": "(globalThis as unknown as { window: unknown }).window = origWindow ;"
+    },
+    {
+      "file": "tests/client/plugin-host/mod-menu.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "1fe1cd8e8ed69279453e0511b0d04d1b189ba51deebd4eaf69bfe0a0ffe32f14",
+      "statement": "Object.assign(globalThis, { document: doc, window: win })",
+      "why": "Installs a fake document/window for a DOM-less UI test."
+    },
+    {
+      "file": "tests/client/plugin-host/mod-menu.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "64767a5fe1998d2513508dfdcd0758544836f2deeafdc52fb4f93c1f4183fcc3",
+      "statement": "Object.assign(globalThis, saved)",
+      "why": "Restores the globals saved by the same DOM-less UI test."
+    },
+    {
+      "file": "tests/client/plugin-host/mod-menu.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "9186ab6206bef129b4b03d685fc5e68046d29aac7c9af2079230356fbf36d90a",
+      "statement": "saved = { document: g.document, window: g.window }"
+    },
+    {
+      "file": "tests/client/plugin-host/mod-menu.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "577f66366073c8fbc091f6b6c5981b0c1b718803edbd359612b29d764222891d",
+      "statement": "Object.assign(globalThis, saved)",
+      "why": "Restores the globals saved by the same DOM-less UI test."
+    },
+    {
+      "file": "tests/client/plugin-host/mod-menu.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "ee3753e0521ccf54a34c10f2ff75e18c8b1615d4077709228a37b975f650f7fb",
+      "statement": "Object.assign(globalThis, { document: doc, window: win })",
+      "why": "Installs a fake document/window for a DOM-less UI test."
+    },
+    {
+      "file": "tests/client/plugin-host/plugin-config-store.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "5a0e34bba689af937b66ac2fed3b39fb5607193f6444b536ad34a2ed85656261",
+      "statement": "(globalThis as unknown as { window: unknown }).window = prevWindow"
+    },
+    {
+      "file": "tests/client/plugin-host/plugin-host.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "5a0e34bba689af937b66ac2fed3b39fb5607193f6444b536ad34a2ed85656261",
+      "statement": "(globalThis as unknown as { window: unknown }).window = prevWindow"
+    },
+    {
+      "file": "tests/client/plugin-host/plugin-host.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "6a1ca58b4e07fb472d753eb51b7be6c260bf72d3ce706f96db4d4a42157fe92e",
+      "statement": "(globalThis as unknown as { window: unknown }).window = prevWindow ;"
+    },
+    {
+      "file": "tests/client/plugin-host/plugin-menu.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "e137023b419da87bb454e41f112b6fbc02be2a76f51447837fb68ce8179b2b62",
+      "statement": "prevWindow = (globalThis as { window?: unknown }).window"
+    },
+    {
+      "file": "tests/client/quest-fx-light.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "42e41ee63ecaf7f35e316f0f43b1a491beba986a03a1b1854f16c67b591e189f",
+      "statement": "const expected = new Map( vectorLine('DEN') .trim() .split(/\\s+/) .map(token => token.split(':').map(Number) as [number, number]), )",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/client/tile-atlas-gpu-cache-eviction-1316.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "b0790c212b3fce5597e50b8cc9f9cf8d1cbfafe6b08e3dad9cda90186a5021b3",
+      "statement": "vi.stubGlobal( 'fetch', vi.fn(async () => ({ ok: true, arrayBuffer: async () => new Uint8Array(PAGE_BYTES).buffer })), )",
+      "count": 5
+    },
+    {
+      "file": "tests/client/toolbar-cache-clear.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "feb567292dbd6828f9a6278bc4bdc9e6edda236a41ea7285a720b76af7d57d99",
+      "statement": "Object.defineProperties(fakeDoc, Object.getOwnPropertyDescriptors(docExtras)) ;",
+      "why": "Copies fake document getters onto a local test double."
+    },
+    {
+      "file": "tests/client/ui-overlay-dimming-1964.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "1665e1ac5ed74f89220d8317b207169b6fac46957f3e215c6d79bbd1b51f0d4c",
+      "statement": "prevWindow = g.window"
+    },
+    {
+      "file": "tests/client/ui-overlay-dimming-1964.test.ts",
+      "enclosingSymbol": "FakeWindow",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "8ae2d573f015c157e9398835769edfa8c237a72d2efbb5c78a430da9b80a60fc",
+      "statement": "const classes = new Set(el.className.split(/\\s+/).filter(Boolean))",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/inventory.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "776bcb670c2688dcf7a17f78bf7b8c7bb9d29e1533d1fff04e8fc08891a8365d",
+      "statement": "const validSmallCharmRects = validSmallCharmKeys.map((k) => itemRects[k]).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-inline array variable; content-pinned to prevent mutated-array builtin leaks."
+    },
+    {
+      "file": "tests/inventory.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "bf5e47f2ef99cc5a22891cb1c7d2701e06a44d32e7447d5719826b26175ff3a2",
+      "statement": "const validLargeCharmRects = validLargeCharmKeys.map((k) => itemRects[k]).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-inline array variable; content-pinned to prevent mutated-array builtin leaks."
+    },
+    {
+      "file": "tests/inventory.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "f65078b90bd2210a68180aa269e04f3064a7daa9f12b5c73cd37ebd4edb31f51",
+      "statement": "const validGrandCharmRects = validGrandCharmKeys.map((k) => itemRects[k]).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-inline array variable; content-pinned to prevent mutated-array builtin leaks."
+    },
+    {
+      "file": "tests/issue-1291-webgl-paperdoll-blend.test.ts",
+      "enclosingSymbol": "createMockWebGl2Renderer",
+      "category": "META_ACCESS",
+      "sha256": "d00682055f180d26af77f8a71341b6d5e653639b6f40fbc1ba8ff42d2a1e97f1",
+      "statement": "const gl = new Proxy(base, { get(target, prop) { if (typeof prop === 'string' && prop in target) return target[prop] if (typeof prop === 'string' && /^[A-Z0-...",
+      "why": "Mock WebGL context Proxy for blend-mode regression unit test."
+    },
+    {
+      "file": "tests/issue-1620-hell-completion-titles.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "f7ddd6ecc05dbccd117db97d8ef661415cdc18c7b70b1e7e9a07c7ba6105f9db",
+      "statement": "const fakeRenderer = Object.create(FrontendRenderer.prototype) as { state: typeof state images: Map<string, unknown> drawCharacterAvatar: () => void drawBitm...",
+      "why": "Instantiates a minimal FrontendRenderer test double without constructor side effects."
+    },
+    {
+      "file": "tests/issue-hud-idle-throttle.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "7ed63b66013b640a8c5c7a571f716caf25120fe95af6c698978cf07463db4dc7",
+      "statement": "const spy = vi.spyOn(Object, 'keys')",
+      "count": 2
+    },
+    {
+      "file": "tests/item-names.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "4847879a6a630fa101f84ffad3ec11ed476db1e5863fa5d52e75d2c9755dd776",
+      "statement": "const parts = s.trim().split(/\\r?\\n/).map(p => p.trim()).filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/lang.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "8e94d98d30da9cc790ef76d02597e13bd7a45de091184b7348524f27339e5f41",
+      "statement": "(globalThis as { window?: unknown }).window = prevWin"
+    },
+    {
+      "file": "tests/meteor-stress.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_EVAL",
+      "sha256": "7c495b62f90af412ed7201d04b8eab069c6f7ef775480f9d14c5b2511944070e",
+      "statement": "const forceGc = vm.runInNewContext('gc') as () => void",
+      "allowedImporterPrefixes": [],
+      "why": "Memory stress test obtains the gc() hook; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/meteor-stress.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "07fbced3d01b009c8c48f3645348309be5b324aedcd7f836f7661d5eb7eea088",
+      "statement": "import v8 from 'node:v8'",
+      "allowedImporterPrefixes": [],
+      "why": "Memory stress test exposes GC via v8; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/meteor-stress.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "7a669304df3e8daff420123ed2e78e5186954269b51e53c1439d2dc2c4cc80fc",
+      "statement": "import vm from 'node:vm'",
+      "allowedImporterPrefixes": [],
+      "why": "Memory stress test obtains the gc() hook; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-B020-inline-helpers.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-B023-missile.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-B026-unit.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-B029-hostimport.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-B032-quest-record.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-B035-inventory.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneA-I13A-1.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "faec9ccb58f561209f226930f49539ba268ad036b67bd70757eb8bb761dd130e",
+      "statement": "const mNoAlloc = Object.assign(Object.create(Object.getPrototypeOf(m)), m, { alloc: () => 0 }) as SparseMemory113c",
+      "count": 2,
+      "why": "Clones a sparse-memory instance with alloc() stubbed for an out-of-memory vector."
+    },
+    {
+      "file": "tests/oracle/k1/laneB-B015-items.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneB-B018-datatbls.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneB-B021-items.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneB-B024-datatbls.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "06b6f82dafd7a71a24405059e2ccff240147f1426db46f485efa4d124d88efe9",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-B001.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "47248107ab9fa205d4458639a67abd05633eaddc579c33065ca50b11dab56c98",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean);",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-B004-drlg.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "47248107ab9fa205d4458639a67abd05633eaddc579c33065ca50b11dab56c98",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean);",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-B007.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "47248107ab9fa205d4458639a67abd05633eaddc579c33065ca50b11dab56c98",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean);",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-B010-world.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "47248107ab9fa205d4458639a67abd05633eaddc579c33065ca50b11dab56c98",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean);",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-B013-drlg-grid.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "47248107ab9fa205d4458639a67abd05633eaddc579c33065ca50b11dab56c98",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean);",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-B016-path.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "47248107ab9fa205d4458639a67abd05633eaddc579c33065ca50b11dab56c98",
+      "statement": "const lines = fs .readFileSync(FIXTURE_PATH, 'utf-8') .trim() .split('\\n') .filter(Boolean);",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-I10C-2.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "1cea98189eab97ec8c78ae10e607fbd2197fbe2e86e4ece227ca2384570f024b",
+      "statement": "const tileGuardMem = new Proxy(mem, { get(target, prop) { if (prop === 'u16') { return (p: number) => { if ((p >>> 0) === ((pSP + 0x02) >>> 0) || (p >>> 0) =...",
+      "why": "Read-guard memory Proxy verifying exact subtile read offsets in K1 unit test."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-I10C-2.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "697270f003f3add3c3b444ce0b1ca477ebf278a5178d08ce9fa421bc6c14c04c",
+      "statement": "const f26GuardMem = new Proxy(mem, { get(target, prop) { if (prop === 'u16') { return (p: number) => { if ((p >>> 0) === ((pGrid + (12 * 20 + 8) * 2) >>> 0))...",
+      "why": "Read-guard memory Proxy verifying exact collision grid read offsets in K1 unit test."
+    },
+    {
+      "file": "tests/oracle/k1/laneC-I10C-2.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "d9fe0c1d039cf85bf81cbac8e04917bd08540f5f24c74f958b7e1d3cef417f6b",
+      "statement": "const misGuardMem = new Proxy(mem, { get(target, prop) { if (prop === 'u16') { return (p: number) => { if ((p >>> 0) === ((pDynPath - 0x02) >>> 0)) { readWro...",
+      "why": "Read-guard memory Proxy verifying exact missile path read offsets in K1 unit test."
+    },
+    {
+      "file": "tests/oracle/k1/replay-ratchet.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "FORBIDDEN_IMPORT",
+      "sha256": "2bbf9ceff1de84dd44c4cf04e60591eec16246f0dc35ec6461c42060413df49e",
+      "statement": "import { describe, expect, it } from 'vitest'",
+      "why": "Shared K1 replay ratchet test-suite helper under tests/ defines describe/it/expect cases imported by K1 test files (never imports vi)."
+    },
+    {
+      "file": "tests/oracle/k2/k2-showcase.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "a6ac6f441511ed3f050b3cb42b038f1ca78fd2f7c2ad36bbc803cfe60ca340f7",
+      "statement": "expect(TYPE_ALIGNMENT.every(Boolean)).toBe(true)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-inline array variable; content-pinned to prevent mutated-array builtin leaks."
+    },
+    {
+      "file": "tests/oracle/k5/bridge-combat-exp-kernel.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "9eb8bf9e70fdaa191166656b5a7206da717d9d55f14e63f54661475a44d6009a",
+      "statement": "const nextSpy = vi.spyOn(D2Rng.prototype, 'next')",
+      "why": "Vitest spy proving legacy D2Rng is bypassed in K5 bridge combat test."
+    },
+    {
+      "file": "tests/oracle/k5/bridge-combat-exp-kernel.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "b6c1557c005f39d4791a4ad092c412287387c3196bd1852719816c8f5cbcfabf",
+      "statement": "const randRangeSpy = vi.spyOn(D2Rng.prototype, 'randRange')",
+      "why": "Vitest spy proving legacy D2Rng is bypassed in K5 bridge combat test."
+    },
+    {
+      "file": "tests/oracle/k5/bridge-combat-exp-kernel.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "ef398c8b8809f6692e9704e7dcbfad7b1c756324de318611e931fcc36c077db9",
+      "statement": "const randSpy = vi.spyOn(D2Rng.prototype, 'rand')",
+      "why": "Vitest spy proving legacy D2Rng is bypassed in K5 bridge combat test."
+    },
+    {
+      "file": "tests/oracle/k5/bridge-combat-exp-kernel.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "2f3d5df379a11a710d5c656b54f0926f9c577831ebdc8c6b6c6c05a573daf9bd",
+      "statement": "const randSpy = vi.spyOn(D2Rng.prototype, 'rand')"
+    },
+    {
+      "file": "tests/oracle/k5/bridge-combat-exp-kernel.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "7a62876909fa952d87dfeb73bb1a360b9067c44dc64de703338c372235dc4ef1",
+      "statement": "const randRangeSpy = vi.spyOn(D2Rng.prototype, 'randRange')"
+    },
+    {
+      "file": "tests/oracle/k5/bridge-combat-exp-kernel.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "f43b47ef8803052194164d40e79f7678a2decc9a3075d7551371e2005e03b5e9",
+      "statement": "const nextSpy = vi.spyOn(D2Rng.prototype, 'next')"
+    },
+    {
+      "file": "tests/plugins/drop-tracker.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "8e94d98d30da9cc790ef76d02597e13bd7a45de091184b7348524f27339e5f41",
+      "statement": "(globalThis as { window?: unknown }).window = prevWin"
+    },
+    {
+      "file": "tests/plugins/kill-stats/kill-stats-view.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "40c9a0d42b0d898b2423507117d7d73b2d808e315c829930852b1f434dac1d90",
+      "statement": "(globalThis as unknown as { window: unknown }).window = prevWin"
+    },
+    {
+      "file": "tests/plugins/kill-stats/kill-stats-view.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "8e94d98d30da9cc790ef76d02597e13bd7a45de091184b7348524f27339e5f41",
+      "statement": "(globalThis as { window?: unknown }).window = prevWin"
+    },
+    {
+      "file": "tests/server/monster-melee-skills-tohit-1994.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "2419f04bc22097179b26a20b61ceadcd44a97e2ecf42ccb9bb86f531feb2b3a4",
+      "statement": "const tryCast = Reflect.get(game, 'tryCastMonsterCombatOrSummonSkill113c') as ( m: TestMonsterInternal, t: { readonly x: number; readonly y: number }, d: num...",
+      "count": 4,
+      "why": "Server unit test invokes private GameInstance helper."
+    },
+    {
+      "file": "tests/server/monster-melee-skills-tohit-1994.test.ts",
+      "enclosingSymbol": "getMonsters",
+      "category": "META_ACCESS",
+      "sha256": "bf0783e7d8df4f0a809c942527a754d2476362b75142c56a816d9d415c333a4d",
+      "statement": "return Reflect.get(game, 'monsters') as unknown as Map<number, TestMonsterInternal>",
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monster-melee-skills-tohit-1994.test.ts",
+      "enclosingSymbol": "getPlayers",
+      "category": "META_ACCESS",
+      "sha256": "2b49030fff33f3b3e4494cfbdd5b7729fec8c2d9bfa930b84a446938624a8f7a",
+      "statement": "return Reflect.get(game, 'players') as unknown as Map<number, TestPlayerInternal>",
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monster-melee-skills-tohit-1994.test.ts",
+      "enclosingSymbol": "invokeSkillStrike",
+      "category": "META_ACCESS",
+      "sha256": "1ae2dd5b9c8338a15140e4d2c4a6df0fbbd6ef61d745a1a4b437fa6acdb87893",
+      "statement": "const fn = Reflect.get(game, 'executeMonsterMeleeSkillStrike113c') as ( m: TestMonsterInternal, t: { readonly kind: 'player'; readonly player: TestPlayerInte...",
+      "why": "Server unit test invokes private GameInstance helper."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "59be8f6e4ef4ef78aa930d7633214c235d50f732b1ba0954ccfe376afb105cb3",
+      "statement": "const mMonsters = Reflect.get(minionGame, 'monsters') as Map< number, { teleportCooldownUntilFrame: number } >",
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "a43f055766db00bdb15205be7e979218a287f051ba343a8157035a2543caf0d1",
+      "statement": "const spawnMissile = Reflect.get(game, 'spawnMonsterMissile') as ( m: unknown, tx: number, ty: number, dmg: number, missileClassId: number, skillId: number, ...",
+      "why": "Server unit test invokes private GameInstance helper."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "d45395f55e2263c13cdf0a364a39a30ae54b3cfff1b15a944d11c7039c5a3e93",
+      "statement": "const monsters = Reflect.get(game, 'monsters') as Map<number, unknown>",
+      "count": 2,
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "e4bd92fd2352a199443b27de1a4203ed00c162e447c4d4cb4afbb676592f9c4b",
+      "statement": "const players = Reflect.get(game, 'players') as Map< number, { hp: number; maxHp: number; hpFixed: number; maxHpFixed: number; dexterity: number } >",
+      "count": 2,
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "f40a7cfbfab7dab3b9c6d9a748110fc10367a2e9169733df0206acd568275c39",
+      "statement": "const players = Reflect.get(game, 'players') as Map< number, { hp: number; maxHp: number; hpFixed: number; maxHpFixed: number; dexterity: number; states: Set...",
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "fa8d81b303beca634c593f51a39a5545b3b0f10bc57bff6e7a7c6aec5ff52107",
+      "statement": "const monsters = Reflect.get(game, 'monsters') as Map< number, { auraSkillId?: number | undefined } >",
+      "why": "Server unit test inspects private GameInstance field."
+    },
+    {
+      "file": "tests/server/monumod-boss-gates-teleport-1993.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "META_ACCESS",
+      "sha256": "fb1eae248d85e949b1c9ca9a58cb8b473870ee556232cd8ea57657c46a2b1c47",
+      "statement": "const resolveAttack = Reflect.get(game, 'resolveMonsterAttackOnPlayer') as ( m: unknown, p: unknown, swing: { minDmg: number; maxDmg: number; skillMode: 'A1'...",
+      "count": 3,
+      "why": "Server unit test invokes private GameInstance helper."
+    },
+    {
+      "file": "tests/synergy-stress.test.ts",
+      "enclosingSymbol": "independentOracle",
+      "category": "DYNAMIC_EVAL",
+      "sha256": "621c3b47e7d820260317d46b38b4d2f9db3899f31b8e3810cf877023f8edf996",
+      "statement": "const val = Function(`\"use strict\"; return (${expr})`)()",
+      "allowedImporterPrefixes": [],
+      "why": "Evaluates arithmetic expressions from a data table in a stress test; imports no kernel or trace code and cannot be imported."
+    },
+    {
+      "file": "tests/vfx-1043-celfile-normalise.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "43aab24aa323fe9e8d2c61edac040b7919f885afba35db94f969ed021256e6b4",
+      "statement": "vi.stubGlobal('fetch', async (url: string) => { const m = /\\/missiles\\/(.+)\\.(json|png)$/.exec(decodeURIComponent(url)) const meta = m ? BAKED_BY_STEM.get(m[..."
+    },
+    {
+      "file": "tests/vfx-1043-celfile-normalise.test.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "49166dac76771dabda194e492d616fb4be654cd7fb6a10789cf06e965ab7e242",
+      "statement": "vi.stubGlobal('createImageBitmap', async () => ({ close() {} }))"
+    },
+    {
+      "file": "tests/vfx-1050-1055-drawmode.test.ts",
+      "enclosingSymbol": "mockRenderer",
+      "category": "META_ACCESS",
+      "sha256": "d00682055f180d26af77f8a71341b6d5e653639b6f40fbc1ba8ff42d2a1e97f1",
+      "statement": "const gl = new Proxy(base, { get(target, prop) { if (typeof prop === 'string' && prop in target) return target[prop] if (typeof prop === 'string' && /^[A-Z0-...",
+      "why": "Mock WebGL context Proxy for VFX draw-mode unit test."
+    },
+    {
+      "file": "tools/audit-roof-walkable.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "48f2cedb72b12533e6fa3ae5a56d6328c54619fa9aeda0285a7fc039ed909445",
+      "statement": "const [cx, cy] = key.split(',').map(Number) as [number, number]",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/audit-roof-walkable.ts",
+      "enclosingSymbol": "targets",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "ad7031e3dfeb377929da65f6334a9f8f2caef5a287b5c91a68e5dac122d69a85",
+      "statement": "const targets = levelsArg ? levelsArg.split(',').map(Number) : outdoorLevelIds(baseTables)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/benchmark-client-perf.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/drlg-diff.ts",
+      "enclosingSymbol": "parseArgs",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "d754b3d3e4bfc449b0b9e0efd956f81f368596742d68f4c062efde104367d3f7",
+      "statement": "args.seeds.push(...next().split(',').filter(Boolean).map(s => Number(s) >>> 0))",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/diff.ts",
+      "enclosingSymbol": "main",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "e3318cba94fdd253d48dc7423cfb48989daf98b1e53b6cd7c8dd7ad4aeb4d5a9",
+      "statement": "opts.fields = next().split(',').filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/diff.ts",
+      "enclosingSymbol": "nums",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "193f13144ae695a700c0148665082cb54faafff4da268acc4ee0e04ade3989e2",
+      "statement": "return v.split(',').filter(Boolean).map((s) => { const n = Number(s) if (!Number.isInteger(n)) throw new Error(`not an integer: ${s}`) return n })",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/fn-sweep.ts",
+      "enclosingSymbol": "main",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "939fa0514c11c1c7b186c07ab5077f7e5af2616e27227456b13f2370d431d0de",
+      "statement": "const [skLo, skHi] = (arg('--skills') ?? '0-9999').split('-').map(Number) as [number, number]",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/fn-sweep.ts",
+      "enclosingSymbol": "UnitTouch",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "218bf8b2ff18b577d1de4b0e270f8988ea83b86cbc320cfbebc6c050d5fdaacd",
+      "statement": "const [sel, stat] = k.split(':').map(Number) as [number, number]",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/k2-showcase-gen.ts",
+      "enclosingSymbol": "generateGapHistory",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "51c3fb49305a1494ae538ba5b1c7b677acd965012c43c8c23ab71f3f2852beb8",
+      "statement": "const shas = git(rootDir, ['rev-list', '--reverse', '--topo-order', 'HEAD', '--', ...K2_GAP_HISTORY_PATHS]) .split('\\n') .map((s) => s.trim()) .filter(Boolean)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/k5/verify-browser-multires-e2e.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [
+        "tests/oracle/k5/browser-multires-e2e.test.ts",
+        "tests/oracle/k5/singleplayer-kern113c-switch.test.ts"
+      ],
+      "why": "K5 multi-resolution browser E2E helper launches Vite dev server; strictly isolated to its two K5 browser test suites."
+    },
+    {
+      "file": "tools/oracle/lib/trace-diff.ts",
+      "enclosingSymbol": "diffTraces",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "1594baef0b311485854d47e1023e03d8a7e7062ca7cdcb4bde74cdfd87617d1d",
+      "statement": "const [tNum, uId] = key.split(':').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/lib/trace-diff.ts",
+      "enclosingSymbol": "diffTraces",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "41e0675e46bfbcef0f31cbeca33672da3f7a1172b932a9346ed7507d661e6fbc",
+      "statement": "const [tb, ib] = kb.split(':').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/oracle/lib/trace-diff.ts",
+      "enclosingSymbol": "diffTraces",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "bab4aa8707769ecf8b0a575df5dc696218a830ae678ea1a77e1d7b72a849d3f0",
+      "statement": "const [ta, ia] = ka.split(':').map(Number)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/play-cdp-harness.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [
+        "tools/verify-backdrop-browser.ts",
+        "tools/verify-character-skins-browser.ts",
+        "tools/verify-charged-skill-split-289-browser.ts",
+        "tools/verify-monster-colormap-browser.ts",
+        "tools/verify-object-clientfn-browser.ts",
+        "tools/verify-portal-automap-browser.ts",
+        "tools/verify-shrine-fx-browser.ts",
+        "tools/verify-speedbar-granted-row-browser.ts"
+      ],
+      "why": "Headless CDP browser verification harness launches Vite dev server; strictly isolated to its eight existing browser verification scripts."
+    },
+    {
+      "file": "tools/render-drlg-compare.ts",
+      "enclosingSymbol": "parseLevelsSpec",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "c41c49c4d3ac6168cc57331ee0b34e977b40a0e182ba6255794b171671c3958f",
+      "statement": "for (const part of spec.split(',').map(s => s.trim()).filter(Boolean)) { const range = /^(\\d+)-(\\d+)$/.exec(part) if (range !== null) { const lo = Number(ran...",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/verify-automap.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "ffa80f8f8357f612866d5c583e19be710b26b40b95cd3e07faa21f5840adccae",
+      "statement": "import { createServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-end-game-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-environment-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-floor-flicker-923.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "bc0094d666e3a3fecaeea40fedfff21044197d81af8e2f7e9700eaffef2343f8",
+      "statement": "(globalThis as unknown as { window: Record<string, unknown> }).window = { addEventListener: () => {}, removeEventListener: () => {} }"
+    },
+    {
+      "file": "tools/verify-floor-flicker-923.ts",
+      "enclosingSymbol": "levelIds",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "5d27ed7dbad54df9a742c4289b45119557f30a458d63c0f350b47a460edec481",
+      "statement": "const levelIds = args.has('levels') ? args.get('levels')!.split(',').map(Number) : Array.from({ length: 136 }, (_, i) => i + 1)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/verify-gethit-anim-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-icebreak-melt-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-level-entry-title-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-merc-level-stats-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-play.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-plugin-menu-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-quest-fx-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-quest-slots-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-quest-slots-browser.ts",
+      "enclosingSymbol": "main",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "9754c905fc4a8481828b73aa2ba63e5d6eec1abfccb015ab4a0e4278ca5162c2",
+      "statement": "assert(r.covered.length === (r.act === 4 ? 3 : 6) && r.covered.every(Boolean), `act ${r.act}: every slot hit-rect must be covered by icon art`)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "tools/verify-skill-tooltip-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-stash-gold-cap-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-ui-policy-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-useitem-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-weather-browser.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "DYNAMIC_IMPORT",
+      "sha256": "26b6382b54b5852f1db4a77fb0ab25519e235de10f01cda17adbb8263a32d18e",
+      "statement": "import { createServer, type ViteDevServer } from 'vite'",
+      "allowedImporterPrefixes": [],
+      "why": "Standalone browser verification/benchmark CLI launches Vite dev server; never imported by other modules."
+    },
+    {
+      "file": "tools/verify-z-order-919.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "GLOBAL_ESCAPE",
+      "sha256": "bc0094d666e3a3fecaeea40fedfff21044197d81af8e2f7e9700eaffef2343f8",
+      "statement": "(globalThis as unknown as { window: Record<string, unknown> }).window = { addEventListener: () => {}, removeEventListener: () => {} }"
+    },
+    {
+      "file": "tools/verify-z-order-919.ts",
+      "enclosingSymbol": "levelIds",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "5d27ed7dbad54df9a742c4289b45119557f30a458d63c0f350b47a460edec481",
+      "statement": "const levelIds = args.has('levels') ? args.get('levels')!.split(',').map(Number) : Array.from({ length: 136 }, (_, i) => i + 1)",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    },
+    {
+      "file": "vite.config.ts",
+      "enclosingSymbol": "<top-level>",
+      "category": "PROTOTYPE_TAMPER",
+      "sha256": "210b37c241a2d42a7c682b9e696f641332c7791428e79277925f8a44b2549444",
+      "statement": "export default defineConfig({ publicDir: PUBLIC_DIR, plugins: [ { name: 'd2-sidecar-asset-compression', configureServer(server) { server.middlewares.use( cre...",
+      "why": "Pre-existing primitive coercion callback (.map/.filter/.every with Number/String/Boolean) on a non-literal array receiver; content-pinned to prevent custom-object builtin leaks."
+    }
+  ]
+}

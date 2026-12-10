@@ -1,0 +1,99 @@
+{
+  "name": "k6s2c-nm-merc-expword",
+  "description": "Nightmare Act 1 Sorceress with hired Act 1 Rogue merc: walks from Rogue Encampment into Nightmare Blood Moor and defeats Nightmare Blood Moor Quill Rats with Fire Ball to award 16-bit mercenary experience (S2C 0xA2 MercExpWord).",
+  "seed": 12345,
+  "save": "tests/fixtures/oracle/k6-s2c/saves/k6s2c-nm-sorc.d2s",
+  "difficulty": 1,
+  "frames": 440,
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "inputs": [
+    {
+      "frame": 10,
+      "c2s": "030d161217",
+      "note": "step toward Rogue Encampment exit"
+    },
+    {
+      "frame": 34,
+      "c2s": "0314160617",
+      "note": "approach north bridge"
+    },
+    {
+      "frame": 58,
+      "c2s": "032016fa16",
+      "note": "cross bridge"
+    },
+    {
+      "frame": 82,
+      "c2s": "032116f716",
+      "note": "enter Nightmare Blood Moor"
+    },
+    {
+      "frame": 106,
+      "c2s": "032216e416",
+      "note": "advance north in Blood Moor"
+    },
+    {
+      "frame": 130,
+      "c2s": "032216d316",
+      "note": "advance toward monster pack"
+    },
+    {
+      "frame": 154,
+      "c2s": "032116c316",
+      "note": "position south of Nightmare pack"
+    },
+    {
+      "frame": 184,
+      "c2s": "031e16ae16",
+      "note": "close range with merc"
+    },
+    {
+      "frame": 225,
+      "c2s": "3c2f000000ffffffff",
+      "note": "0x3C select Fire Ball (0x2F)"
+    },
+    {
+      "frame": 230,
+      "c2s": "0c2a16a116",
+      "note": "cast Fire Ball at Nightmare pack"
+    },
+    {
+      "frame": 248,
+      "c2s": "0c2a16a116",
+      "note": "cast Fire Ball volley 2"
+    },
+    {
+      "frame": 266,
+      "c2s": "0c2a16a116",
+      "note": "cast Fire Ball volley 3"
+    },
+    {
+      "frame": 284,
+      "c2s": "0c2616a416",
+      "note": "cast Fire Ball volley 4"
+    },
+    {
+      "frame": 302,
+      "c2s": "0c2616a416",
+      "note": "cast Fire Ball volley 5"
+    },
+    {
+      "frame": 320,
+      "c2s": "0c1e16a616",
+      "note": "cast Fire Ball volley 6"
+    },
+    {
+      "frame": 338,
+      "c2s": "0c1e16a616",
+      "note": "cast Fire Ball volley 7"
+    },
+    {
+      "frame": 356,
+      "c2s": "0c1e16a616",
+      "note": "cast Fire Ball volley 8"
+    }
+  ]
+}
