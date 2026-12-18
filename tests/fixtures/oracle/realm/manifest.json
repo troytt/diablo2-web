@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "stock113c": true,
+  "d2serverIni": false,
+  "savesDir": "saves",
+  "scenarios": [
+    {
+      "id": "first-player-empty-game",
+      "file": "first-player-empty-game.json",
+      "sha256": "61301ab12a910d75690c9f02662147d3495cdda41273cc2f2fa39012542d8129",
+      "description": "First player joins empty Exp SC NL realm game via 0x68 -> #10035 -> 0x6B and holds 2s.",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 86,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame"
+        ],
+        "saveDatabaseCharacterCount": 0,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "second-player-join",
+      "file": "second-player-join.json",
+      "sha256": "3eb8da0d3e27f41db56072b1a0db0079fac75c75e1d6fdec5052d38c4a3b9f78",
+      "description": "Client 1 joins empty Exp SC NL realm game, then staggered Client 2 joins occupied game; both sync roster (5A, 5B) with ordered EnterGame x2.",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 147,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame"
+        ],
+        "saveDatabaseCharacterCount": 0,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "leave-modified",
+      "file": "leave-modified.json",
+      "sha256": "add20b144d1984d01574c134b9c61eb9a52a8e02d7e0b466e72ac33fe10fe369",
+      "description": "Client 1 joins, drops 1 gold (C2S 0x50) and spends 1 strength stat point (C2S 0x3A), then sends C2S 0x69 -> SaveDatabaseCharacter (+0x0C) with 2B length prefix + LeaveGame (+0x04).",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 95,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveDatabaseCharacter",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 1,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "leave-unchanged",
+      "file": "leave-unchanged.json",
+      "sha256": "40dab5753bd36644e19842d7be1e66c6dfd3132d7eb998ad38a2749048af0f72",
+      "description": "Client 1 joins, performs no state-mutating actions, sends C2S 0x69 -> SaveUnchanged (+0x38), ZERO SaveDatabaseCharacter (+0x0C), LeaveGame (+0x04).",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 69,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveUnchanged",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 0,
+        "saveUnchangedCount": 1,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "kick-player",
+      "file": "kick-player.json",
+      "sha256": "625996478573c13c6adef02694e25043edec0e797ce50fabe8c95f18cb91289a",
+      "description": "Client 1 & Client 2 enter; Client 2 spends 1 str (3a0000) so save commits; host invokes D2GSRemoveClientFromGame(RealmMate) -> Client 1 receives S2C 0x5A type 0 + S2C 0x5C + S2C 0x0A, SaveDatabaseCharacter fires for kicked RealmMate, SaveUnchanged fires for remaining RealmHero, LeaveGame fires for kicked RealmMate.",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 166,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveDatabaseCharacter",
+          "SaveUnchanged",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 1,
+        "saveUnchangedCount": 1,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "end-all-games",
+      "file": "end-all-games.json",
+      "sha256": "864db59f8d183439392d0884f3af4b5b746729d3396164f5f77df33876efe35a",
+      "description": "Client 1 enters Exp SC NL game (drops 1 gold so save commits); host invokes D2GSEndAllGames() -> S2C B0, SaveDatabaseCharacter (bSaveMerc=1), S2C 06, LeaveGame (+0x04), CloseGame (+0x00).",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 88,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveDatabaseCharacter",
+          "LeaveGame",
+          "CloseGame"
+        ],
+        "saveDatabaseCharacterCount": 1,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "end-all-games-ladder",
+      "file": "end-all-games-ladder.json",
+      "sha256": "a728b712c9859a4668b121cdb8ec2dd00a7690b77bc50d5cd55218ad582ba400",
+      "description": "Ladder control for Scenario 6: LadderHero enters Exp SC Ladder game (0x00300004), drops 1 gold, host calls D2GSEndAllGames() (#10006) to record exact +0x28 UpdateCharacterLadder observation.",
+      "flagsHex": "0x00300004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 88,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveDatabaseCharacter",
+          "LeaveGame",
+          "CloseGame"
+        ],
+        "saveDatabaseCharacterCount": 1,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "reject-ladder-in-nonladder",
+      "file": "reject-ladder-in-nonladder.json",
+      "sha256": "98f2b62c9035b7441c00f06b2259329cbd8f70d69d3b123bdbcef5a892101e73",
+      "description": "Ladder char (status 0x60, fresh playerInfo > seasonStart) attempts to join non-ladder game (0x00100004) -> S2C 0xB4 1A 00 00 00, zeroed LeaveGame, NO EnterGame.",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 21,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 0,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "reject-nonladder-in-ladder",
+      "file": "reject-nonladder-in-ladder.json",
+      "sha256": "b5e837504b0a1ccd4ea1a7b6f89eb2cbdffc34e60697c249259f185897068ebe",
+      "description": "Non-ladder char (status 0x20) attempts to join ladder game (0x00300004) -> S2C 0xB4 19 00 00 00, zeroed LeaveGame, NO EnterGame.",
+      "flagsHex": "0x00300004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 21,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 0,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "reject-ladder-expired-season",
+      "file": "reject-ladder-expired-season.json",
+      "sha256": "34281f31cff99979d596693c29f526b3877afa14a419ed56ed708d9c2fca96a5",
+      "description": "Ladder char (status 0x60) with playerInfo <= seasonStart (+0x54) attempts to join ladder game (0x00300004) -> stock 0x6FD0BB55 demotes to non-ladder -> S2C 0xB4 19 00 00 00, zeroed LeaveGame, NO EnterGame.",
+      "flagsHex": "0x00300004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 20,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 0,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "hardcore-death-save",
+      "file": "hardcore-death-save.json",
+      "sha256": "889d9707581ed2742abe2291fcb3ccb2392d5fe791aaddb7ced46dbdc9d9bdb4",
+      "description": "Hardcore char (status 0x24, 1 HP) walks into Blood Moor and is killed by a monster -> immediate SaveDatabaseCharacter (+0x0C) on death frame with status & 0x08 dead bit set, followed 2s later by C2S 0x69 leave.",
+      "flagsHex": "0x00100804",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 401,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveDatabaseCharacter",
+          "SaveUnchanged",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 1,
+        "saveUnchangedCount": 1,
+        "updateCharacterLadderCount": 0
+      }
+    },
+    {
+      "id": "softcore-death-control",
+      "file": "softcore-death-control.json",
+      "sha256": "acdc18f51bcbfd9313894fedf7af6a7defddec9427b83865e84b04b9bddbb3b1",
+      "description": "Softcore control for Scenario 10: identical 1-HP char (status 0x20) killed in Blood Moor on same seed -> ZERO immediate SaveDatabaseCharacter (+0x0C) on death frame; saves only on subsequent C2S 0x69 leave.",
+      "flagsHex": "0x00100004",
+      "initSeedHex": "0x12345678",
+      "objectSeedHex": "0xc437e0ce",
+      "summary": {
+        "totalFrames": 400,
+        "callbackNames": [
+          "SetGameData",
+          "FindPlayerToken",
+          "GetDatabaseCharacter",
+          "slot54",
+          "EnterGame",
+          "SaveDatabaseCharacter",
+          "LeaveGame"
+        ],
+        "saveDatabaseCharacterCount": 1,
+        "saveUnchangedCount": 0,
+        "updateCharacterLadderCount": 0
+      }
+    }
+  ]
+}

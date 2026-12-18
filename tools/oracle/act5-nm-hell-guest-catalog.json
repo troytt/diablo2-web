@@ -1,0 +1,1297 @@
+{
+  "schemaVersion": 1,
+  "act": 5,
+  "difficulties": [
+    1,
+    2
+  ],
+  "group": "K9-A5NMH",
+  "excludedLevels": [
+    133,
+    134,
+    135,
+    136
+  ],
+  "cells": [
+    {
+      "cellId": "k9-a5nmh-nm-foothills-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L110 guest sweep seed 10002 (590:foulcrow5, 605:quillrat6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10002,
+      "difficulty": 1,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        110
+      ],
+      "expectedMonsters": [
+        590,
+        605
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-foothills-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L110 guest sweep seed 10004 (453:minion1, 492:imp1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10004,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        110
+      ],
+      "expectedMonsters": [
+        453,
+        492
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-foothills-s2",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L110 guest sweep seed 10007 (479:overseer1, 610:slinger7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10007,
+      "difficulty": 1,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        110
+      ],
+      "expectedMonsters": [
+        479,
+        610
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-foothills-s2",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L110 guest sweep seed 10014 (529:deathmauler1, 605:quillrat6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10014,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        110
+      ],
+      "expectedMonsters": [
+        529,
+        605
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-frigid-foothills-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L111+L110 guest sweep seed 10006 (441:siegebeast1, 480:overseer2, 575:sk_archer6, 609:thornhulk5, 610:slinger7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10006,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        111,
+        110
+      ],
+      "expectedMonsters": [
+        441,
+        480,
+        575,
+        609,
+        610
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-frigid-foothills-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L111+L110 guest sweep seed 10081 (454:minion2, 492:imp1, 605:quillrat6, 611:slinger8, 615:cr_lancer6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10081,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        111,
+        110
+      ],
+      "expectedMonsters": [
+        454,
+        492,
+        605,
+        611,
+        615
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-frigid-abaddon-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L111+L125 guest sweep seed 10004 (575:sk_archer6, 611:slinger8, 618:blunderbore5, 637:succubuswitch7, 644:fallen8, 647:fallenshaman8, 686:megademon4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10004,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        111,
+        125
+      ],
+      "expectedMonsters": [
+        575,
+        611,
+        618,
+        637,
+        644,
+        647,
+        686
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-frigid-abaddon-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L111+L125 guest sweep seed 10017 (494:imp3, 530:deathmauler2, 579:sk_archer10, 613:cr_archer6, 688:imp6, 692:fingermage4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10017,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        111,
+        125
+      ],
+      "expectedMonsters": [
+        494,
+        530,
+        579,
+        613,
+        688,
+        692
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-arreat-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L112 guest sweep seed 10012 (456:minion4, 483:overseer5, 620:skmage_fire5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10012,
+      "difficulty": 1,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        112
+      ],
+      "expectedMonsters": [
+        456,
+        483,
+        620
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 112,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-arreat-acheron-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L112+L126 guest sweep seed 10007 (531:deathmauler3, 612:slinger9, 619:blunderbore6, 620:skmage_fire5, 621:skmage_fire6, 635:succubus7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10007,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        112,
+        126
+      ],
+      "expectedMonsters": [
+        531,
+        612,
+        619,
+        620,
+        621,
+        635
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 112,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-arreat-acheron-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L112+L126 guest sweep seed 10011 (443:siegebeast3, 586:goatman7, 587:goatman8, 596:clawviper8, 622:skmage_ltng5, 668:unraveler7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10011,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        112,
+        126
+      ],
+      "expectedMonsters": [
+        443,
+        586,
+        587,
+        596,
+        622,
+        668
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 112,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-crystalline-frozen-river-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L113+L114 guest sweep seed 10004 (501:frozenhorror1, 508:bloodlord3, 594:clawviper6, 614:cr_archer7, 634:succubus6, 636:succubuswitch6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10004,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        113,
+        114
+      ],
+      "expectedMonsters": [
+        501,
+        508,
+        594,
+        614,
+        634,
+        636
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 113,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-crystalline-frozen-river-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L113+L114 guest sweep seed 10243 (446:snowyeti1, 469:succubus1, 616:cr_lancer7, 629:sandleaper6, 631:wraith6, 639:willowisp5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10243,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        113,
+        114
+      ],
+      "expectedMonsters": [
+        446,
+        469,
+        616,
+        629,
+        631,
+        639
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 113,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-glacial-drifter-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L115+L116 guest sweep seed 10025 (580:bighead6, 595:clawviper7, 600:sandraider7, 631:wraith6, 632:wraith7, 648:skeleton6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10025,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        115,
+        116
+      ],
+      "expectedMonsters": [
+        580,
+        595,
+        600,
+        631,
+        632,
+        648
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 115,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-glacial-drifter-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L115+L116 guest sweep seed 10141 (436:reanimatedhorde1, 502:frozenhorror2, 580:bighead6, 624:skmage_cold5, 650:batdemon6, 652:bloodlord6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10141,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        115,
+        116
+      ],
+      "expectedMonsters": [
+        436,
+        502,
+        580,
+        624,
+        650,
+        652
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 115,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-tundra-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L117 guest sweep seed 10011 (457:minion5, 576:sk_archer7, 622:skmage_ltng5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10011,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        117
+      ],
+      "expectedMonsters": [
+        457,
+        576,
+        622
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 117,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-tundra-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L117 guest sweep seed 10142 (576:sk_archer7, 608:vulture5, 628:pantherwoman6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10142,
+      "difficulty": 1,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        117
+      ],
+      "expectedMonsters": [
+        576,
+        608,
+        628
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 117,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-tundra-infernal-pit-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L117+L127 guest sweep seed 10006 (442:siegebeast2, 473:succubus5, 622:skmage_ltng5, 660:fetishblow7, 695:vampire6, 699:dkfig1, 701:dkmag1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10006,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        117,
+        127
+      ],
+      "expectedMonsters": [
+        442,
+        473,
+        622,
+        660,
+        695,
+        699,
+        701
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 117,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-tundra-infernal-pit-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L117+L127 guest sweep seed 10093 (478:succubuswitch5, 482:overseer4, 493:imp2, 532:deathmauler4, 589:goatman10, 689:imp7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10093,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        117,
+        127
+      ],
+      "expectedMonsters": [
+        478,
+        482,
+        493,
+        532,
+        589,
+        689
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 117,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-ancients-way-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L118 guest sweep seed 10020 (437:reanimatedhorde2, 606:quillrat7, 653:bloodlord7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10020,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        118
+      ],
+      "expectedMonsters": [
+        437,
+        606,
+        653
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 118,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-ancients-way-icy-cellar-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L118+L119 guest sweep seed 10003 (216:bonefetish5, 447:snowyeti2, 472:succubus4, 606:quillrat7, 624:skmage_cold5, 642:fallen6, 645:fallenshaman6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10003,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        118,
+        119
+      ],
+      "expectedMonsters": [
+        216,
+        447,
+        472,
+        606,
+        624,
+        642,
+        645
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 118,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-anguish-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L122 guest sweep seed 10017 (630:sandleaper7, 649:skeleton7, 656:fetish6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10017,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        122
+      ],
+      "expectedMonsters": [
+        630,
+        649,
+        656
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-pain-anguish-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L123+L122 guest sweep seed 10004 (507:bloodlord2, 625:skmage_pois5, 643:fallen7, 646:fallenshaman7, 654:scarab6, 667:unraveler6, 671:zealot4, 673:cantor5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10004,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        123,
+        122
+      ],
+      "expectedMonsters": [
+        507,
+        625,
+        643,
+        646,
+        654,
+        667,
+        671,
+        673
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-pain-anguish-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L123+L122 guest sweep seed 10077 (533:deathmauler5, 630:sandleaper7, 665:baboon7, 666:baboon8, 671:zealot4, 673:cantor5, 679:sandmaggot6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10077,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        123,
+        122
+      ],
+      "expectedMonsters": [
+        533,
+        630,
+        665,
+        666,
+        671,
+        673,
+        679
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-pain-vaught-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L123+L124 guest sweep seed 10019 (438:reanimatedhorde3, 547:putriddefiler2, 578:sk_archer9, 588:goatman9, 607:quillrat8, 675:vilemother4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10019,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        123,
+        124
+      ],
+      "expectedMonsters": [
+        438,
+        547,
+        578,
+        588,
+        607,
+        675
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-pain-vaught-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L123+L124 guest sweep seed 10025 (597:clawviper9, 659:fetishblow6, 671:zealot4, 673:cantor5, 675:vilemother4, 682:minion9, 685:arach6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10025,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        123,
+        124
+      ],
+      "expectedMonsters": [
+        597,
+        659,
+        671,
+        673,
+        675,
+        682,
+        685
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-vaught-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L124 guest sweep seed 10051 (295:baboon6, 472:succubus4, 662:fetishshaman6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10051,
+      "difficulty": 1,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        124
+      ],
+      "expectedMonsters": [
+        295,
+        472,
+        662
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 123,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-abaddon-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L125 guest sweep seed 10057 (683:minion10, 688:imp6, 690:bonefetish6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10057,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        125
+      ],
+      "expectedMonsters": [
+        683,
+        688,
+        690
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 111,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-acheron-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L126 guest sweep seed 10004 (508:bloodlord3, 621:skmage_fire6, 694:regurgitator4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10004,
+      "difficulty": 1,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        126
+      ],
+      "expectedMonsters": [
+        508,
+        621,
+        694
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 112,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-wsk1-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L128 guest sweep seed 10010 (602:sandraider9, 638:succubuswitch8, 664:fetishshaman8)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10010,
+      "difficulty": 2,
+      "maxFrames": 1600,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        128
+      ],
+      "expectedMonsters": [
+        602,
+        638,
+        664
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-wsk2-wsk1-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L129+L128 guest sweep seed 10001 (548:putriddefiler3, 626:skmage_pois6, 640:willowisp6, 651:batdemon7, 672:zealot5, 674:cantor6, 696:vampire7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10001,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        129,
+        128
+      ],
+      "expectedMonsters": [
+        548,
+        626,
+        640,
+        651,
+        672,
+        674,
+        696
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-wsk2-wsk1-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L129+L128 guest sweep seed 10102 (466:suicideminion6, 598:clawviper10, 617:cr_lancer8, 676:vilemother5, 684:minion11, 696:vampire7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10102,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        129,
+        128
+      ],
+      "expectedMonsters": [
+        466,
+        598,
+        617,
+        676,
+        684,
+        696
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-wsk2-wsk1-s2",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L129+L128 guest sweep seed 10186 (510:bloodlord5, 598:clawviper10, 638:succubuswitch8, 655:scarab7, 658:fetish8, 698:reanimatedhorde6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10186,
+      "difficulty": 1,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        129,
+        128
+      ],
+      "expectedMonsters": [
+        510,
+        598,
+        638,
+        655,
+        658,
+        698
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-wsk2-wsk3-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L129+L130 guest sweep seed 10093 (598:clawviper10, 661:fetishblow8, 669:unraveler8, 693:fingermage5, 700:dkfig2, 702:dkmag2, 703:mummy6)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10093,
+      "difficulty": 2,
+      "maxFrames": 2200,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        129,
+        130
+      ],
+      "expectedMonsters": [
+        598,
+        661,
+        669,
+        693,
+        700,
+        702,
+        703
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-wsk3-throne-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L130+L131 guest sweep seed 10011 (482:overseer4, 603:sandraider10, 623:skmage_ltng6, 661:fetishblow8, 670:unraveler9, 700:dkfig2, 702:dkmag2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10011,
+      "difficulty": 1,
+      "maxFrames": 2800,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        130,
+        131
+      ],
+      "expectedMonsters": [
+        482,
+        603,
+        623,
+        661,
+        670,
+        700,
+        702
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-hell-wsk3-throne-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Hell L130+L131 guest sweep seed 10063 (496:imp5, 549:putriddefiler4, 633:wraith8, 641:willowisp7, 687:megademon5, 697:vampire8)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-hell-a5-guests.d2s",
+      "seed": 10063,
+      "difficulty": 2,
+      "maxFrames": 2800,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        130,
+        131
+      ],
+      "expectedMonsters": [
+        496,
+        549,
+        633,
+        641,
+        687,
+        697
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 8,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    },
+    {
+      "cellId": "k9-a5nmh-nm-throne-s1",
+      "group": "K9-A5NMH",
+      "title": "Act 5 Nightmare L131 guest sweep seed 10006 (478:succubuswitch5, 510:bloodlord5, 691:bonefetish7)",
+      "prereqSave": "tests/fixtures/oracle/saves/k9/k9-nm-a5-guests.d2s",
+      "seed": 10006,
+      "difficulty": 1,
+      "maxFrames": 2800,
+      "goal": "sweep-act5-guests",
+      "targetLevels": [
+        131
+      ],
+      "expectedMonsters": [
+        478,
+        510,
+        691
+      ],
+      "expectedSkills": [
+        40,
+        42,
+        47,
+        54,
+        64
+      ],
+      "params": {
+        "startWaypointAreaId": 129,
+        "clearRoomsPerLevel": 10,
+        "primarySkillId": 64,
+        "secondarySkillId": 47,
+        "minCombatFrames": 25
+      }
+    }
+  ]
+}

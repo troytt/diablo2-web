@@ -1,0 +1,42 @@
+{
+  "k6s4-act1-forgotten-tower-crawl": {
+    "bootFrame": 2,
+    "strict": 1040,
+    "pos": 1040
+  },
+  "k6s4-act3-ruined-temple-crawl": {
+    "bootFrame": 2,
+    "strict": 556,
+    "pos": 556
+  },
+  "k6s4-act5-frigid-highlands-combat": {
+    "bootFrame": 2,
+    "strict": 463,
+    "pos": 463
+  },
+  "k6s4-barb-corpses-throw-procs": {
+    "bootFrame": 2,
+    "strict": 550,
+    "pos": 550
+  },
+  "k6s4-combat-procs-necro-events": {
+    "bootFrame": 2,
+    "strict": 860,
+    "pos": 860
+  },
+  "k6s4-death-corpse-c2s-tomes-craft": {
+    "bootFrame": 2,
+    "strict": 710,
+    "pos": 710
+  },
+  "k6s4-world-act12-drlg-eclipse": {
+    "bootFrame": 2,
+    "strict": 447,
+    "pos": 447
+  },
+  "k6s4-world-act35-drlg-quests": {
+    "bootFrame": 2,
+    "strict": 481,
+    "pos": 481
+  }
+}

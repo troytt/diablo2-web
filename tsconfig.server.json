@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "WebWorker"],
+    "types": [],
+    "noEmit": true
+  },
+  "include": [
+    "src/server/**/*.ts"
+  ],
+  "exclude": [
+    "src/common",
+    "src/common/**",
+    "src/netproto",
+    "src/netproto/**",
+    "src/server-host",
+    "src/server-host/**",
+    "src/client",
+    "src/client/**",
+    "src/baker",
+    "src/baker/**",
+    "tools",
+    "tools/**",
+    "tests",
+    "tests/**"
+  ]
+}

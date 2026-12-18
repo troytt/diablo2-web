@@ -1,0 +1,11 @@
+# Main menu -> Single Player -> first (only) character -> OK -> Nightmare difficulty overlay.
+# Coordinates are D2 client coordinates in the 800x600 window (D2Launch.dll 0x6FA62ED0:
+# x=264, y_bot=340, w=272, h=35 -> center=(400, 323), hotkey='N').
+wait 10000
+move 400 321
+wait 500
+click 400 321
+wait 3500
+click 690 555
+wait 1500
+click 400 323

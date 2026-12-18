@@ -1,0 +1,17 @@
+{
+  "k6s2c-act1-repair-merc-intro": {
+    "bootFrame": 2,
+    "strict": 660,
+    "pos": 660
+  },
+  "k6s2c-act5-evilhut": {
+    "bootFrame": 2,
+    "strict": 270,
+    "pos": 270
+  },
+  "k6s2c-nm-merc-expword": {
+    "bootFrame": 2,
+    "strict": 440,
+    "pos": 440
+  }
+}

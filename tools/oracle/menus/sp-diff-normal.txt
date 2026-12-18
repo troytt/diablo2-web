@@ -1,0 +1,11 @@
+# Main menu -> Single Player -> first (only) character -> OK -> Normal difficulty overlay.
+# Coordinates are D2 client coordinates in the 800x600 window (D2Launch.dll 0x6FA62EA0:
+# x=264, y_bot=297, w=272, h=35 -> center=(400, 280), hotkey='R').
+wait 10000
+move 400 321
+wait 500
+click 400 321
+wait 3500
+click 690 555
+wait 1500
+click 400 280

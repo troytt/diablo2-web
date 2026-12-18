@@ -1,0 +1,346 @@
+{
+  "name": "k6s4-combat-procs-necro-events",
+  "description": "Nightmare Necromancer Bone Armor absorption, Blood Golem damage transfer & life share, Iron Maiden, Life Tap, unique hit/gethit procs, Poison/Corpse Explosion, Revive, and Unsummon",
+  "seed": 12345,
+  "difficulty": 1,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-combat-procs-necro-events.d2s",
+  "frames": 860,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetExp": [
+    2,
+    1600000000
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleEquip": [
+    [
+      2,
+      "ghm",
+      1,
+      7,
+      40
+    ],
+    [
+      2,
+      "gth",
+      3,
+      7,
+      40
+    ],
+    [
+      2,
+      "9ha",
+      4,
+      7,
+      50
+    ],
+    [
+      2,
+      "spk",
+      5,
+      7,
+      30
+    ],
+    [
+      2,
+      "xlb",
+      9,
+      7,
+      45
+    ],
+    [
+      2,
+      "uvg",
+      10,
+      7,
+      85
+    ],
+    [
+      2,
+      "7pa",
+      11,
+      7,
+      90
+    ]
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 4,
+      "c2s": "3a004f",
+      "note": "allocate str/dex/vit for unique gear"
+    },
+    {
+      "frame": 5,
+      "c2s": "3a004f"
+    },
+    {
+      "frame": 6,
+      "c2s": "3a0231"
+    },
+    {
+      "frame": 7,
+      "c2s": "3a031d"
+    },
+    {
+      "frame": 12,
+      "c2s": "3c44000000ffffffff",
+      "note": "cast Bone Armor"
+    },
+    {
+      "frame": 14,
+      "c2s": "0c15161e17"
+    },
+    {
+      "frame": 30,
+      "c2s": "3c55000000ffffffff",
+      "note": "summon Blood Golem"
+    },
+    {
+      "frame": 32,
+      "c2s": "0c15161617"
+    },
+    {
+      "frame": 48,
+      "c2s": "030d161217",
+      "note": "run to (5645,5906)"
+    },
+    {
+      "frame": 72,
+      "c2s": "0314160617",
+      "note": "run to (5652,5894)"
+    },
+    {
+      "frame": 96,
+      "c2s": "032016fa16",
+      "note": "run to (5664,5882)"
+    },
+    {
+      "frame": 120,
+      "c2s": "032116f716",
+      "note": "run to (5665,5879)"
+    },
+    {
+      "frame": 144,
+      "c2s": "032216e416",
+      "note": "run to (5666,5860)"
+    },
+    {
+      "frame": 170,
+      "c2s": "032216d316",
+      "note": "run to (5666,5843)"
+    },
+    {
+      "frame": 196,
+      "c2s": "032116c316",
+      "note": "run to (5665,5827)"
+    },
+    {
+      "frame": 222,
+      "c2s": "032016b916",
+      "note": "run to (5664,5817)"
+    },
+    {
+      "frame": 248,
+      "c2s": "031e16aa16",
+      "note": "run to (5662,5802)"
+    },
+    {
+      "frame": 312,
+      "c2s": "032a16a116"
+    },
+    {
+      "frame": 332,
+      "c2s": "3c4c000000ffffffff",
+      "note": "cast Iron Maiden"
+    },
+    {
+      "frame": 334,
+      "c2s": "0c2d169f16"
+    },
+    {
+      "frame": 396,
+      "c2s": "3c52000000ffffffff",
+      "note": "cast Life Tap"
+    },
+    {
+      "frame": 398,
+      "c2s": "0c2d169f16"
+    },
+    {
+      "frame": 410,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 424,
+      "c2s": "06010000000c000000"
+    },
+    {
+      "frame": 438,
+      "c2s": "06010000000d000000"
+    },
+    {
+      "frame": 452,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 466,
+      "c2s": "06010000000c000000"
+    },
+    {
+      "frame": 480,
+      "c2s": "06010000000d000000"
+    },
+    {
+      "frame": 494,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 508,
+      "c2s": "06010000000c000000"
+    },
+    {
+      "frame": 515,
+      "c2s": "60",
+      "note": "swap to Tomb Reaver"
+    },
+    {
+      "frame": 522,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 536,
+      "c2s": "06010000000c000000"
+    },
+    {
+      "frame": 550,
+      "c2s": "06010000000d000000"
+    },
+    {
+      "frame": 564,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 578,
+      "c2s": "06010000000c000000"
+    },
+    {
+      "frame": 592,
+      "c2s": "06010000000d000000"
+    },
+    {
+      "frame": 606,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 620,
+      "c2s": "06010000000c000000"
+    },
+    {
+      "frame": 634,
+      "c2s": "06010000000d000000"
+    },
+    {
+      "frame": 648,
+      "c2s": "06010000000b000000"
+    },
+    {
+      "frame": 655,
+      "c2s": "3c54000000ffffffff",
+      "note": "kill pack with Bone Spear"
+    },
+    {
+      "frame": 657,
+      "c2s": "0d010000000b000000"
+    },
+    {
+      "frame": 671,
+      "c2s": "0d010000000b000000"
+    },
+    {
+      "frame": 685,
+      "c2s": "0d010000000b000000"
+    },
+    {
+      "frame": 699,
+      "c2s": "0d010000000c000000"
+    },
+    {
+      "frame": 713,
+      "c2s": "0d010000000c000000"
+    },
+    {
+      "frame": 727,
+      "c2s": "0d010000000d000000"
+    },
+    {
+      "frame": 741,
+      "c2s": "0d010000000d000000"
+    },
+    {
+      "frame": 755,
+      "c2s": "0d010000000d000000"
+    },
+    {
+      "frame": 775,
+      "c2s": "3c53000000ffffffff",
+      "note": "Poison Explosion on corpse 12"
+    },
+    {
+      "frame": 777,
+      "c2s": "0d010000000c000000"
+    },
+    {
+      "frame": 795,
+      "c2s": "3c4a000000ffffffff",
+      "note": "Corpse Explosion on corpse 11"
+    },
+    {
+      "frame": 797,
+      "c2s": "0d010000000b000000"
+    },
+    {
+      "frame": 815,
+      "c2s": "3c5f000000ffffffff",
+      "note": "Revive corpse 13"
+    },
+    {
+      "frame": 817,
+      "c2s": "0d010000000d000000"
+    },
+    {
+      "frame": 835,
+      "c2s": "3cd9000000ffffffff",
+      "note": "Unsummon Blood Golem 9"
+    },
+    {
+      "frame": 837,
+      "c2s": "0d0100000009000000"
+    }
+  ]
+}

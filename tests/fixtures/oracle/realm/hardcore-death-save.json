@@ -1,0 +1,6730 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "hardcore-death-save",
+  "description": "Hardcore char (status 0x24, 1 HP) walks into Blood Moor and is killed by a monster -> immediate SaveDatabaseCharacter (+0x0C) on death frame with status & 0x08 dead bit set, followed 2s later by C2S 0x69 leave.",
+  "recordedWith": {
+    "stock113c": true,
+    "d2serverIni": false
+  },
+  "game": {
+    "gameId": 1,
+    "gameName": "probegame",
+    "gamePass": "pw",
+    "gameDesc": "probe description",
+    "flags": 1050628,
+    "flagsHex": "0x00100804",
+    "arenaFlags": 1050628,
+    "arenaFlagsHex": "0x00100804",
+    "gameType": 0,
+    "templateBytes": [
+      17,
+      34,
+      51
+    ],
+    "difficulty": 0,
+    "expansion": true,
+    "ladder": false,
+    "hardcore": true,
+    "itemFormat": 101,
+    "gameData": 1195655508,
+    "gameDataHex": "0x47444154",
+    "initSeed": 305419896,
+    "initSeedHex": "0x12345678",
+    "objectSeed": 3291996366,
+    "objectSeedHex": "0xc437e0ce",
+    "seedFixed": 1,
+    "gameSeedLo": 136243954,
+    "gameSeedHi": 1079983119,
+    "monRegSeed": 62524658
+  },
+  "hostConfig": {
+    "seasonStart": {
+      "lo": 0,
+      "hi": 0
+    },
+    "playerInfo": {
+      "lo": 1296126539,
+      "hi": 30408704
+    },
+    "playerData": 1347571522,
+    "rejectToken": null,
+    "accountsByChar": {
+      "HcHero": "TestAcct"
+    }
+  },
+  "clients": [
+    {
+      "charName": "HcHero",
+      "accountName": "TestAcct",
+      "classId": 1,
+      "token": 4660,
+      "clientId": 1,
+      "saveFile": "saves/HcHero.d2s",
+      "saveSha256": "f022ae681be0cbc4e6cdad4a2eb407c1b81a6ce676240cba6e124fad272a23b2",
+      "saveSize": 1058
+    }
+  ],
+  "timeline": [
+    {
+      "seq": 0,
+      "frame": 0,
+      "slot": "0x34",
+      "slotIndex": 13,
+      "name": "SetGameData",
+      "ret": "0x6fc4c791",
+      "args": {
+        "returnedGameData": 1195655508,
+        "returnedGameDataHex": "0x47444154"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 1,
+      "kind": "c2s_recv",
+      "frame": 10,
+      "queue": 0,
+      "clientId": 1,
+      "len": 37,
+      "hex": "68341200000100010d00000050cc5dedb619a5910048634865726f00000000000000000000"
+    },
+    {
+      "seq": 2,
+      "frame": 10,
+      "slot": "0x18",
+      "slotIndex": 6,
+      "name": "FindPlayerToken",
+      "ret": "0x6fc4a823",
+      "args": {
+        "char": "HcHero",
+        "token": 4660,
+        "tokenHex": "0x00001234",
+        "gameId": 1,
+        "accepted": true,
+        "acct": "TestAcct"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 3,
+      "frame": 10,
+      "slot": "0x08",
+      "slotIndex": 2,
+      "name": "GetDatabaseCharacter",
+      "ret": "0x6fc4bc57",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "char": "HcHero",
+        "clientId": 1,
+        "acct": "TestAcct"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 4,
+      "kind": "shell_action",
+      "frame": 10,
+      "frameBefore": 10,
+      "frameAfter": 10,
+      "action": "deliver_char",
+      "clientId": 1,
+      "char": "HcHero",
+      "acct": "TestAcct",
+      "size": 1058,
+      "rejected": false,
+      "playerInfoLo": 1296126539,
+      "playerInfoHi": 30408704,
+      "playerData": "0x50524f42",
+      "ok": 1058
+    },
+    {
+      "seq": 5,
+      "frame": 11,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 3
+    },
+    {
+      "seq": 6,
+      "kind": "c2s_recv",
+      "frame": 11,
+      "queue": 0,
+      "clientId": 1,
+      "len": 1,
+      "hex": "6b"
+    },
+    {
+      "seq": 7,
+      "frame": 11,
+      "slot": "0x54",
+      "slotIndex": 21,
+      "name": "slot54",
+      "ret": "0x6fd0bb38",
+      "args": {
+        "seasonLo": 0,
+        "seasonHi": 0,
+        "seasonHex": "0x00000000:0x00000000",
+        "statusWord": 36,
+        "statusWordHex": "0x0024"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 8,
+      "frame": 12,
+      "slot": "0x14",
+      "slotIndex": 5,
+      "name": "EnterGame",
+      "ret": "0x6fc4db97",
+      "args": {
+        "gameId": 1,
+        "char": "HcHero",
+        "charClass": 1,
+        "level": 1,
+        "status": 36,
+        "statusHex": "0x0024"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 9,
+      "frame": 12,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 26
+    },
+    {
+      "seq": 10,
+      "frame": 12,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 44
+    },
+    {
+      "seq": 11,
+      "frame": 12,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 42
+    },
+    {
+      "seq": 12,
+      "frame": 12,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 36
+    },
+    {
+      "seq": 13,
+      "kind": "c2s_recv",
+      "frame": 30,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03c2166611"
+    },
+    {
+      "seq": 14,
+      "frame": 34,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 3
+    },
+    {
+      "seq": 15,
+      "frame": 42,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 3
+    },
+    {
+      "seq": 16,
+      "frame": 55,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 2
+    },
+    {
+      "seq": 17,
+      "kind": "c2s_recv",
+      "frame": 60,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03c0167511"
+    },
+    {
+      "seq": 18,
+      "frame": 72,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 19,
+      "frame": 75,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 20,
+      "frame": 78,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 21,
+      "kind": "c2s_recv",
+      "frame": 90,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03be168511"
+    },
+    {
+      "seq": 22,
+      "frame": 92,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 23,
+      "frame": 109,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 15
+    },
+    {
+      "seq": 24,
+      "frame": 113,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 25,
+      "kind": "c2s_recv",
+      "frame": 120,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03ba169411"
+    },
+    {
+      "seq": 26,
+      "frame": 143,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 27,
+      "kind": "c2s_recv",
+      "frame": 150,
+      "queue": 0,
+      "clientId": 1,
+      "len": 13,
+      "hex": "6d701700000000000000000000"
+    },
+    {
+      "seq": 28,
+      "kind": "c2s_recv",
+      "frame": 150,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03ba16a211"
+    },
+    {
+      "seq": 29,
+      "frame": 151,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 30,
+      "kind": "c2s_recv",
+      "frame": 180,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03ba16b011"
+    },
+    {
+      "seq": 31,
+      "frame": 183,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 32,
+      "frame": 192,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 33,
+      "frame": 199,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 21
+    },
+    {
+      "seq": 34,
+      "frame": 200,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 16
+    },
+    {
+      "seq": 35,
+      "kind": "c2s_recv",
+      "frame": 203,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03b616b011"
+    },
+    {
+      "seq": 36,
+      "frame": 219,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 37,
+      "kind": "c2s_recv",
+      "frame": 225,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03b516ba11"
+    },
+    {
+      "seq": 38,
+      "frame": 238,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 2
+    },
+    {
+      "seq": 39,
+      "kind": "c2s_recv",
+      "frame": 248,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03b116c111"
+    },
+    {
+      "seq": 40,
+      "frame": 258,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 41,
+      "kind": "c2s_recv",
+      "frame": 270,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03ad16cb11"
+    },
+    {
+      "seq": 42,
+      "frame": 277,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 2
+    },
+    {
+      "seq": 43,
+      "kind": "c2s_recv",
+      "frame": 278,
+      "queue": 0,
+      "clientId": 1,
+      "len": 13,
+      "hex": "6df82a00000000000000000000"
+    },
+    {
+      "seq": 44,
+      "frame": 279,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 45,
+      "kind": "c2s_recv",
+      "frame": 293,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03ac16ca11"
+    },
+    {
+      "seq": 46,
+      "frame": 297,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 47,
+      "kind": "c2s_recv",
+      "frame": 315,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03a516d611"
+    },
+    {
+      "seq": 48,
+      "frame": 317,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 1
+    },
+    {
+      "seq": 49,
+      "frame": 327,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 18
+    },
+    {
+      "seq": 50,
+      "frame": 328,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 12
+    },
+    {
+      "seq": 51,
+      "frame": 331,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 13
+    },
+    {
+      "seq": 52,
+      "kind": "c2s_recv",
+      "frame": 338,
+      "queue": 1,
+      "clientId": 1,
+      "len": 5,
+      "hex": "03a416d811"
+    },
+    {
+      "seq": 53,
+      "frame": 341,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 3
+    },
+    {
+      "seq": 54,
+      "frame": 350,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 4
+    },
+    {
+      "seq": 55,
+      "frame": 357,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 2
+    },
+    {
+      "seq": 56,
+      "frame": 374,
+      "slot": "0x0c",
+      "slotIndex": 3,
+      "name": "SaveDatabaseCharacter",
+      "ret": "0x6fc742f1",
+      "args": {
+        "gameData": 58720256,
+        "gameDataHex": "0x03800000",
+        "char": "HcHero",
+        "acct": "TestAcct",
+        "size": 1072,
+        "prefixLen": 1072,
+        "playerData": 1347571522,
+        "playerDataHex": "0x50524f42"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 57,
+      "frame": 374,
+      "kind": "save_dump",
+      "saveSeq": 1,
+      "char": "HcHero",
+      "size": 1072,
+      "sha256": "98c5eb0e69a9450cff795bbf83f0201c3f26625bdf9473c8ce2509ed0dbeca9a"
+    },
+    {
+      "seq": 58,
+      "frame": 374,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 25
+    },
+    {
+      "seq": 59,
+      "kind": "c2s_recv",
+      "frame": 401,
+      "queue": 0,
+      "clientId": 1,
+      "len": 1,
+      "hex": "69"
+    },
+    {
+      "seq": 60,
+      "frame": 401,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 0,
+      "packetCount": 1
+    },
+    {
+      "seq": 61,
+      "frame": 401,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 2
+    },
+    {
+      "seq": 62,
+      "frame": 401,
+      "slot": "0x38",
+      "slotIndex": 14,
+      "name": "SaveUnchanged",
+      "ret": "0x6fc7425a",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "char": "HcHero",
+        "acct": "TestAcct"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 63,
+      "frame": 401,
+      "slot": "0x04",
+      "slotIndex": 1,
+      "name": "LeaveGame",
+      "ret": "0x6fc6bb77",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "gameId": 1,
+        "charClass": 1,
+        "level": 1,
+        "expLow": 0,
+        "expHigh": 0,
+        "status": 44,
+        "statusHex": "0x002c",
+        "char": "HcHero",
+        "portraitHex": "8d80ffffffffffffffffffffff02ffffffffffffffffffffff01ac808080ffffff00",
+        "locked": 1,
+        "acct": "TestAcct",
+        "playerData": 1347571522,
+        "playerDataHex": "0x50524f42",
+        "playerInfoLo": 1296126539,
+        "playerInfoHi": 30408704
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 64,
+      "kind": "net_disconnect",
+      "frame": 401,
+      "clientId": 1
+    },
+    {
+      "seq": 65,
+      "kind": "c2s_recv",
+      "frame": 401,
+      "queue": 0,
+      "clientId": 1,
+      "len": 1,
+      "hex": "70"
+    }
+  ],
+  "expectedCallbacks": [
+    {
+      "frame": 0,
+      "slot": "0x34",
+      "slotIndex": 13,
+      "name": "SetGameData",
+      "ret": "0x6fc4c791",
+      "args": {
+        "returnedGameData": 1195655508,
+        "returnedGameDataHex": "0x47444154"
+      }
+    },
+    {
+      "frame": 10,
+      "slot": "0x18",
+      "slotIndex": 6,
+      "name": "FindPlayerToken",
+      "ret": "0x6fc4a823",
+      "args": {
+        "char": "HcHero",
+        "token": 4660,
+        "tokenHex": "0x00001234",
+        "gameId": 1,
+        "accepted": true,
+        "acct": "TestAcct"
+      }
+    },
+    {
+      "frame": 10,
+      "slot": "0x08",
+      "slotIndex": 2,
+      "name": "GetDatabaseCharacter",
+      "ret": "0x6fc4bc57",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "char": "HcHero",
+        "clientId": 1,
+        "acct": "TestAcct"
+      }
+    },
+    {
+      "frame": 11,
+      "slot": "0x54",
+      "slotIndex": 21,
+      "name": "slot54",
+      "ret": "0x6fd0bb38",
+      "args": {
+        "seasonLo": 0,
+        "seasonHi": 0,
+        "seasonHex": "0x00000000:0x00000000",
+        "statusWord": 36,
+        "statusWordHex": "0x0024"
+      }
+    },
+    {
+      "frame": 12,
+      "slot": "0x14",
+      "slotIndex": 5,
+      "name": "EnterGame",
+      "ret": "0x6fc4db97",
+      "args": {
+        "gameId": 1,
+        "char": "HcHero",
+        "charClass": 1,
+        "level": 1,
+        "status": 36,
+        "statusHex": "0x0024"
+      }
+    },
+    {
+      "frame": 374,
+      "slot": "0x0c",
+      "slotIndex": 3,
+      "name": "SaveDatabaseCharacter",
+      "ret": "0x6fc742f1",
+      "args": {
+        "gameData": 58720256,
+        "gameDataHex": "0x03800000",
+        "char": "HcHero",
+        "acct": "TestAcct",
+        "size": 1072,
+        "prefixLen": 1072,
+        "playerData": 1347571522,
+        "playerDataHex": "0x50524f42"
+      }
+    },
+    {
+      "frame": 401,
+      "slot": "0x38",
+      "slotIndex": 14,
+      "name": "SaveUnchanged",
+      "ret": "0x6fc7425a",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "char": "HcHero",
+        "acct": "TestAcct"
+      }
+    },
+    {
+      "frame": 401,
+      "slot": "0x04",
+      "slotIndex": 1,
+      "name": "LeaveGame",
+      "ret": "0x6fc6bb77",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "gameId": 1,
+        "charClass": 1,
+        "level": 1,
+        "expLow": 0,
+        "expHigh": 0,
+        "status": 44,
+        "statusHex": "0x002c",
+        "char": "HcHero",
+        "portraitHex": "8d80ffffffffffffffffffffff02ffffffffffffffffffffff01ac808080ffffff00",
+        "locked": 1,
+        "acct": "TestAcct",
+        "playerData": 1347571522,
+        "playerDataHex": "0x50524f42",
+        "playerInfoLo": 1296126539,
+        "playerInfoHi": 30408704
+      }
+    }
+  ],
+  "expectedS2cByClient": {
+    "1": {
+      "charName": "HcHero",
+      "serverSends": [
+        {
+          "frame": 11,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 1,
+              "opcodeHex": "0x01",
+              "len": 8,
+              "hex": "0100040810000100"
+            },
+            {
+              "opcode": 0,
+              "opcodeHex": "0x00",
+              "len": 1,
+              "hex": "00"
+            },
+            {
+              "opcode": 2,
+              "opcodeHex": "0x02",
+              "len": 1,
+              "hex": "02"
+            }
+          ]
+        },
+        {
+          "frame": 12,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 89,
+              "opcodeHex": "0x59",
+              "len": 26,
+              "hex": "59010000000148634865726f0000000000000000000000000000"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa00010000000c6959f9ff1f"
+            },
+            {
+              "opcode": 118,
+              "opcodeHex": "0x76",
+              "len": 6,
+              "hex": "760001000000"
+            },
+            {
+              "opcode": 148,
+              "opcodeHex": "0x94",
+              "len": 30,
+              "hex": "940801000000000001020001010001d90001da0001db0001dc0001030001"
+            },
+            {
+              "opcode": 34,
+              "opcodeHex": "0x22",
+              "len": 12,
+              "hex": "22000001000000db00019d00"
+            },
+            {
+              "opcode": 34,
+              "opcodeHex": "0x22",
+              "len": 12,
+              "hex": "22000001000000d900019d00"
+            },
+            {
+              "opcode": 33,
+              "opcodeHex": "0x21",
+              "len": 12,
+              "hex": "210000010000002400000100"
+            },
+            {
+              "opcode": 35,
+              "opcodeHex": "0x23",
+              "len": 13,
+              "hex": "230001000000002400ffffffff"
+            },
+            {
+              "opcode": 94,
+              "opcodeHex": "0x5e",
+              "len": 38,
+              "hex": "5e01010101010101010101010101010101010101010101010101010101010101010101010101"
+            },
+            {
+              "opcode": 40,
+              "opcodeHex": "0x28",
+              "len": 103,
+              "hex": "28060000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "opcode": 41,
+              "opcodeHex": "0x29",
+              "len": 97,
+              "hex": "29000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "opcode": 11,
+              "opcodeHex": "0x0b",
+              "len": 6,
+              "hex": "0b0001000000"
+            },
+            {
+              "opcode": 95,
+              "opcodeHex": "0x5f",
+              "len": 5,
+              "hex": "5f01000000"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d000a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0123"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0219"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d030a"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e070028"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e090023"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e0b004a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0c01"
+            },
+            {
+              "opcode": 156,
+              "opcodeHex": "0x9c",
+              "len": 20,
+              "hex": "9c0e1410010000001000a2006508008006170302"
+            },
+            {
+              "opcode": 156,
+              "opcodeHex": "0x9c",
+              "len": 20,
+              "hex": "9c0e1410020000001000a2006508028006170302"
+            },
+            {
+              "opcode": 156,
+              "opcodeHex": "0x9c",
+              "len": 20,
+              "hex": "9c0e1410030000001000a2006508048006170302"
+            },
+            {
+              "opcode": 156,
+              "opcodeHex": "0x9c",
+              "len": 20,
+              "hex": "9c0e1410040000001000a2006508068006170302"
+            },
+            {
+              "opcode": 156,
+              "opcodeHex": "0x9c",
+              "len": 20,
+              "hex": "9c041410050000001000a2006500724237370602"
+            }
+          ]
+        },
+        {
+          "frame": 12,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 156,
+              "opcodeHex": "0x9c",
+              "len": 20,
+              "hex": "9c041410060000001000a2006500529236370602"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d06200007000000000100000011008000652402301606078280f0000605ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d0620100800000000010000001100c000650411c026c6068280d0808303ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d06201009000000000100000011008000652413c02646078280d0000604ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d0620100a000000000100000011008000654415c076c6068280d0008605ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 33,
+              "hex": "9d0621050b0000000001000000110082006584083037470782804041610d89fc07"
+            },
+            {
+              "opcode": 35,
+              "opcodeHex": "0x23",
+              "len": 13,
+              "hex": "230001000000010000ffffffff"
+            },
+            {
+              "opcode": 35,
+              "opcodeHex": "0x23",
+              "len": 13,
+              "hex": "230001000000002400ffffffff"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d000a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0123"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0219"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d030a"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e070028"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e090023"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e0b004a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0c01"
+            },
+            {
+              "opcode": 149,
+              "opcodeHex": "0x95",
+              "len": 13,
+              "hex": "95018011801200000000000000"
+            },
+            {
+              "opcode": 3,
+              "opcodeHex": "0x03",
+              "len": 12,
+              "hex": "0300785634120100cee037c4"
+            },
+            {
+              "opcode": 83,
+              "opcodeHex": "0x53",
+              "len": 10,
+              "hex": "53020000000000000000"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804780301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078004700301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078004780301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804700301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "079004700301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078004800301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804780301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "079004780301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804800301"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "079004800301"
+            },
+            {
+              "opcode": 21,
+              "opcodeHex": "0x15",
+              "len": 11,
+              "hex": "150001000000b5165b1101"
+            },
+            {
+              "opcode": 126,
+              "opcodeHex": "0x7e",
+              "len": 5,
+              "hex": "7e00000000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac080000009a008e165011800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01080000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d080000008e16501180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "510213000000250096164a110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0213000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102120000002500881657110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0212000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102110000007700a7163e110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0211000000030102000000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 16,
+              "hex": "ac070000009800951678118010112800"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01070000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d070000009516781180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "510210000000240095165e110000"
+            }
+          ]
+        },
+        {
+          "frame": 12,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020f0000004e00a71669110000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020e000000250090166a110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e020e000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020d0000002500a41661110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e020d000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020c0000002500ba1652110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e020c000000030002000000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac060000009400f0164511800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01060000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d06000000f016451180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020b0000002500e91649110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e020b000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020a0000002500f61640110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e020a000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102090000002500db1648110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0209000000030002000000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac05000000930092169111800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01050000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d050000009216911180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102080000002500931684110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0208000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51020700000025008b1694110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0207000000030002000000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac0a0000009b00ae166211800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa010a0000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0a000000ae16621180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac090000009600cb166311800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01090000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d09000000cb16631180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102180000002500ca165e110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0218000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102170000002700b91669110000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102160000000b01ae165c110000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102150000002500bc1678110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0215000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102140000008101c01668110000"
+            },
+            {
+              "opcode": 168,
+              "opcodeHex": "0xa8",
+              "len": 11,
+              "hex": "a800010000000b69acfc0f"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0c01"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d000a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0219"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 16,
+              "hex": "ac040000009800dd1672118010112800"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01040000000c6959f9ff1f"
+            }
+          ]
+        },
+        {
+          "frame": 12,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d04000000dd16721180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102060000002300e71678110000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102050000002500f4167c110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0205000000030002000000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 16,
+              "hex": "ac030000009800c0169d118010116800"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01030000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d03000000c0169d1180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 16,
+              "hex": "ac020000009800b0168b118010116800"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01020000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d02000000b0168b1180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 16,
+              "hex": "ac010000009800cd168d118010116800"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 12,
+              "hex": "aa01010000000c6959f9ff1f"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d01000000cd168d1180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102040000002500c5169e110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0204000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102030000002500b4168a110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0203000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102020000002500d11699110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0202000000030002000000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102010000002500e0169a110200"
+            },
+            {
+              "opcode": 14,
+              "opcodeHex": "0x0e",
+              "len": 12,
+              "hex": "0e0201000000030002000000"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d000a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0123"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0219"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d030a"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e070028"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e090023"
+            },
+            {
+              "opcode": 30,
+              "opcodeHex": "0x1e",
+              "len": 4,
+              "hex": "1e0b004a"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1d0c01"
+            },
+            {
+              "opcode": 72,
+              "opcodeHex": "0x48",
+              "len": 11,
+              "hex": "4800000100000000000000"
+            },
+            {
+              "opcode": 4,
+              "opcodeHex": "0x04",
+              "len": 1,
+              "hex": "04"
+            },
+            {
+              "opcode": 72,
+              "opcodeHex": "0x48",
+              "len": 11,
+              "hex": "4800000100000000000000"
+            },
+            {
+              "opcode": 91,
+              "opcodeHex": "0x5b",
+              "len": 36,
+              "hex": "5b2400010000000148634865726f000000000000000000000100ffff0000000000000000"
+            },
+            {
+              "opcode": 101,
+              "opcodeHex": "0x65",
+              "len": 7,
+              "hex": "65010000000000"
+            },
+            {
+              "opcode": 141,
+              "opcodeHex": "0x8d",
+              "len": 7,
+              "hex": "8d01000000ffff"
+            },
+            {
+              "opcode": 90,
+              "opcodeHex": "0x5a",
+              "len": 40,
+              "hex": "5a0204000000000048634865726f0000000000000000000054657374416363740000000000000000"
+            }
+          ]
+        },
+        {
+          "frame": 34,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 138,
+              "opcodeHex": "0x8a",
+              "len": 6,
+              "hex": "8a010a000000"
+            },
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "67050000000192168a110100074b0005"
+            },
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670a00000001b01660110100074b0005"
+            }
+          ]
+        },
+        {
+          "frame": 42,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "6708000000018f164a110100074b0005"
+            },
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670600000001f51644110100074b0005"
+            },
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670900000001c4166a110100074b0005"
+            }
+          ]
+        },
+        {
+          "frame": 55,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 138,
+              "opcodeHex": "0x8a",
+              "len": 6,
+              "hex": "8a010a000000"
+            },
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670a00000001b31661110100074b0005"
+            }
+          ]
+        },
+        {
+          "frame": 72,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0500000092168a1180"
+            }
+          ]
+        },
+        {
+          "frame": 75,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d080000008f164a1180"
+            }
+          ]
+        },
+        {
+          "frame": 78,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670a00000001b4166a110100074b0005"
+            }
+          ]
+        },
+        {
+          "frame": 92,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964a00600bbb088178"
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078004880302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804880302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "079004880302"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0108000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0213000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0212000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0211000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "088004700301"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a020c000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "088804700301"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0106000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a020b000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a020a000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0209000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "089004700301"
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d09000000c4166a1180"
+            }
+          ]
+        },
+        {
+          "frame": 143,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0a000000b4166a1180"
+            }
+          ]
+        },
+        {
+          "frame": 151,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 143,
+              "opcodeHex": "0x8f",
+              "len": 33,
+              "hex": "8f0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "frame": 183,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964a805d8bd1888079"
+            }
+          ]
+        },
+        {
+          "frame": 192,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "6705000000018d1691110100074b0005"
+            }
+          ]
+        },
+        {
+          "frame": 199,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078004900302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804900302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "079004900302"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0107000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0210000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a020f000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a020e000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a020d000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "088004780301"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a010a000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0109000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0218000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0217000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0216000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0215000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0214000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "088804780301"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0104000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0206000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0205000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "089004780301"
+            }
+          ]
+        },
+        {
+          "frame": 200,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 17,
+              "hex": "ac0f00000005008716e31180111141a800"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa010f0000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0f0000008716e31180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 17,
+              "hex": "ac0e0000000500a416db1180111149a000"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa010e0000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0e000000a416db1180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 17,
+              "hex": "ac0d0000000500a716d91180111149a000"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa010d0000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0d000000a716d91180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 17,
+              "hex": "ac0c00000005008b16d21180111149a000"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa010c0000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0c0000008b16d21180"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac0b0000003f00d416ec11800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa010b0000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0b000000d416ec1180"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "5102190000008200f016dc110002"
+            }
+          ]
+        },
+        {
+          "frame": 219,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "9646805d8bd608027f"
+            }
+          ]
+        },
+        {
+          "frame": 238,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d050000008d16911180"
+            },
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "9643005b0bda08807d"
+            }
+          ]
+        },
+        {
+          "frame": 258,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964180590bdf08817e"
+            }
+          ]
+        },
+        {
+          "frame": 277,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670e00000001a416d81101000d4b0005"
+            },
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670d00000001a716dc1101000d4b0005"
+            }
+          ]
+        },
+        {
+          "frame": 279,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 143,
+              "opcodeHex": "0x8f",
+              "len": 33,
+              "hex": "8f0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "frame": 297,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964000560be5080000"
+            }
+          ]
+        },
+        {
+          "frame": 317,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964580558be508837a"
+            }
+          ]
+        },
+        {
+          "frame": 327,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 103,
+              "opcodeHex": "0x67",
+              "len": 16,
+              "hex": "670c000000018916cf1101000d4b0005"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078004980302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "078804980302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "079004980302"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0105000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0208000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0207000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "088004800301"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0103000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0102000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0101000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0204000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0203000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "088804800301"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0202000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0201000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "089004800301"
+            },
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964380540be808027d"
+            }
+          ]
+        },
+        {
+          "frame": 328,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51021c0000008b00c816fe110000"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 17,
+              "hex": "ac120000000500f516091280111149a000"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa01120000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d12000000f516091280"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac110000003f00e0160612800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa01110000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d11000000e016061280"
+            },
+            {
+              "opcode": 172,
+              "opcodeHex": "0xac",
+              "len": 14,
+              "hex": "ac100000003f00e3160712800e01"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 10,
+              "hex": "aa01100000000a69fe01"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d10000000e316071280"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51021b000000ae00d5160c120000"
+            },
+            {
+              "opcode": 81,
+              "opcodeHex": "0x51",
+              "len": 14,
+              "hex": "51021a0000005100eb160412000c"
+            }
+          ]
+        },
+        {
+          "frame": 331,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "077804880302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "077804900302"
+            },
+            {
+              "opcode": 7,
+              "opcodeHex": "0x07",
+              "len": 6,
+              "hex": "077804980302"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "089004880302"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a010b000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0219000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "089004900302"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0112000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0111000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a0110000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a021b000000"
+            },
+            {
+              "opcode": 10,
+              "opcodeHex": "0x0a",
+              "len": 6,
+              "hex": "0a021a000000"
+            },
+            {
+              "opcode": 8,
+              "opcodeHex": "0x08",
+              "len": 6,
+              "hex": "089004980302"
+            }
+          ]
+        },
+        {
+          "frame": 341,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 104,
+              "opcodeHex": "0x68",
+              "len": 21,
+              "hex": "680d00000018a716dc11000100000001000daf0005"
+            },
+            {
+              "opcode": 108,
+              "opcodeHex": "0x6c",
+              "len": 16,
+              "hex": "6c0e00000010000100000000a416d811"
+            },
+            {
+              "opcode": 150,
+              "opcodeHex": "0x96",
+              "len": 9,
+              "hex": "964100520beb08027e"
+            }
+          ]
+        },
+        {
+          "frame": 350,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 90,
+              "opcodeHex": "0x5a",
+              "len": 40,
+              "hex": "5a0604050000000148634865726f0000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "opcode": 13,
+              "opcodeHex": "0x0d",
+              "len": 13,
+              "hex": "0d000100000008a416d6110c00"
+            },
+            {
+              "opcode": 29,
+              "opcodeHex": "0x1d",
+              "len": 3,
+              "hex": "1daf00"
+            },
+            {
+              "opcode": 101,
+              "opcodeHex": "0x65",
+              "len": 7,
+              "hex": "6501000000ffff"
+            }
+          ]
+        },
+        {
+          "frame": 357,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0e000000a416d81180"
+            },
+            {
+              "opcode": 149,
+              "opcodeHex": "0x95",
+              "len": 13,
+              "hex": "95008011c01080d4c23a82801f"
+            }
+          ]
+        },
+        {
+          "frame": 374,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 35,
+              "opcodeHex": "0x23",
+              "len": 13,
+              "hex": "230001000000000000ffffffff"
+            },
+            {
+              "opcode": 142,
+              "opcodeHex": "0x8e",
+              "len": 10,
+              "hex": "8e010100000002000000"
+            },
+            {
+              "opcode": 109,
+              "opcodeHex": "0x6d",
+              "len": 10,
+              "hex": "6d0d000000a516d91180"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d08200007000000000100000030008008652402321606078280f0000605ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 33,
+              "hex": "9d0821050b0000000001000000300082086584083237470782804041610d89fc07"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d0820100800000000010000003000c008650411c226c6068280d0808303ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d08201009000000000100000030008008652413c22646078280d0000604ff01"
+            },
+            {
+              "opcode": 157,
+              "opcodeHex": "0x9d",
+              "len": 32,
+              "hex": "9d0820100a000000000100000030008008654415c276c6068280d0008605ff01"
+            },
+            {
+              "opcode": 71,
+              "opcodeHex": "0x47",
+              "len": 11,
+              "hex": "4700000100000000000000"
+            },
+            {
+              "opcode": 72,
+              "opcodeHex": "0x48",
+              "len": 11,
+              "hex": "4800000100000000000000"
+            },
+            {
+              "opcode": 13,
+              "opcodeHex": "0x0d",
+              "len": 13,
+              "hex": "0d000100000009a416d6110c00"
+            },
+            {
+              "opcode": 89,
+              "opcodeHex": "0x59",
+              "len": 26,
+              "hex": "59020000000148634865726f00000000000000000000a416d611"
+            },
+            {
+              "opcode": 117,
+              "opcodeHex": "0x75",
+              "len": 13,
+              "hex": "7502000000ffff000000000000"
+            },
+            {
+              "opcode": 32,
+              "opcodeHex": "0x20",
+              "len": 10,
+              "hex": "20020000004300000000"
+            },
+            {
+              "opcode": 32,
+              "opcodeHex": "0x20",
+              "len": 10,
+              "hex": "20020000004400000000"
+            },
+            {
+              "opcode": 32,
+              "opcodeHex": "0x20",
+              "len": 10,
+              "hex": "20020000000c00000000"
+            },
+            {
+              "opcode": 32,
+              "opcodeHex": "0x20",
+              "len": 10,
+              "hex": "20020000000000000000"
+            },
+            {
+              "opcode": 32,
+              "opcodeHex": "0x20",
+              "len": 10,
+              "hex": "20020000000200000000"
+            },
+            {
+              "opcode": 116,
+              "opcodeHex": "0x74",
+              "len": 10,
+              "hex": "74010100000002000000"
+            },
+            {
+              "opcode": 170,
+              "opcodeHex": "0xaa",
+              "len": 13,
+              "hex": "aa00020000000d07d2b2f2ff3f"
+            },
+            {
+              "opcode": 13,
+              "opcodeHex": "0x0d",
+              "len": 13,
+              "hex": "0d000200000009a416d6110000"
+            },
+            {
+              "opcode": 118,
+              "opcodeHex": "0x76",
+              "len": 6,
+              "hex": "760002000000"
+            },
+            {
+              "opcode": 13,
+              "opcodeHex": "0x0d",
+              "len": 13,
+              "hex": "0d000200000009a416d6110000"
+            },
+            {
+              "opcode": 167,
+              "opcodeHex": "0xa7",
+              "len": 7,
+              "hex": "a7000200000007"
+            },
+            {
+              "opcode": 168,
+              "opcodeHex": "0xa8",
+              "len": 11,
+              "hex": "a800020000000b69acfc0f"
+            }
+          ]
+        },
+        {
+          "frame": 401,
+          "queue": 0,
+          "packets": [
+            {
+              "opcode": 176,
+              "opcodeHex": "0xb0",
+              "len": 1,
+              "hex": "b0"
+            }
+          ]
+        },
+        {
+          "frame": 401,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 5,
+              "opcodeHex": "0x05",
+              "len": 1,
+              "hex": "05"
+            },
+            {
+              "opcode": 6,
+              "opcodeHex": "0x06",
+              "len": 1,
+              "hex": "06"
+            }
+          ]
+        }
+      ],
+      "serverPackets": [
+        {
+          "opcode": 1,
+          "opcodeHex": "0x01",
+          "len": 8,
+          "hex": "0100040810000100"
+        },
+        {
+          "opcode": 0,
+          "opcodeHex": "0x00",
+          "len": 1,
+          "hex": "00"
+        },
+        {
+          "opcode": 2,
+          "opcodeHex": "0x02",
+          "len": 1,
+          "hex": "02"
+        },
+        {
+          "opcode": 89,
+          "opcodeHex": "0x59",
+          "len": 26,
+          "hex": "59010000000148634865726f0000000000000000000000000000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa00010000000c6959f9ff1f"
+        },
+        {
+          "opcode": 118,
+          "opcodeHex": "0x76",
+          "len": 6,
+          "hex": "760001000000"
+        },
+        {
+          "opcode": 148,
+          "opcodeHex": "0x94",
+          "len": 30,
+          "hex": "940801000000000001020001010001d90001da0001db0001dc0001030001"
+        },
+        {
+          "opcode": 34,
+          "opcodeHex": "0x22",
+          "len": 12,
+          "hex": "22000001000000db00019d00"
+        },
+        {
+          "opcode": 34,
+          "opcodeHex": "0x22",
+          "len": 12,
+          "hex": "22000001000000d900019d00"
+        },
+        {
+          "opcode": 33,
+          "opcodeHex": "0x21",
+          "len": 12,
+          "hex": "210000010000002400000100"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000002400ffffffff"
+        },
+        {
+          "opcode": 94,
+          "opcodeHex": "0x5e",
+          "len": 38,
+          "hex": "5e01010101010101010101010101010101010101010101010101010101010101010101010101"
+        },
+        {
+          "opcode": 40,
+          "opcodeHex": "0x28",
+          "len": 103,
+          "hex": "28060000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 41,
+          "opcodeHex": "0x29",
+          "len": 97,
+          "hex": "29000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 11,
+          "opcodeHex": "0x0b",
+          "len": 6,
+          "hex": "0b0001000000"
+        },
+        {
+          "opcode": 95,
+          "opcodeHex": "0x5f",
+          "len": 5,
+          "hex": "5f01000000"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0123"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d030a"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e070028"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e090023"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e0b004a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410010000001000a2006508008006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410020000001000a2006508028006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410030000001000a2006508048006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410040000001000a2006508068006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c041410050000001000a2006500724237370602"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c041410060000001000a2006500529236370602"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d06200007000000000100000011008000652402301606078280f0000605ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0620100800000000010000001100c000650411c026c6068280d0808303ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d06201009000000000100000011008000652413c02646078280d0000604ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0620100a000000000100000011008000654415c076c6068280d0008605ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 33,
+          "hex": "9d0621050b0000000001000000110082006584083037470782804041610d89fc07"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000010000ffffffff"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000002400ffffffff"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0123"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d030a"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e070028"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e090023"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e0b004a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 149,
+          "opcodeHex": "0x95",
+          "len": 13,
+          "hex": "95018011801200000000000000"
+        },
+        {
+          "opcode": 3,
+          "opcodeHex": "0x03",
+          "len": 12,
+          "hex": "0300785634120100cee037c4"
+        },
+        {
+          "opcode": 83,
+          "opcodeHex": "0x53",
+          "len": 10,
+          "hex": "53020000000000000000"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004700301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804700301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004700301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004800301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804800301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004800301"
+        },
+        {
+          "opcode": 21,
+          "opcodeHex": "0x15",
+          "len": 11,
+          "hex": "150001000000b5165b1101"
+        },
+        {
+          "opcode": 126,
+          "opcodeHex": "0x7e",
+          "len": 5,
+          "hex": "7e00000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac080000009a008e165011800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01080000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d080000008e16501180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "510213000000250096164a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0213000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102120000002500881657110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0212000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102110000007700a7163e110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0211000000030102000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac070000009800951678118010112800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01070000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d070000009516781180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "510210000000240095165e110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020f0000004e00a71669110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020e000000250090166a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020e000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020d0000002500a41661110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020d000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020c0000002500ba1652110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020c000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac060000009400f0164511800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01060000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d06000000f016451180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020b0000002500e91649110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020b000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020a0000002500f61640110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020a000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102090000002500db1648110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0209000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac05000000930092169111800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01050000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d050000009216911180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102080000002500931684110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0208000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020700000025008b1694110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0207000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac0a0000009b00ae166211800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa010a0000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0a000000ae16621180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac090000009600cb166311800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01090000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d09000000cb16631180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102180000002500ca165e110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0218000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102170000002700b91669110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102160000000b01ae165c110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102150000002500bc1678110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0215000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102140000008101c01668110000"
+        },
+        {
+          "opcode": 168,
+          "opcodeHex": "0xa8",
+          "len": 11,
+          "hex": "a800010000000b69acfc0f"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac040000009800dd1672118010112800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01040000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d04000000dd16721180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102060000002300e71678110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102050000002500f4167c110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0205000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac030000009800c0169d118010116800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01030000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d03000000c0169d1180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac020000009800b0168b118010116800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01020000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d02000000b0168b1180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac010000009800cd168d118010116800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01010000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d01000000cd168d1180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102040000002500c5169e110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0204000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102030000002500b4168a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0203000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102020000002500d11699110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0202000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102010000002500e0169a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0201000000030002000000"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0123"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d030a"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e070028"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e090023"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e0b004a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 72,
+          "opcodeHex": "0x48",
+          "len": 11,
+          "hex": "4800000100000000000000"
+        },
+        {
+          "opcode": 4,
+          "opcodeHex": "0x04",
+          "len": 1,
+          "hex": "04"
+        },
+        {
+          "opcode": 72,
+          "opcodeHex": "0x48",
+          "len": 11,
+          "hex": "4800000100000000000000"
+        },
+        {
+          "opcode": 91,
+          "opcodeHex": "0x5b",
+          "len": 36,
+          "hex": "5b2400010000000148634865726f000000000000000000000100ffff0000000000000000"
+        },
+        {
+          "opcode": 101,
+          "opcodeHex": "0x65",
+          "len": 7,
+          "hex": "65010000000000"
+        },
+        {
+          "opcode": 141,
+          "opcodeHex": "0x8d",
+          "len": 7,
+          "hex": "8d01000000ffff"
+        },
+        {
+          "opcode": 90,
+          "opcodeHex": "0x5a",
+          "len": 40,
+          "hex": "5a0204000000000048634865726f0000000000000000000054657374416363740000000000000000"
+        },
+        {
+          "opcode": 138,
+          "opcodeHex": "0x8a",
+          "len": 6,
+          "hex": "8a010a000000"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "67050000000192168a110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670a00000001b01660110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "6708000000018f164a110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670600000001f51644110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670900000001c4166a110100074b0005"
+        },
+        {
+          "opcode": 138,
+          "opcodeHex": "0x8a",
+          "len": 6,
+          "hex": "8a010a000000"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670a00000001b31661110100074b0005"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0500000092168a1180"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d080000008f164a1180"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670a00000001b4166a110100074b0005"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964a00600bbb088178"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004880302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804880302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004880302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0108000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0213000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0212000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0211000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088004700301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020c000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088804700301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0106000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020b000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020a000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0209000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004700301"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d09000000c4166a1180"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0a000000b4166a1180"
+        },
+        {
+          "opcode": 143,
+          "opcodeHex": "0x8f",
+          "len": 33,
+          "hex": "8f0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964a805d8bd1888079"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "6705000000018d1691110100074b0005"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004900302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804900302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004900302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0107000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0210000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020f000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020e000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020d000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088004780301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a010a000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0109000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0218000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0217000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0216000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0215000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0214000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088804780301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0104000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0206000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0205000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004780301"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0f00000005008716e31180111141a800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010f0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0f0000008716e31180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0e0000000500a416db1180111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010e0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0e000000a416db1180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0d0000000500a716d91180111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010d0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0d000000a716d91180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0c00000005008b16d21180111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010c0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0c0000008b16d21180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac0b0000003f00d416ec11800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010b0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0b000000d416ec1180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102190000008200f016dc110002"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "9646805d8bd608027f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d050000008d16911180"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "9643005b0bda08807d"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964180590bdf08817e"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670e00000001a416d81101000d4b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670d00000001a716dc1101000d4b0005"
+        },
+        {
+          "opcode": 143,
+          "opcodeHex": "0x8f",
+          "len": 33,
+          "hex": "8f0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964000560be5080000"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964580558be508837a"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670c000000018916cf1101000d4b0005"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004980302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804980302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004980302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0105000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0208000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0207000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088004800301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0103000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0102000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0101000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0204000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0203000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088804800301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0202000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0201000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004800301"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964380540be808027d"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51021c0000008b00c816fe110000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac120000000500f516091280111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa01120000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d12000000f516091280"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac110000003f00e0160612800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa01110000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d11000000e016061280"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac100000003f00e3160712800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa01100000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d10000000e316071280"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51021b000000ae00d5160c120000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51021a0000005100eb160412000c"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "077804880302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "077804900302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "077804980302"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004880302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a010b000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0219000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004900302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0112000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0111000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0110000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a021b000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a021a000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004980302"
+        },
+        {
+          "opcode": 104,
+          "opcodeHex": "0x68",
+          "len": 21,
+          "hex": "680d00000018a716dc11000100000001000daf0005"
+        },
+        {
+          "opcode": 108,
+          "opcodeHex": "0x6c",
+          "len": 16,
+          "hex": "6c0e00000010000100000000a416d811"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964100520beb08027e"
+        },
+        {
+          "opcode": 90,
+          "opcodeHex": "0x5a",
+          "len": 40,
+          "hex": "5a0604050000000148634865726f0000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000100000008a416d6110c00"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1daf00"
+        },
+        {
+          "opcode": 101,
+          "opcodeHex": "0x65",
+          "len": 7,
+          "hex": "6501000000ffff"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0e000000a416d81180"
+        },
+        {
+          "opcode": 149,
+          "opcodeHex": "0x95",
+          "len": 13,
+          "hex": "95008011c01080d4c23a82801f"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000000000ffffffff"
+        },
+        {
+          "opcode": 142,
+          "opcodeHex": "0x8e",
+          "len": 10,
+          "hex": "8e010100000002000000"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0d000000a516d91180"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d08200007000000000100000030008008652402321606078280f0000605ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 33,
+          "hex": "9d0821050b0000000001000000300082086584083237470782804041610d89fc07"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0820100800000000010000003000c008650411c226c6068280d0808303ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d08201009000000000100000030008008652413c22646078280d0000604ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0820100a000000000100000030008008654415c276c6068280d0008605ff01"
+        },
+        {
+          "opcode": 71,
+          "opcodeHex": "0x47",
+          "len": 11,
+          "hex": "4700000100000000000000"
+        },
+        {
+          "opcode": 72,
+          "opcodeHex": "0x48",
+          "len": 11,
+          "hex": "4800000100000000000000"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000100000009a416d6110c00"
+        },
+        {
+          "opcode": 89,
+          "opcodeHex": "0x59",
+          "len": 26,
+          "hex": "59020000000148634865726f00000000000000000000a416d611"
+        },
+        {
+          "opcode": 117,
+          "opcodeHex": "0x75",
+          "len": 13,
+          "hex": "7502000000ffff000000000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000004300000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000004400000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000000c00000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000000000000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000000200000000"
+        },
+        {
+          "opcode": 116,
+          "opcodeHex": "0x74",
+          "len": 10,
+          "hex": "74010100000002000000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 13,
+          "hex": "aa00020000000d07d2b2f2ff3f"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000200000009a416d6110000"
+        },
+        {
+          "opcode": 118,
+          "opcodeHex": "0x76",
+          "len": 6,
+          "hex": "760002000000"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000200000009a416d6110000"
+        },
+        {
+          "opcode": 167,
+          "opcodeHex": "0xa7",
+          "len": 7,
+          "hex": "a7000200000007"
+        },
+        {
+          "opcode": 168,
+          "opcodeHex": "0xa8",
+          "len": 11,
+          "hex": "a800020000000b69acfc0f"
+        },
+        {
+          "opcode": 176,
+          "opcodeHex": "0xb0",
+          "len": 1,
+          "hex": "b0"
+        },
+        {
+          "opcode": 5,
+          "opcodeHex": "0x05",
+          "len": 1,
+          "hex": "05"
+        },
+        {
+          "opcode": 6,
+          "opcodeHex": "0x06",
+          "len": 1,
+          "hex": "06"
+        }
+      ],
+      "clientWirePackets": [
+        {
+          "opcode": 175,
+          "opcodeHex": "0xaf",
+          "len": 2,
+          "hex": "af01"
+        },
+        {
+          "opcode": 1,
+          "opcodeHex": "0x01",
+          "len": 8,
+          "hex": "0100040810000100"
+        },
+        {
+          "opcode": 0,
+          "opcodeHex": "0x00",
+          "len": 1,
+          "hex": "00"
+        },
+        {
+          "opcode": 2,
+          "opcodeHex": "0x02",
+          "len": 1,
+          "hex": "02"
+        },
+        {
+          "opcode": 89,
+          "opcodeHex": "0x59",
+          "len": 26,
+          "hex": "59010000000148634865726f0000000000000000000000000000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa00010000000c6959f9ff1f"
+        },
+        {
+          "opcode": 118,
+          "opcodeHex": "0x76",
+          "len": 6,
+          "hex": "760001000000"
+        },
+        {
+          "opcode": 148,
+          "opcodeHex": "0x94",
+          "len": 30,
+          "hex": "940801000000000001020001010001d90001da0001db0001dc0001030001"
+        },
+        {
+          "opcode": 34,
+          "opcodeHex": "0x22",
+          "len": 12,
+          "hex": "22000001000000db00019d00"
+        },
+        {
+          "opcode": 34,
+          "opcodeHex": "0x22",
+          "len": 12,
+          "hex": "22000001000000d900019d00"
+        },
+        {
+          "opcode": 33,
+          "opcodeHex": "0x21",
+          "len": 12,
+          "hex": "210000010000002400000100"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000002400ffffffff"
+        },
+        {
+          "opcode": 94,
+          "opcodeHex": "0x5e",
+          "len": 38,
+          "hex": "5e01010101010101010101010101010101010101010101010101010101010101010101010101"
+        },
+        {
+          "opcode": 40,
+          "opcodeHex": "0x28",
+          "len": 103,
+          "hex": "28060000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 41,
+          "opcodeHex": "0x29",
+          "len": 97,
+          "hex": "29000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 11,
+          "opcodeHex": "0x0b",
+          "len": 6,
+          "hex": "0b0001000000"
+        },
+        {
+          "opcode": 95,
+          "opcodeHex": "0x5f",
+          "len": 5,
+          "hex": "5f01000000"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0123"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d030a"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e070028"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e090023"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e0b004a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410010000001000a2006508008006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410020000001000a2006508028006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410030000001000a2006508048006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c0e1410040000001000a2006508068006170302"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c041410050000001000a2006500724237370602"
+        },
+        {
+          "opcode": 156,
+          "opcodeHex": "0x9c",
+          "len": 20,
+          "hex": "9c041410060000001000a2006500529236370602"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d06200007000000000100000011008000652402301606078280f0000605ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0620100800000000010000001100c000650411c026c6068280d0808303ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d06201009000000000100000011008000652413c02646078280d0000604ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0620100a000000000100000011008000654415c076c6068280d0008605ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 33,
+          "hex": "9d0621050b0000000001000000110082006584083037470782804041610d89fc07"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000010000ffffffff"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000002400ffffffff"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0123"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d030a"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e070028"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e090023"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e0b004a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 149,
+          "opcodeHex": "0x95",
+          "len": 13,
+          "hex": "95018011801200000000000000"
+        },
+        {
+          "opcode": 3,
+          "opcodeHex": "0x03",
+          "len": 12,
+          "hex": "0300785634120100cee037c4"
+        },
+        {
+          "opcode": 83,
+          "opcodeHex": "0x53",
+          "len": 10,
+          "hex": "53020000000000000000"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004700301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804700301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004700301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004800301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004780301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804800301"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004800301"
+        },
+        {
+          "opcode": 21,
+          "opcodeHex": "0x15",
+          "len": 11,
+          "hex": "150001000000b5165b1101"
+        },
+        {
+          "opcode": 126,
+          "opcodeHex": "0x7e",
+          "len": 5,
+          "hex": "7e00000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac080000009a008e165011800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01080000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d080000008e16501180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "510213000000250096164a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0213000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102120000002500881657110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0212000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102110000007700a7163e110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0211000000030102000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac070000009800951678118010112800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01070000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d070000009516781180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "510210000000240095165e110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020f0000004e00a71669110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020e000000250090166a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020e000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020d0000002500a41661110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020d000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020c0000002500ba1652110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020c000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac060000009400f0164511800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01060000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d06000000f016451180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020b0000002500e91649110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020b000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020a0000002500f61640110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e020a000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102090000002500db1648110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0209000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac05000000930092169111800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01050000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d050000009216911180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102080000002500931684110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0208000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51020700000025008b1694110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0207000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac0a0000009b00ae166211800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa010a0000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0a000000ae16621180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac090000009600cb166311800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01090000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d09000000cb16631180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102180000002500ca165e110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0218000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102170000002700b91669110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102160000000b01ae165c110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102150000002500bc1678110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0215000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102140000008101c01668110000"
+        },
+        {
+          "opcode": 168,
+          "opcodeHex": "0xa8",
+          "len": 11,
+          "hex": "a800010000000b69acfc0f"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac040000009800dd1672118010112800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01040000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d04000000dd16721180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102060000002300e71678110000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102050000002500f4167c110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0205000000030002000000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac030000009800c0169d118010116800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01030000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d03000000c0169d1180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac020000009800b0168b118010116800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01020000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d02000000b0168b1180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 16,
+          "hex": "ac010000009800cd168d118010116800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 12,
+          "hex": "aa01010000000c6959f9ff1f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d01000000cd168d1180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102040000002500c5169e110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0204000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102030000002500b4168a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0203000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102020000002500d11699110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0202000000030002000000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102010000002500e0169a110200"
+        },
+        {
+          "opcode": 14,
+          "opcodeHex": "0x0e",
+          "len": 12,
+          "hex": "0e0201000000030002000000"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d000a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0123"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0219"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d030a"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e070028"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e090023"
+        },
+        {
+          "opcode": 30,
+          "opcodeHex": "0x1e",
+          "len": 4,
+          "hex": "1e0b004a"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1d0c01"
+        },
+        {
+          "opcode": 72,
+          "opcodeHex": "0x48",
+          "len": 11,
+          "hex": "4800000100000000000000"
+        },
+        {
+          "opcode": 4,
+          "opcodeHex": "0x04",
+          "len": 1,
+          "hex": "04"
+        },
+        {
+          "opcode": 72,
+          "opcodeHex": "0x48",
+          "len": 11,
+          "hex": "4800000100000000000000"
+        },
+        {
+          "opcode": 91,
+          "opcodeHex": "0x5b",
+          "len": 36,
+          "hex": "5b2400010000000148634865726f000000000000000000000100ffff0000000000000000"
+        },
+        {
+          "opcode": 101,
+          "opcodeHex": "0x65",
+          "len": 7,
+          "hex": "65010000000000"
+        },
+        {
+          "opcode": 141,
+          "opcodeHex": "0x8d",
+          "len": 7,
+          "hex": "8d01000000ffff"
+        },
+        {
+          "opcode": 90,
+          "opcodeHex": "0x5a",
+          "len": 40,
+          "hex": "5a0204000000000048634865726f0000000000000000000054657374416363740000000000000000"
+        },
+        {
+          "opcode": 138,
+          "opcodeHex": "0x8a",
+          "len": 6,
+          "hex": "8a010a000000"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "67050000000192168a110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670a00000001b01660110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "6708000000018f164a110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670600000001f51644110100074b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670900000001c4166a110100074b0005"
+        },
+        {
+          "opcode": 138,
+          "opcodeHex": "0x8a",
+          "len": 6,
+          "hex": "8a010a000000"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670a00000001b31661110100074b0005"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0500000092168a1180"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d080000008f164a1180"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670a00000001b4166a110100074b0005"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964a00600bbb088178"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004880302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804880302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004880302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0108000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0213000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0212000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0211000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088004700301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020c000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088804700301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0106000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020b000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020a000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0209000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004700301"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d09000000c4166a1180"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0a000000b4166a1180"
+        },
+        {
+          "opcode": 143,
+          "opcodeHex": "0x8f",
+          "len": 33,
+          "hex": "8f0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964a805d8bd1888079"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "6705000000018d1691110100074b0005"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004900302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804900302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004900302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0107000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0210000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020f000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020e000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a020d000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088004780301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a010a000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0109000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0218000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0217000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0216000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0215000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0214000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088804780301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0104000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0206000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0205000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004780301"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0f00000005008716e31180111141a800"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010f0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0f0000008716e31180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0e0000000500a416db1180111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010e0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0e000000a416db1180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0d0000000500a716d91180111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010d0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0d000000a716d91180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac0c00000005008b16d21180111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010c0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0c0000008b16d21180"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac0b0000003f00d416ec11800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa010b0000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0b000000d416ec1180"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "5102190000008200f016dc110002"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "9646805d8bd608027f"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d050000008d16911180"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "9643005b0bda08807d"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964180590bdf08817e"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670e00000001a416d81101000d4b0005"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670d00000001a716dc1101000d4b0005"
+        },
+        {
+          "opcode": 143,
+          "opcodeHex": "0x8f",
+          "len": 33,
+          "hex": "8f0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964000560be5080000"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964580558be508837a"
+        },
+        {
+          "opcode": 103,
+          "opcodeHex": "0x67",
+          "len": 16,
+          "hex": "670c000000018916cf1101000d4b0005"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078004980302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "078804980302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "079004980302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0105000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0208000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0207000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088004800301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0103000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0102000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0101000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0204000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0203000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "088804800301"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0202000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0201000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004800301"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964380540be808027d"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51021c0000008b00c816fe110000"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 17,
+          "hex": "ac120000000500f516091280111149a000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa01120000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d12000000f516091280"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac110000003f00e0160612800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa01110000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d11000000e016061280"
+        },
+        {
+          "opcode": 172,
+          "opcodeHex": "0xac",
+          "len": 14,
+          "hex": "ac100000003f00e3160712800e01"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 10,
+          "hex": "aa01100000000a69fe01"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d10000000e316071280"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51021b000000ae00d5160c120000"
+        },
+        {
+          "opcode": 81,
+          "opcodeHex": "0x51",
+          "len": 14,
+          "hex": "51021a0000005100eb160412000c"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "077804880302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "077804900302"
+        },
+        {
+          "opcode": 7,
+          "opcodeHex": "0x07",
+          "len": 6,
+          "hex": "077804980302"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004880302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a010b000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0219000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004900302"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0112000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0111000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a0110000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a021b000000"
+        },
+        {
+          "opcode": 10,
+          "opcodeHex": "0x0a",
+          "len": 6,
+          "hex": "0a021a000000"
+        },
+        {
+          "opcode": 8,
+          "opcodeHex": "0x08",
+          "len": 6,
+          "hex": "089004980302"
+        },
+        {
+          "opcode": 104,
+          "opcodeHex": "0x68",
+          "len": 21,
+          "hex": "680d00000018a716dc11000100000001000daf0005"
+        },
+        {
+          "opcode": 108,
+          "opcodeHex": "0x6c",
+          "len": 16,
+          "hex": "6c0e00000010000100000000a416d811"
+        },
+        {
+          "opcode": 150,
+          "opcodeHex": "0x96",
+          "len": 9,
+          "hex": "964100520beb08027e"
+        },
+        {
+          "opcode": 90,
+          "opcodeHex": "0x5a",
+          "len": 40,
+          "hex": "5a0604050000000148634865726f0000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000100000008a416d6110c00"
+        },
+        {
+          "opcode": 29,
+          "opcodeHex": "0x1d",
+          "len": 3,
+          "hex": "1daf00"
+        },
+        {
+          "opcode": 101,
+          "opcodeHex": "0x65",
+          "len": 7,
+          "hex": "6501000000ffff"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0e000000a416d81180"
+        },
+        {
+          "opcode": 149,
+          "opcodeHex": "0x95",
+          "len": 13,
+          "hex": "95008011c01080d4c23a82801f"
+        },
+        {
+          "opcode": 35,
+          "opcodeHex": "0x23",
+          "len": 13,
+          "hex": "230001000000000000ffffffff"
+        },
+        {
+          "opcode": 142,
+          "opcodeHex": "0x8e",
+          "len": 10,
+          "hex": "8e010100000002000000"
+        },
+        {
+          "opcode": 109,
+          "opcodeHex": "0x6d",
+          "len": 10,
+          "hex": "6d0d000000a516d91180"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d08200007000000000100000030008008652402321606078280f0000605ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 33,
+          "hex": "9d0821050b0000000001000000300082086584083237470782804041610d89fc07"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0820100800000000010000003000c008650411c226c6068280d0808303ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d08201009000000000100000030008008652413c22646078280d0000604ff01"
+        },
+        {
+          "opcode": 157,
+          "opcodeHex": "0x9d",
+          "len": 32,
+          "hex": "9d0820100a000000000100000030008008654415c276c6068280d0008605ff01"
+        },
+        {
+          "opcode": 71,
+          "opcodeHex": "0x47",
+          "len": 11,
+          "hex": "4700000100000000000000"
+        },
+        {
+          "opcode": 72,
+          "opcodeHex": "0x48",
+          "len": 11,
+          "hex": "4800000100000000000000"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000100000009a416d6110c00"
+        },
+        {
+          "opcode": 89,
+          "opcodeHex": "0x59",
+          "len": 26,
+          "hex": "59020000000148634865726f00000000000000000000a416d611"
+        },
+        {
+          "opcode": 117,
+          "opcodeHex": "0x75",
+          "len": 13,
+          "hex": "7502000000ffff000000000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000004300000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000004400000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000000c00000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000000000000000"
+        },
+        {
+          "opcode": 32,
+          "opcodeHex": "0x20",
+          "len": 10,
+          "hex": "20020000000200000000"
+        },
+        {
+          "opcode": 116,
+          "opcodeHex": "0x74",
+          "len": 10,
+          "hex": "74010100000002000000"
+        },
+        {
+          "opcode": 170,
+          "opcodeHex": "0xaa",
+          "len": 13,
+          "hex": "aa00020000000d07d2b2f2ff3f"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000200000009a416d6110000"
+        },
+        {
+          "opcode": 118,
+          "opcodeHex": "0x76",
+          "len": 6,
+          "hex": "760002000000"
+        },
+        {
+          "opcode": 13,
+          "opcodeHex": "0x0d",
+          "len": 13,
+          "hex": "0d000200000009a416d6110000"
+        },
+        {
+          "opcode": 167,
+          "opcodeHex": "0xa7",
+          "len": 7,
+          "hex": "a7000200000007"
+        },
+        {
+          "opcode": 168,
+          "opcodeHex": "0xa8",
+          "len": 11,
+          "hex": "a800020000000b69acfc0f"
+        },
+        {
+          "opcode": 176,
+          "opcodeHex": "0xb0",
+          "len": 1,
+          "hex": "b0"
+        },
+        {
+          "opcode": 5,
+          "opcodeHex": "0x05",
+          "len": 1,
+          "hex": "05"
+        },
+        {
+          "opcode": 6,
+          "opcodeHex": "0x06",
+          "len": 1,
+          "hex": "06"
+        }
+      ],
+      "serverUncompressedByteLength": 3571,
+      "clientWireByteLength": 3573,
+      "clientWireWithoutAfByteLength": 3571,
+      "serverVsWireExactMatch": true,
+      "serverVsWireMatchedPrefixCount": 309,
+      "opcodeHistogram": {
+        "0x01": 1,
+        "0x00": 1,
+        "0x02": 1,
+        "0x59": 2,
+        "0xaa": 20,
+        "0x76": 2,
+        "0x94": 1,
+        "0x22": 2,
+        "0x21": 1,
+        "0x23": 4,
+        "0x5e": 1,
+        "0x28": 1,
+        "0x29": 1,
+        "0x0b": 1,
+        "0x5f": 1,
+        "0x1d": 19,
+        "0x1e": 9,
+        "0x9c": 6,
+        "0x9d": 10,
+        "0x95": 2,
+        "0x03": 1,
+        "0x53": 1,
+        "0x07": 22,
+        "0x15": 1,
+        "0x7e": 1,
+        "0xac": 18,
+        "0x6d": 25,
+        "0x51": 28,
+        "0x0e": 18,
+        "0xa8": 2,
+        "0x48": 3,
+        "0x04": 1,
+        "0x5b": 1,
+        "0x65": 2,
+        "0x8d": 1,
+        "0x5a": 2,
+        "0x8a": 2,
+        "0x67": 11,
+        "0x96": 9,
+        "0x0a": 41,
+        "0x08": 12,
+        "0x8f": 2,
+        "0x68": 1,
+        "0x6c": 1,
+        "0x0d": 4,
+        "0x8e": 1,
+        "0x47": 1,
+        "0x75": 1,
+        "0x20": 5,
+        "0x74": 1,
+        "0xa7": 1,
+        "0xb0": 1,
+        "0x05": 1,
+        "0x06": 1
+      }
+    }
+  },
+  "expectedSaves": [
+    {
+      "frame": 374,
+      "seq": 1,
+      "char": "HcHero",
+      "acct": "TestAcct",
+      "size": 1072,
+      "prefixLen": 1072,
+      "d2sSize": 1070,
+      "checksumValid": true,
+      "sha256": "98c5eb0e69a9450cff795bbf83f0201c3f26625bdf9473c8ce2509ed0dbeca9a",
+      "d2sSha256": "35659a9dde6a011cf8b4447ee2e7be0f4a76a74dee66a4f1f5e210cb614659f4",
+      "playerData": "0x50524f42",
+      "prefixedHex": "300455aa55aa600000002e040000e73a726c0000000048634865726f000000000000000000002c00000001101e0100000000aa0b206bffffffffffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff8000007856341200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000576f6f21060000002a0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000057530100000050000201010000000000000000000000000000000000000000000201010000000000000000000000000000000000000000000201010000000000000000000000000000000000000000000177340000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000067660014083082800c062870000005200018010900468002f121b00040093008fc0769660000000000000000000000000000000000000000000000000000000000004a4d06004a4d1000a20065080080061703024a4d1000a20065080280061703024a4d1000a20065080480061703024a4d1000a20065080680061703024a4d1000a20065007242373706024a4d1000a20065005292363706024a4d0100c17c0000a4160000d61100004a4d05004a4d100080006524023016060702952307aa80e0010c0afe034a4d1000c000650411c026c606028272fcd780a0010707fe034a4d10008000652413c0264607026ecaa3a680a0010c08fe034a4d10008000654415c076c606820631afd980a0010c0bfe034a4d10008200658408303747070278508bc7808082c21a12f90f6a666b6600",
+      "d2sHex": "55aa55aa600000002e040000e73a726c0000000048634865726f000000000000000000002c00000001101e0100000000aa0b206bffffffffffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff8000007856341200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000576f6f21060000002a0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000057530100000050000201010000000000000000000000000000000000000000000201010000000000000000000000000000000000000000000201010000000000000000000000000000000000000000000177340000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000067660014083082800c062870000005200018010900468002f121b00040093008fc0769660000000000000000000000000000000000000000000000000000000000004a4d06004a4d1000a20065080080061703024a4d1000a20065080280061703024a4d1000a20065080480061703024a4d1000a20065080680061703024a4d1000a20065007242373706024a4d1000a20065005292363706024a4d0100c17c0000a4160000d61100004a4d05004a4d100080006524023016060702952307aa80e0010c0afe034a4d1000c000650411c026c606028272fcd780a0010707fe034a4d10008000652413c0264607026ecaa3a680a0010c08fe034a4d10008000654415c076c606820631afd980a0010c0bfe034a4d10008200658408303747070278508bc7808082c21a12f90f6a666b6600",
+      "parsed": {
+        "name": "HcHero",
+        "classId": 1,
+        "level": 1,
+        "statusFlags": 44,
+        "statusHex": "0x2c",
+        "isDead": true,
+        "isHardcore": true,
+        "gold": 0,
+        "strength": 10,
+        "statPts": 0,
+        "hitpointsFixed": 0
+      }
+    }
+  ],
+  "summary": {
+    "totalFrames": 401,
+    "callbackNames": [
+      "SetGameData",
+      "FindPlayerToken",
+      "GetDatabaseCharacter",
+      "slot54",
+      "EnterGame",
+      "SaveDatabaseCharacter",
+      "SaveUnchanged",
+      "LeaveGame"
+    ],
+    "saveDatabaseCharacterCount": 1,
+    "saveUnchangedCount": 1,
+    "updateCharacterLadderCount": 0
+  }
+}

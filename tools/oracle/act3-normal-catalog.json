@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "act": 3,
+  "difficulty": 0,
+  "excludedLevels": [133, 134, 135, 136],
+  "cells": [
+    {
+      "cellId": "a3g1-kurast-docks-and-spider-forest",
+      "group": "A3G1",
+      "title": "Kurast Docks and Spider Forest primary seed combat (swarm1, fetishblow1, thornhulk1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [75, 76],
+      "expectedMonsters": [18, 127, 142],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": true,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g1-spider-forest-seed2",
+      "group": "A3G1",
+      "title": "Spider Forest secondary seed combat (swarm1, batdemon1, fetish1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 34569,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [75, 76],
+      "expectedMonsters": [18, 50, 114],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a3g1-spider-forest-seed3",
+      "group": "A3G1",
+      "title": "Spider Forest tertiary seed combat (fetishblow1, thornhulk1, mosquito1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 90127,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [75, 76],
+      "expectedMonsters": [127, 142, 397],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g1-spider-cave",
+      "group": "A3G1",
+      "title": "Spider Cave (Arachnid Lair) primary seed descent and combat (sandmaggot2, arach2, arach3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 34569,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [75, 76, 84],
+      "expectedMonsters": [18, 50, 114, 71, 124, 125],
+      "expectedSkills": [47, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g1-spider-cave-seed2",
+      "group": "A3G1",
+      "title": "Spider Cave (Arachnid Lair) secondary seed combat (arach2, arach3, batdemon2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [75, 76, 84],
+      "expectedMonsters": [18, 127, 142, 124, 125, 137],
+      "expectedSkills": [47, 53],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a3g1-a3q1-golden-bird",
+      "group": "A3G1",
+      "title": "A3Q1 The Golden Bird full 4-milestone quest chain (j34 -> Meshif g34 -> Alkor xyz -> drink +20 max HP)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4800,
+      "goal": "quest-a3q1-golden-bird",
+      "targetLevels": [75, 76, 85],
+      "expectedMonsters": [18, 127, 142, 124, 125],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 20,
+          "requiredBitsMask": 64,
+          "milestoneId": "a3q1-jade-figurine",
+          "description": "Obtain Jade Figurine (j34) from first Act 3 boss kill (ACT3Q1_OnQuestItemPickedUp 0x6FD07640 sets word 20 bit 6 = 0x0040)"
+        },
+        {
+          "questWordIndex": 20,
+          "requiredBitsMask": 8225,
+          "milestoneId": "a3q1-alkor-potion",
+          "description": "Turn in Golden Bird to Alkor (0x216 -> 0x21A grants Potion of Life xyz and sets word 20 = 0x2021)"
+        },
+        {
+          "questWordIndex": 20,
+          "requiredBitsMask": 32,
+          "milestoneId": "a3q1-drink-potion",
+          "description": "Drink Potion of Life (xyz via C2S 0x20 clears word 20 bit 5 = 0x0020 and grants +20 max HP)"
+        }
+      ],
+      "params": {
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a3g1-a3q3-khalims-eye",
+      "group": "A3G1",
+      "title": "A3Q3 Khalim's Will Milestone 1 (operate Obj 407 Khalim's Chest in L85 Spider Cavern -> pick up qey)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "quest-a3q3-khalims-will",
+      "targetLevels": [75, 76, 85],
+      "expectedMonsters": [18, 127, 142, 124, 125],
+      "expectedSkills": [47, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "stage": "eye",
+        "primarySkillId": 64,
+        "returnToTown": false
+      }
+    },
+    {
+      "cellId": "a3g2-great-marsh-seed1",
+      "group": "A3G2",
+      "title": "Great Marsh primary seed combat (zombie4, willowisp1, fetishshaman2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [77],
+      "expectedMonsters": [8, 118, 279],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 77,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g2-great-marsh-seed2",
+      "group": "A3G2",
+      "title": "Great Marsh secondary seed combat (thornhulk2, frogdemon1, frogdemon2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 87654,
+      "difficulty": 0,
+      "maxFrames": 3200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [77],
+      "expectedMonsters": [128, 247, 248],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 77,
+        "clearRoomsPerLevel": 7,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a3g2-swampy-pit-l1-to-l3",
+      "group": "A3G2",
+      "title": "Swampy Pit L1-L3 primary seed descent and combat (mummy4, zombie4, willowisp1, batdemon2, bonefetish5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [78, 86, 87, 90],
+      "expectedMonsters": [8, 99, 118, 137, 216],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 78,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g2-swampy-pit-seed2",
+      "group": "A3G2",
+      "title": "Swampy Pit L1-L3 secondary seed combat (mummy4, willowisp1, batdemon2, bonefetish4, bonefetish5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 11111,
+      "difficulty": 0,
+      "maxFrames": 4400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [78, 86, 87, 90],
+      "expectedMonsters": [99, 118, 137, 215, 216],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 78,
+        "clearRoomsPerLevel": 3,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g2-flayer-jungle-sweep",
+      "group": "A3G2",
+      "title": "Flayer Jungle primary seed combat sweep (vulture4, fetish4, frogdemon3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [78],
+      "expectedMonsters": [113, 144, 249],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 78,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a3g2-a3q2-gidbinn",
+      "group": "A3G2",
+      "title": "A3Q2 Blade of the Old Religion full 3-milestone quest chain (Obj 252 altar -> g33 -> Ormus ring -> Asheara merc)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4800,
+      "goal": "quest-a3q2-blade-of-old-religion",
+      "targetLevels": [78],
+      "expectedMonsters": [113, 144, 249],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 19,
+          "requiredBitsMask": 512,
+          "milestoneId": "a3q2-gidbinn-drop",
+          "description": "Operate Obj 252 Gidbinn Altar in L78, defeat 7-tick ambush boss pack, and pick up g33 (word 19 bit 9 = 0x0200)"
+        },
+        {
+          "questWordIndex": 19,
+          "requiredBitsMask": 8449,
+          "milestoneId": "a3q2-ormus-ring",
+          "description": "Deliver Gidbinn to Ormus (scrolls 0x24B -> 0x251 grants rare ring and sets word 19 bit 8; completes 0x2101 with Asheara)"
+        },
+        {
+          "questWordIndex": 19,
+          "requiredBitsMask": 128,
+          "milestoneId": "a3q2-asheara-merc",
+          "description": "Talk to Asheara (scroll 0x24D grants free Iron Wolf merc and sets word 19 bit 7 = 0x0080)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 78,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a3g2-flayer-dungeon-l1-l2",
+      "group": "A3G2",
+      "title": "Flayer Dungeon L1-L2 primary seed combat (wraith5, batdemon3, fetish3, fetishshaman4, fetishblow3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [78, 88, 89],
+      "expectedMonsters": [42, 138, 143, 281, 398],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 78,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g2-flayer-dungeon-seed2",
+      "group": "A3G2",
+      "title": "Flayer Dungeon L1 secondary seed combat (fetish4, bonefetish3, fetishshaman3, fetishblow3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 10022,
+      "difficulty": 0,
+      "maxFrames": 4000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [78, 88],
+      "expectedMonsters": [144, 214, 280, 398],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 78,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g2-a3q3-khalims-brain",
+      "group": "A3G2",
+      "title": "A3Q3 Khalim's Will Milestone 2 (L78 -> L88 -> L89 -> L91 Endugu + Obj 406 Khalim's Brain Chest -> pick up qbr)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-marsh-flayer.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 6400,
+      "goal": "quest-a3q3-khalims-will",
+      "targetLevels": [78, 88, 89, 91],
+      "expectedMonsters": [280, 281, 398],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 78,
+        "stage": "brain",
+        "primarySkillId": 64,
+        "returnToTown": false
+      }
+    },
+    {
+      "cellId": "a3g3-lower-kurast-seed1",
+      "group": "A3G3",
+      "title": "Lower Kurast primary seed combat (baboon4, sandleaper4, zealot1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [79],
+      "expectedMonsters": [51, 81, 235],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 79,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g3-lower-kurast-seed2",
+      "group": "A3G3",
+      "title": "Lower Kurast secondary seed combat (sandleaper4, vulture3, zealot1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 22222,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [79],
+      "expectedMonsters": [81, 112, 235],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 79,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a3g3-kurast-bazaar-seed1",
+      "group": "A3G3",
+      "title": "Kurast Bazaar and Disused Fane primary seed combat (swarm4, zealot2, cantor1, brute5, corruptrogue5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [80, 95],
+      "expectedMonsters": [27, 47, 90, 236, 238],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 80,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g3-kurast-bazaar-seed2",
+      "group": "A3G3",
+      "title": "Kurast Bazaar secondary seed combat (swarm4, thornhulk3, zealot2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 22222,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [80],
+      "expectedMonsters": [90, 129, 236],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 80,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g3-upper-kurast-and-temples",
+      "group": "A3G3",
+      "title": "Upper Kurast, Forgotten Reliquary (L96), and Forgotten Temple (L97) primary seed sweep",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [81, 96, 97],
+      "expectedMonsters": [47, 77, 95, 126, 129, 164, 237, 239],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 81,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g3-upper-kurast-seed2",
+      "group": "A3G3",
+      "title": "Upper Kurast secondary seed combat (vulture4, zealot3, cantor2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 22222,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [81],
+      "expectedMonsters": [113, 237, 239],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 81,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    },
+    {
+      "cellId": "a3g3-kurast-causeway-and-temples",
+      "group": "A3G3",
+      "title": "Kurast Causeway (L82), Ruined Fane (L98), and Disused Reliquary (L99) sweep",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [82, 98, 99],
+      "expectedMonsters": [32, 52, 77, 95, 139, 164, 240],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 83,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g3-sewers-seed1",
+      "group": "A3G3",
+      "title": "Kurast Sewers L1-L2 primary seed sweep (unraveler4, mosquito2, batdemon3, bonefetish4)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 20044,
+      "difficulty": 0,
+      "maxFrames": 4200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [92, 93],
+      "expectedMonsters": [104, 115, 138, 215],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 80,
+        "clearRoomsPerLevel": 1,
+        "returnToTown": false,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "a3g3-a3q4-lam-esens-tome",
+      "group": "A3G3",
+      "title": "A3Q4 Lam Esen's Tome full 2-milestone quest chain (L94 Ruined Temple Obj 193 -> bbb -> Alkor 0x234 +5 stats)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 4400,
+      "goal": "quest-a3q4-lam-esens-tome",
+      "targetLevels": [94],
+      "expectedMonsters": [27, 47, 126, 132],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 17,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a3q4-alkor-reward",
+          "description": "Deliver Lam Esen's Tome (bbb) to Alkor via scroll 0x234 (+5 stat points and word 17 = 0x2001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 80,
+        "primarySkillId": 47,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a3g3-a3q5-blackened-temple",
+      "group": "A3G3",
+      "title": "A3Q5 The Blackened Temple full 2-milestone quest chain (L83 Travincal Council 345/346 -> Cain 0x272)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5200,
+      "goal": "quest-a3q5-blackened-temple",
+      "targetLevels": [83],
+      "expectedMonsters": [132, 240, 345, 346],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 21,
+          "requiredBitsMask": 8208,
+          "milestoneId": "a3q5-kill-council",
+          "description": "Defeat all Travincal High Council members (345/346) in L83 (word 21 = 0x2010)"
+        },
+        {
+          "questWordIndex": 21,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a3q5-cain-complete",
+          "description": "Talk to Deckard Cain in L75 (scroll 0x272) to complete A3Q5 (word 21 = 0x2001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 83,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a3g3-a3q3-khalims-will-orb",
+      "group": "A3G3",
+      "title": "A3Q3 Khalim's Will Milestones 3-5 (L92 Obj 367->366 -> L93 Obj 405 qhr -> L83 Council qf1 -> Cube qf2 -> 2x Obj 404 Orb)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "seed": 10011,
+      "difficulty": 0,
+      "maxFrames": 8200,
+      "goal": "quest-a3q3-khalims-will",
+      "targetLevels": [92, 93, 83],
+      "expectedMonsters": [99, 115, 117, 132, 138, 215, 240, 345, 346],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 18,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a3q3-smash-orb",
+          "description": "Equip Khalim's Will (qf2) and 2x operate Obj 404 Compelling Orb in L83 (word 18 = 0x2001 + S2C 0x89 0x0A)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 80,
+        "stage": "heart-and-orb",
+        "primarySkillId": 47,
+        "returnToTown": false
+      }
+    },
+    {
+      "cellId": "a3g4-durance-l2-seed1",
+      "group": "A3G4",
+      "title": "Durance of Hate L2 primary seed combat (mummy5, vampire3, blunderbore3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-durance2.d2s",
+      "seed": 22222,
+      "difficulty": 0,
+      "maxFrames": 2600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [101],
+      "expectedMonsters": [100, 133, 188],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 101,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g4-durance-l2-l1-seed2",
+      "group": "A3G4",
+      "title": "Durance of Hate L2-L1 secondary seed combat (mummy5, blunderbore3, bonefetish5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-durance2.d2s",
+      "seed": 99999,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [101, 100],
+      "expectedMonsters": [100, 188, 216],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 101,
+        "clearRoomsPerLevel": 2,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a3g4-a3q6-mephisto-and-act4",
+      "group": "A3G4",
+      "title": "A3Q6 The Guardian full 2-milestone quest chain (L102 Bremm 347 + Blood Lords 134 + Mephisto 242 -> Bone Bridge Obj 341 -> Hell Gate Obj 342 -> Act 4 L103)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-durance2.d2s",
+      "seed": 88888,
+      "difficulty": 0,
+      "maxFrames": 5400,
+      "goal": "quest-a3q6-mephisto-and-act4",
+      "targetLevels": [102],
+      "expectedMonsters": [134, 242, 346, 347],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 22,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a3q6-kill-mephisto",
+          "description": "Kill Mephisto (hcIdx=242) in L102 Durance of Hate L3 (D2Game 0x6FD09A10 sets word 22 = 0x2001, drops mss, activates Obj 342)"
+        },
+        {
+          "questWordIndex": 23,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a3q6-enter-act4-portal",
+          "description": "Cross raised Bone Bridge (Obj 341) and enter Hell Gate Red Portal (Obj 342) to L103 Pandemonium Fortress (word 23 = 0x2001 + S2C 0x61 0x04)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 101,
+        "primarySkillId": 64,
+        "travelToNextAct": true
+      }
+    }
+  ]
+}

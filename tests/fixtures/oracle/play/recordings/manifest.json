@@ -1,0 +1,134 @@
+{
+  "recordings": [
+    {
+      "name": "ama-bow",
+      "issue": 2038,
+      "frames": 1000,
+      "inputs": 59,
+      "dllFramesCompared": 998,
+      "dllMatchingFrames": 998,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "ama-jav",
+      "issue": 2039,
+      "frames": 1905,
+      "inputs": 120,
+      "dllFramesCompared": 1903,
+      "dllMatchingFrames": 1903,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "bar-combat-1",
+      "issue": 2040,
+      "frames": 1201,
+      "inputs": 101,
+      "dllFramesCompared": 1199,
+      "dllMatchingFrames": 1199,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "bar-combat-2",
+      "issue": 2041,
+      "frames": 1927,
+      "inputs": 152,
+      "dllFramesCompared": 1925,
+      "dllMatchingFrames": 1925,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "bar-warcry",
+      "issue": 2042,
+      "frames": 1771,
+      "inputs": 98,
+      "dllFramesCompared": 1769,
+      "dllMatchingFrames": 1769,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "nec-curse",
+      "issue": 2043,
+      "frames": 1745,
+      "inputs": 68,
+      "dllFramesCompared": 1743,
+      "dllMatchingFrames": 1743,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "nec-pb",
+      "issue": 2044,
+      "frames": 2155,
+      "inputs": 179,
+      "dllFramesCompared": 2153,
+      "dllMatchingFrames": 2153,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "nec-sommon",
+      "issue": 2045,
+      "frames": 1339,
+      "inputs": 109,
+      "dllFramesCompared": 1337,
+      "dllMatchingFrames": 1337,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "pal-deffensive",
+      "issue": 2046,
+      "frames": 1236,
+      "inputs": 68,
+      "dllFramesCompared": 1234,
+      "dllMatchingFrames": 1234,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "pal-offensive",
+      "issue": 2047,
+      "frames": 1833,
+      "inputs": 146,
+      "dllFramesCompared": 1831,
+      "dllMatchingFrames": 1831,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "sor-fire",
+      "issue": 2048,
+      "frames": 1388,
+      "inputs": 127,
+      "dllFramesCompared": 1386,
+      "dllMatchingFrames": 1386,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "sor-ice",
+      "issue": 2049,
+      "frames": 1919,
+      "inputs": 161,
+      "dllFramesCompared": 1917,
+      "dllMatchingFrames": 1917,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    },
+    {
+      "name": "sor-light",
+      "issue": 2050,
+      "frames": 1203,
+      "inputs": 92,
+      "dllFramesCompared": 1201,
+      "dllMatchingFrames": 1201,
+      "dllFirstDivergence": null,
+      "dllFirstStateDivergence": null
+    }
+  ]
+}
