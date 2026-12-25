@@ -1,0 +1,63 @@
+# Litestream continuous SQLite WAL replication template for the
+# Diablo II 1.13c Closed-Realm Server Control Plane (`--storage=sqlite`).
+#
+# Install path:
+#   /etc/d2-realm/litestream.yml   (chown root:d2realm, chmod 0640)
+#
+# Companion files (outside repo):
+#   /etc/d2-realm/litestream.env   (chown root:root, chmod 0600)
+#     LITESTREAM_ACCESS_KEY_ID=<S3_OR_OSS_ACCESS_KEY_ID>
+#     LITESTREAM_SECRET_ACCESS_KEY=<S3_OR_OSS_SECRET_ACCESS_KEY>
+#   /etc/systemd/system/d2-realm-litestream.service
+#
+# Required placeholders to replace before activation:
+#   <LITESTREAM_BUCKET>     - Target S3 / OSS bucket name
+#   <S3_OR_OSS_ENDPOINT>    - S3-compatible HTTPS endpoint hostname (no scheme)
+#   <S3_REGION>             - Bucket region identifier (e.g. us-east-1, cn-shanghai)
+#
+# Single-writer co-location constraint (CRITICAL):
+#   d2-realm.service (role=control, storage=sqlite) and d2-realm-litestream.service
+#   MUST run on the SAME Control Plane host under User=d2realm with /srv/d2-realm/data
+#   backed by local POSIX storage (never NFS/SMB/FUSE).
+#
+# WAL autocheckpoint coordination:
+#   - By default, realm-server sets PRAGMA wal_autocheckpoint = 1000.
+#   - To let Litestream exclusively drive checkpoints and prevent SQLite from
+#     checkpointing WAL frames before replication, set sqliteWalAutocheckpoint: 0
+#     (--sqlite-wal-autocheckpoint=0) in /etc/d2-realm/config.json and alert if
+#     /srv/d2-realm/data/realm.sqlite-wal grows above 256 MiB or if
+#     d2-realm-litestream.service stops unexpectedly.
+#
+# Server-side encryption (SSE-S3 / SSE-KMS):
+#   Enforce bucket default encryption (SSE-S3 AES256 or SSE-KMS with <S3_KMS_KEY_ARN>)
+#   and an HTTPS-only bucket policy on <LITESTREAM_BUCKET> so every replicated WAL
+#   segment and snapshot is encrypted in transit and at rest.
+#
+# Credentials MUST come strictly from environment variables via systemd
+# EnvironmentFile=/etc/d2-realm/litestream.env. Never hardcode secrets here.
+
+access-key-id: ${LITESTREAM_ACCESS_KEY_ID}
+secret-access-key: ${LITESTREAM_SECRET_ACCESS_KEY}
+
+dbs:
+  - path: /srv/d2-realm/data/realm.sqlite
+    # Coordinate WAL checkpoint size and cadence with realm-server sqliteWalAutocheckpoint.
+    min-checkpoint-page-count: 1000
+    max-checkpoint-page-count: 10000
+    checkpoint-interval: 1m
+    replicas:
+      - type: s3
+        bucket: <LITESTREAM_BUCKET>
+        path: d2-realm/realm.sqlite
+        endpoint: https://<S3_OR_OSS_ENDPOINT>
+        region: <S3_REGION>
+        # Uncomment for MinIO, Alibaba OSS, or custom S3-compatible gateways requiring
+        # path-style URLs:
+        # force-path-style: true
+        # Server-side encryption at rest: enable default SSE-S3 (AES256) or SSE-KMS
+        # (<S3_KMS_KEY_ARN>) on <LITESTREAM_BUCKET> and require TLS uploads in bucket IAM.
+        sync-interval: 1s
+        snapshot-interval: 6h
+        retention: 168h
+        retention-check-interval: 1h
+        validation-interval: 12h

@@ -1,0 +1,99 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-amazon-l1.d2s",
+      "charClass": 0,
+      "level": 40,
+      "exp": 18000000,
+      "stats": [
+        [0, 25],
+        [2, 30],
+        [3, 40],
+        [1, 40]
+      ],
+      "skills": [
+        [6, 1],
+        [7, 1],
+        [11, 1],
+        [12, 1],
+        [16, 1],
+        [21, 1],
+        [22, 1],
+        [26, 1],
+        [27, 1],
+        [31, 1]
+      ],
+      "unequip": [4, 5],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "lbb", "bodyLoc": 4, "quality": 2, "ilvl": 40 },
+        { "code": "aqv", "bodyLoc": 5, "quality": 2, "ilvl": 40 },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-ama-bow.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/paladin-l40-auras.d2s",
+      "charClass": 3,
+      "level": 40,
+      "skills": [
+        [101, 1],
+        [107, 1],
+        [111, 1],
+        [112, 1],
+        [116, 5],
+        [117, 1],
+        [121, 1]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-pal-combat.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/barbarian-l40-warcries.d2s",
+      "charClass": 4,
+      "level": 40,
+      "skills": [
+        [133, 1],
+        [140, 1]
+      ],
+      "unequip": [4, 5],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "items": [
+        { "code": "tkf", "bodyLoc": 4, "quality": 2, "ilvl": 40 },
+        { "code": "tkf", "bodyLoc": 5, "quality": 2, "ilvl": 40 },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-bar-double-throw.d2s"
+    }
+  ]
+}

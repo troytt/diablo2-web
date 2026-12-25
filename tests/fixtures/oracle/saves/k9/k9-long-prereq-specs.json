@@ -1,0 +1,678 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charClass": 1,
+      "level": 65,
+      "gold": 50000,
+      "stats": [
+        [
+          0,
+          75
+        ],
+        [
+          1,
+          80
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          3,
+          135
+        ]
+      ],
+      "skills": [
+        [
+          36,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          47,
+          20
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          42,
+          5
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          54,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          45,
+          1
+        ],
+        [
+          55,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          64,
+          20
+        ],
+        [
+          65,
+          8
+        ]
+      ],
+      "unequip": [
+        4
+      ],
+      "difficulty": 0,
+      "act": 3,
+      "progression": 3,
+      "statusFlags": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1,
+        40,
+        75,
+        103,
+        106,
+        107
+      ],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "25": 1,
+        "26": 0,
+        "27": 1
+      },
+      "items": [
+        {
+          "code": "fhl",
+          "bodyLoc": 1,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "ful",
+          "bodyLoc": 3,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "bld",
+          "bodyLoc": 4,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "gts",
+          "bodyLoc": 5,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "mbl",
+          "bodyLoc": 8,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "lbt",
+          "bodyLoc": 9,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "tgl",
+          "bodyLoc": 10,
+          "quality": 7,
+          "ilvl": 45
+        },
+        {
+          "code": "gcv"
+        },
+        {
+          "code": "tbk",
+          "quantity": 20
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "mp4"
+        },
+        {
+          "code": "mp4"
+        },
+        {
+          "code": "mp4"
+        },
+        {
+          "code": "mp4"
+        },
+        {
+          "code": "mp4"
+        },
+        {
+          "code": "mp4"
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-long-classic-a4-diablo.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "progression": 0,
+      "statusFlags": 36,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1
+      ],
+      "questWords": {},
+      "items": [
+        {
+          "code": "cap",
+          "bodyLoc": 1,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lbl",
+          "bodyLoc": 8,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lbt",
+          "bodyLoc": 9,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lgl",
+          "bodyLoc": 10,
+          "quality": 2,
+          "ilvl": 1
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-long-hardcore-sp.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-paladin-l1.d2s",
+      "charClass": 3,
+      "gold": 5000,
+      "unequip": [
+        4,
+        5
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "progression": 0,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        27
+      ],
+      "questWords": {},
+      "items": [
+        {
+          "code": "hla",
+          "bodyLoc": 3,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lbl",
+          "bodyLoc": 8,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lbt",
+          "bodyLoc": 9,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lgl",
+          "bodyLoc": 10,
+          "quality": 2,
+          "ilvl": 1
+        },
+        {
+          "code": "lbw",
+          "quality": 2,
+          "ilvl": 45,
+          "totalSockets": 5
+        },
+        {
+          "code": "msk",
+          "quality": 2,
+          "ilvl": 45,
+          "totalSockets": 3
+        },
+        {
+          "code": "aqv",
+          "quantity": 350
+        },
+        {
+          "code": "tbk",
+          "quantity": 20
+        },
+        {
+          "code": "gcv"
+        },
+        {
+          "code": "gcg"
+        },
+        {
+          "code": "gcg"
+        },
+        {
+          "code": "gcy"
+        },
+        {
+          "code": "gcy"
+        },
+        {
+          "code": "gcr"
+        },
+        {
+          "code": "gcr"
+        },
+        {
+          "code": "gcr"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "hp2"
+        },
+        {
+          "code": "hp2"
+        },
+        {
+          "code": "mp2"
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-long-lv1-natural.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charClass": 1,
+      "level": 60,
+      "gold": 100000,
+      "stats": [
+        [
+          0,
+          60
+        ],
+        [
+          1,
+          35
+        ],
+        [
+          2,
+          180
+        ],
+        [
+          3,
+          120
+        ]
+      ],
+      "skills": [
+        [
+          36,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          47,
+          20
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          42,
+          5
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          54,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          45,
+          1
+        ],
+        [
+          55,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          64,
+          18
+        ],
+        [
+          65,
+          5
+        ]
+      ],
+      "unequip": [
+        4
+      ],
+      "difficulty": 0,
+      "act": 3,
+      "progression": 4,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1,
+        3,
+        6,
+        40,
+        42,
+        43,
+        44,
+        46,
+        48,
+        52,
+        57,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        83,
+        101,
+        103,
+        106,
+        107,
+        109,
+        111,
+        112,
+        113,
+        115,
+        117,
+        118,
+        123,
+        129
+      ],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "25": 1,
+        "26": 0,
+        "27": 1,
+        "28": 1
+      },
+      "items": [
+        {
+          "code": "xkp",
+          "bodyLoc": 1,
+          "quality": 7,
+          "ilvl": 60
+        },
+        {
+          "code": "xea",
+          "bodyLoc": 3,
+          "quality": 7,
+          "ilvl": 60
+        },
+        {
+          "code": "xml",
+          "bodyLoc": 5,
+          "quality": 7,
+          "ilvl": 60
+        },
+        {
+          "code": "zlb",
+          "bodyLoc": 8,
+          "quality": 7,
+          "ilvl": 60
+        },
+        {
+          "code": "xvb",
+          "bodyLoc": 9,
+          "quality": 7,
+          "ilvl": 60
+        },
+        {
+          "code": "tgl",
+          "bodyLoc": 10,
+          "quality": 7,
+          "ilvl": 60
+        },
+        {
+          "code": "tbk",
+          "quantity": 20
+        },
+        {
+          "code": "key",
+          "quantity": 12
+        },
+        {
+          "code": "key",
+          "quantity": 12
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "rvl"
+        },
+        {
+          "code": "mp5"
+        },
+        {
+          "code": "mp5"
+        },
+        {
+          "code": "mp5"
+        },
+        {
+          "code": "mp5"
+        },
+        {
+          "code": "mp5"
+        },
+        {
+          "code": "mp5"
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-long-traps-and-diablo.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charName": "HcAlly",
+      "charClass": 1,
+      "statusFlags": 36,
+      "progression": 0,
+      "level": 20,
+      "gold": 2000,
+      "stats": [
+        [
+          1,
+          30
+        ],
+        [
+          3,
+          45
+        ]
+      ],
+      "skills": [
+        [
+          36,
+          8
+        ],
+        [
+          47,
+          11
+        ]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1
+      ],
+      "questWords": {},
+      "items": [
+        {
+          "code": "mp3"
+        },
+        {
+          "code": "hp3"
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-long-hardcore-p2.d2s"
+    }
+  ]
+}

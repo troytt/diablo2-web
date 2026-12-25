@@ -1,0 +1,76 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-fresh.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 3],
+      "questWords": {},
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-wp-coldplains.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 3, 4, 5],
+      "questWords": {},
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-wp-stony-darkwood.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 3, 4, 5, 6],
+      "questWords": {},
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-wp-blackmarsh.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 3, 4, 5, 6, 27, 29],
+      "questWords": {},
+      "items": [
+        {
+          "code": "cap",
+          "quality": 2,
+          "ilvl": 12
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-wp-outercloister-jail.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 3, 4, 5, 6, 27, 29, 32, 35],
+      "questWords": {},
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-wp-innercloister-cata2.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 3, 4, 5, 6, 27, 29, 32, 35],
+      "questWords": {
+        "6": 8193
+      },
+      "outPath": "tests/fixtures/oracle/saves/k7/k7-a1-q6-andariel-done.d2s"
+    }
+  ]
+}

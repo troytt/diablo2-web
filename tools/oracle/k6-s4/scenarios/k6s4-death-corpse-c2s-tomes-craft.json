@@ -1,0 +1,296 @@
+{
+  "name": "k6s4-death-corpse-c2s-tomes-craft",
+  "description": "Hell Sorceress scroll-to-tome auto-stack, Crafted/Set/LowQual item generation & equip, Energy Shield absorption, Inferno, player death, and C2S 0x41 resurrect",
+  "seed": 12345,
+  "difficulty": 2,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-death-corpse-c2s-tomes-craft.d2s",
+  "frames": 710,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleEquip": [
+    [
+      2,
+      "ob1",
+      4,
+      4,
+      30
+    ],
+    [
+      2,
+      "wnd",
+      11,
+      1,
+      20
+    ],
+    [
+      2,
+      "cap",
+      1,
+      5,
+      30
+    ],
+    [
+      2,
+      "qui",
+      3,
+      5,
+      30
+    ],
+    [
+      2,
+      "lbl",
+      8,
+      8,
+      40
+    ],
+    [
+      2,
+      "vbt",
+      9,
+      5,
+      30
+    ],
+    [
+      2,
+      "lgl",
+      10,
+      3,
+      30
+    ]
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 8,
+      "c2s": "190a000000",
+      "note": "drop + pickup TP scroll into tome"
+    },
+    {
+      "frame": 10,
+      "c2s": "170a000000"
+    },
+    {
+      "frame": 14,
+      "c2s": "16040000000a00000000000000"
+    },
+    {
+      "frame": 18,
+      "c2s": "190b000000",
+      "note": "drop + pickup ID scroll into tome"
+    },
+    {
+      "frame": 20,
+      "c2s": "170b000000"
+    },
+    {
+      "frame": 24,
+      "c2s": "16040000000b00000000000000"
+    },
+    {
+      "frame": 28,
+      "c2s": "1c0100",
+      "note": "unequip/re-equip Set & Crafted gear"
+    },
+    {
+      "frame": 30,
+      "c2s": "1a0f00000001000000"
+    },
+    {
+      "frame": 32,
+      "c2s": "1c0800"
+    },
+    {
+      "frame": 34,
+      "c2s": "1a1100000008000000"
+    },
+    {
+      "frame": 36,
+      "c2s": "60"
+    },
+    {
+      "frame": 38,
+      "c2s": "60"
+    },
+    {
+      "frame": 44,
+      "c2s": "030d161217",
+      "note": "run to (5645,5906)"
+    },
+    {
+      "frame": 68,
+      "c2s": "0314160617",
+      "note": "run to (5652,5894)"
+    },
+    {
+      "frame": 92,
+      "c2s": "032016fa16",
+      "note": "run to (5664,5882)"
+    },
+    {
+      "frame": 116,
+      "c2s": "032116f716",
+      "note": "run to (5665,5879)"
+    },
+    {
+      "frame": 140,
+      "c2s": "032216e416",
+      "note": "run to (5666,5860)"
+    },
+    {
+      "frame": 166,
+      "c2s": "032216d316",
+      "note": "run to (5666,5843)"
+    },
+    {
+      "frame": 192,
+      "c2s": "032116c316",
+      "note": "run to (5665,5827)"
+    },
+    {
+      "frame": 218,
+      "c2s": "032016b916",
+      "note": "run to (5664,5817)"
+    },
+    {
+      "frame": 244,
+      "c2s": "031e16aa16",
+      "note": "run to (5662,5802)"
+    },
+    {
+      "frame": 300,
+      "c2s": "3c28000000ffffffff",
+      "note": "Frozen Armor + Energy Shield"
+    },
+    {
+      "frame": 301,
+      "c2s": "0c1d16ab16"
+    },
+    {
+      "frame": 315,
+      "c2s": "3c3a000000ffffffff"
+    },
+    {
+      "frame": 316,
+      "c2s": "0c1d16ab16"
+    },
+    {
+      "frame": 330,
+      "c2s": "3c29000000ffffffff",
+      "note": "channel Inferno before death"
+    },
+    {
+      "frame": 331,
+      "c2s": "0c2d169f16"
+    },
+    {
+      "frame": 333,
+      "c2s": "0f2d169f16"
+    },
+    {
+      "frame": 335,
+      "c2s": "0f2d169f16"
+    },
+    {
+      "frame": 337,
+      "c2s": "0f2d169f16"
+    },
+    {
+      "frame": 339,
+      "c2s": "0f2d169f16"
+    },
+    {
+      "frame": 341,
+      "c2s": "0f2d169f16"
+    },
+    {
+      "frame": 343,
+      "c2s": "0f2d169f16"
+    },
+    {
+      "frame": 350,
+      "c2s": "032a16a116",
+      "note": "die in Blood Moor spawning corpse"
+    },
+    {
+      "frame": 430,
+      "c2s": "41",
+      "note": "C2S 0x41 resurrect back to town"
+    },
+    {
+      "frame": 444,
+      "c2s": "030d161217",
+      "note": "run to (5645,5906)"
+    },
+    {
+      "frame": 468,
+      "c2s": "0314160617",
+      "note": "run to (5652,5894)"
+    },
+    {
+      "frame": 492,
+      "c2s": "032016fa16",
+      "note": "run to (5664,5882)"
+    },
+    {
+      "frame": 516,
+      "c2s": "032116f716",
+      "note": "run to (5665,5879)"
+    },
+    {
+      "frame": 540,
+      "c2s": "032216e416",
+      "note": "run to (5666,5860)"
+    },
+    {
+      "frame": 566,
+      "c2s": "032216d316",
+      "note": "run to (5666,5843)"
+    },
+    {
+      "frame": 592,
+      "c2s": "032116c316",
+      "note": "run to (5665,5827)"
+    },
+    {
+      "frame": 618,
+      "c2s": "032016b916",
+      "note": "run to (5664,5817)"
+    },
+    {
+      "frame": 644,
+      "c2s": "031e16aa16",
+      "note": "run to (5662,5802)"
+    },
+    {
+      "frame": 675,
+      "c2s": "032916a216",
+      "note": "approach player corpse"
+    }
+  ]
+}

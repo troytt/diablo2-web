@@ -1,0 +1,115 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {
+        "1": 1,
+        "41": 8194
+      },
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-quest-akara-respec.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109],
+      "questWords": {
+        "4": 1025,
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "40": 1025
+      },
+      "items": [
+        { "code": "box" },
+        { "code": "leg" },
+        { "code": "tbk", "quantity": 1 }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-quest-cow-king-lockout.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-paladin-l1.d2s",
+      "charClass": 3,
+      "level": 15,
+      "stats": [
+        [3, 70]
+      ],
+      "skills": [
+        [104, 8]
+      ],
+      "difficulty": 0,
+      "act": 4,
+      "mapSeed": 12349,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 118],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "39": 0
+      },
+      "items": [
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-a5-lv15-ancients.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "gold": 500,
+      "difficulty": 0,
+      "act": 1,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 40],
+      "questWords": {
+        "4": 0,
+        "6": 1,
+        "7": 1
+      },
+      "items": [
+        { "code": "rin", "quality": 4, "ilvl": 20, "identified": false },
+        { "code": "amu", "quality": 4, "ilvl": 20, "identified": false }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-quest-skip-cain-100g.d2s"
+    }
+  ]
+}

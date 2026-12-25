@@ -1,0 +1,64 @@
+# Hardened systemd service unit for the Diablo II 1.13c Closed-Realm Server.
+#
+# Install path:
+#   /etc/systemd/system/d2-realm.service
+#
+# Companion files (outside repo):
+#   /etc/d2-realm/config.json   (copied from deploy/config.example.json)
+#   /etc/d2-realm/realm.env     (owned root:root, mode 0600, holding REALM_ADMIN_TOKEN=...)
+#
+# Security notes:
+#   - systemd loads EnvironmentFile= as root before dropping privileges to User=d2realm.
+#   - Admin HTTP listener (:9090) binds strictly to loopback (127.0.0.1:9090 via config.json)
+#     and must NEVER be exposed externally; access only via SSH port forwarding or local scrape.
+#   - MemoryDenyWriteExecute is intentionally omitted because Node.js / V8 JIT requires
+#     writable-executable memory pages.
+
+[Unit]
+Description=Diablo II 1.13c Closed-Realm Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=d2realm
+Group=d2realm
+WorkingDirectory=/opt/diablo2-web
+Environment=NODE_ENV=production
+# Root-only env file (chown root:root, chmod 0600) containing REALM_ADMIN_TOKEN=<secret>.
+# Loaded by systemd prior to privilege drop so no token is ever stored in config.json or argv.
+EnvironmentFile=/etc/d2-realm/realm.env
+
+# Default runner using project-local tsx (works on all Node 24 builds; worker_threads inherit loader).
+# If your Node 24 binary supports native TypeScript type-stripping, you may switch to:
+#   ExecStart=/usr/bin/node /opt/diablo2-web/realm-server/index.ts --config=/etc/d2-realm/config.json
+ExecStart=/opt/diablo2-web/node_modules/.bin/tsx /opt/diablo2-web/realm-server/index.ts --config=/etc/d2-realm/config.json
+
+# Graceful 7-phase shutdown alignment:
+# exceeds shutdownSaveTimeoutMs (15s) + workerShutdownTimeoutMs (5s) + lockRelease (5s) + 5s margin.
+KillSignal=SIGTERM
+TimeoutStopSec=30
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65536
+UMask=0077
+
+# Least-privilege & filesystem sandboxing (do NOT enable MemoryDenyWriteExecute — breaks V8 JIT)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectControlGroups=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ReadWritePaths=/srv/d2-realm/data
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+# Structured JSON logs to journald
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=d2-realm
+
+[Install]
+WantedBy=multi-user.target
