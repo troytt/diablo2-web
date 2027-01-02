@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "act": 4,
+  "difficulty": 0,
+  "excludedLevels": [133, 134, 135, 136],
+  "cells": [
+    {
+      "cellId": "a4g1-outer-steppes-seed1",
+      "group": "A4G1",
+      "title": "Pandemonium Fortress and Outer Steppes primary seed combat (vilemother1, doomknight1, megademon3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [103, 104],
+      "expectedMonsters": [298, 310, 362],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": true,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-outer-steppes-seed2",
+      "group": "A4G1",
+      "title": "Outer Steppes secondary seed combat (fingermage1, regurgitator1, megademon3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 34567,
+      "difficulty": 0,
+      "maxFrames": 2200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [103, 104],
+      "expectedMonsters": [304, 307, 362],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-outer-steppes-seed3",
+      "group": "A4G1",
+      "title": "Outer Steppes tertiary seed combat including umon-only megademon1 (sandleaper5, vilemother1, megademon1, megademon3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 11111,
+      "difficulty": 0,
+      "maxFrames": 2000,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [103, 104],
+      "expectedMonsters": [82, 298, 360, 362],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-a4q1-izual",
+      "group": "A4G1",
+      "title": "A4Q1 The Fallen Angel full 3-milestone quest chain (kill Izual 256 -> Izual's Spirit 406 0x2A3 -> Tyrael 367 0x2A4 +2 skills)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 5000,
+      "goal": "quest-a4q1-fallen-angel",
+      "targetLevels": [103, 106, 105],
+      "expectedMonsters": [120, 256, 298, 310],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 25,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a4q1-kill-izual",
+          "description": "Kill Izual (256) in L105 Plains of Despair (ACT4Q1_OnIzualKilled 0x6FCDABF0 sets word 25 |= 0x2002 and schedules izualghost)"
+        },
+        {
+          "questWordIndex": 25,
+          "requiredBitsMask": 32,
+          "milestoneId": "a4q1-talk-ghost",
+          "description": "Talk to Izual's Spirit (406, scroll 0x2A3 -> ACT4Q1_OnNpcMessage 0x6FCDA5E0 sets word 25 bit 5 = 0x0020)"
+        },
+        {
+          "questWordIndex": 25,
+          "requiredBitsMask": 1,
+          "milestoneId": "a4q1-tyrael-reward",
+          "description": "Claim Tyrael +2 skill points reward in Pandemonium Fortress (367, scroll 0x2A4 -> word 25 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 106,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a4g1-plains-of-despair-seed2",
+      "group": "A4G1",
+      "title": "Plains of Despair secondary seed combat (fingermage1, regurgitator1, doomknight1)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 34567,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [105],
+      "expectedMonsters": [304, 307, 310],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 106,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-city-of-the-damned-seed1",
+      "group": "A4G1",
+      "title": "City of the Damned primary seed combat (bighead5, batdemon5, megademon2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 1450,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [106],
+      "expectedMonsters": [14, 140, 361],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 106,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-city-of-the-damned-seed2",
+      "group": "A4G1",
+      "title": "City of the Damned secondary seed combat (vilemother2, fingermage2, regurgitator2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 1450,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [106],
+      "expectedMonsters": [299, 305, 308],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 106,
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-city-of-the-damned-seed3",
+      "group": "A4G1",
+      "title": "City of the Damned tertiary seed combat (fingermage2, doomknight2, megademon2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 67890,
+      "difficulty": 0,
+      "maxFrames": 2200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [106],
+      "expectedMonsters": [305, 311, 361],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 106,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-river-of-flame-seed1",
+      "group": "A4G1",
+      "title": "River of Flame primary seed combat (sandmaggot5, vilemother3, regurgitator3)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [107],
+      "expectedMonsters": [72, 300, 309],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 107,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-river-of-flame-seed2",
+      "group": "A4G1",
+      "title": "River of Flame secondary seed combat (blunderbore4, doomknight2, megademon2)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 2200,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [107],
+      "expectedMonsters": [189, 311, 361],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "startWaypointAreaId": 107,
+        "clearRoomsPerLevel": 5,
+        "returnToTown": false,
+        "primarySkillId": 64
+      }
+    },
+    {
+      "cellId": "a4g1-a4q2-hellforge",
+      "group": "A4G1",
+      "title": "A4Q2 Hell's Forge full 4-milestone quest chain (kill Hephasto 409 -> hfh -> place mss on Obj 376 -> 3x smash S2C 0x89 0x0E + gems/rune -> Cain 246 0x2A8)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "seed": 89012,
+      "difficulty": 0,
+      "maxFrames": 3400,
+      "goal": "quest-a4q2-hells-forge",
+      "targetLevels": [103, 107],
+      "expectedMonsters": [72, 189, 309, 409],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 27,
+          "requiredBitsMask": 8194,
+          "milestoneId": "a4q2-smash-forge",
+          "description": "Equip Hellforge Hammer (hfh) and 3x smash Obj 376 Hellforge (ACT4Q2_OnHellforgeObjectOperate 0x6FCDB8D0 sets word 27 |= 0x2002 + S2C 0x89 0x0E + gem waves + rune)"
+        },
+        {
+          "questWordIndex": 27,
+          "requiredBitsMask": 1,
+          "milestoneId": "a4q2-cain-complete",
+          "description": "Talk to Deckard Cain in Pandemonium Fortress (246, scroll 0x2A8 -> word 27 bit 0 = 0x0001)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 107,
+        "primarySkillId": 64,
+        "claimReward": true
+      }
+    },
+    {
+      "cellId": "a4g2-a4q3-diablo-and-act5",
+      "group": "A4G2",
+      "title": "A4Q3 Terror's End + Act 5 Harrogath Transition (L108 Chaos Sanctuary 5 seals Obj 392..396 + 3 seal bosses 306/312/362 -> Diablo 243 -> L103 Tyrael 367 0x4E20 -> Harrogath Portal Obj 566 -> L109 Act 5)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-a4-wp-river.d2s",
+      "seed": 22222,
+      "difficulty": 0,
+      "maxFrames": 13000,
+      "goal": "quest-a4q3-diablo-and-act5",
+      "targetLevels": [108],
+      "expectedMonsters": [243, 306, 312, 362],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 26,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a4q3-kill-diablo",
+          "description": "Kill Diablo (243) in L108 Chaos Sanctuary (ACT4Q3_CompleteQuestForPlayer 0x6FCD9A30 sets Expansion word 26 |= 0x2001)"
+        },
+        {
+          "questWordIndex": 28,
+          "requiredBitsMask": 8193,
+          "milestoneId": "a4q3-enter-act5",
+          "description": "Talk to Tyrael in L103 (367, scroll 0x4E20 -> Obj 566 Harrogath Red Portal) and enter Act 5 L109 Harrogath (ACT4Q3_OnDiabloDeathPortalWarpToAct5 0x6FCDB550 sets word 28 |= 0x2001 + S2C 0x61 0x05)"
+        }
+      ],
+      "params": {
+        "startWaypointAreaId": 107,
+        "primarySkillId": 64,
+        "travelToNextAct": true
+      }
+    }
+  ]
+}

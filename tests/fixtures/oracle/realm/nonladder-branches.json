@@ -1,0 +1,1037 @@
+{
+  "schemaVersion": 1,
+  "stock113c": true,
+  "d2serverIni": false,
+  "gameContext": {
+    "origGameType": 0,
+    "origDifficulty": 2,
+    "origExpansion": 1,
+    "origLadder": 0,
+    "testDifficulty": 2,
+    "testExpansion": 1,
+    "testLevel": 85,
+    "roomLevelId": 1,
+    "playerPos": [
+      5813,
+      4443
+    ],
+    "gameFrame": 106,
+    "seedLo": 305419896,
+    "seedHi": 666
+  },
+  "monLvlRow85": {
+    "count": 111,
+    "dwords": [
+      510,
+      949,
+      1403,
+      510,
+      1116,
+      1651,
+      914,
+      1620,
+      3408,
+      914,
+      1620,
+      3408,
+      746,
+      2197,
+      4637,
+      746,
+      2197,
+      6182,
+      52,
+      69,
+      96,
+      52,
+      69,
+      96,
+      5957,
+      34130,
+      51195,
+      5957,
+      34130,
+      51195
+    ],
+    "stockDiffRowCounts": {
+      "AC": [
+        0,
+        109,
+        109
+      ],
+      "TH": [
+        0,
+        0,
+        0
+      ],
+      "HP": [
+        0,
+        0,
+        109
+      ],
+      "DM": [
+        0,
+        0,
+        0
+      ],
+      "XP": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "branches": {
+    "0x6FC2F4B0": {
+      "fnVa": "0x6FC2F370",
+      "fn": "ITEMS_SelectAndApplyUniqueItemMods",
+      "kind": "nonladder",
+      "input": {
+        "itemClassId": 0,
+        "itemCode": "hax",
+        "uniqueIdx": 0,
+        "wFormat": 0,
+        "ilvl": 99,
+        "stockV0LadderCount": 0,
+        "syntheticLadderBit": true
+      },
+      "stockNl": {
+        "ret": 1,
+        "fileIndex": 0
+      },
+      "nl": {
+        "ret": 0,
+        "fileIndex": -1
+      },
+      "control": {
+        "ret": 1,
+        "fileIndex": 0
+      }
+    },
+    "0x6FC2F582": {
+      "fnVa": "0x6FC2F370",
+      "fn": "ITEMS_SelectAndApplyUniqueItemMods",
+      "kind": "nonladder",
+      "input": {
+        "itemClassId": 222,
+        "itemCode": "7sm",
+        "uniqueIdx": 290,
+        "wFormat": 101,
+        "ilvl": 99
+      },
+      "nl": {
+        "ret": 0,
+        "fileIndex": -1
+      },
+      "control": {
+        "ret": 1,
+        "fileIndex": 290
+      }
+    },
+    "0x6FC42054": {
+      "fnVa": "0x6FC41FE0",
+      "fn": "MONUMOD_ApplyElementalDamageBonus",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "minStat": 54,
+        "maxStat": 55,
+        "lenStat": 56,
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "min": 63,
+        "max": 96,
+        "len": 40
+      },
+      "control": {
+        "min": 63,
+        "max": 96,
+        "len": 40
+      },
+      "sentinelNl": {
+        "min": 63,
+        "max": 96,
+        "len": 40
+      },
+      "sentinelControl": {
+        "min": 126,
+        "max": 192,
+        "len": 40
+      }
+    },
+    "0x6FC4220F": {
+      "fnVa": "0x6FC421D0",
+      "fn": "MONUMOD_ApplyPoisonEnchantedStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "umodId": 25,
+        "bChampion": 0,
+        "stats": [
+          62,
+          63,
+          -1
+        ],
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "s0": 7936,
+        "s1": 12288,
+        "s2": 0
+      },
+      "control": {
+        "s0": 7936,
+        "s1": 12288,
+        "s2": 0
+      },
+      "sentinelNl": {
+        "s0": 7936,
+        "s1": 12288,
+        "s2": 0
+      },
+      "sentinelControl": {
+        "s0": 16128,
+        "s1": 24576,
+        "s2": 0
+      }
+    },
+    "0x6FC42369": {
+      "fnVa": "0x6FC42320",
+      "fn": "MONUMOD_ApplyColdEnchantedStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "umodId": 23,
+        "bChampion": 0,
+        "stats": [
+          57,
+          58,
+          59
+        ],
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 1150
+      },
+      "control": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 1150
+      },
+      "sentinelNl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 1150
+      },
+      "sentinelControl": {
+        "s0": 63,
+        "s1": 96,
+        "s2": 1150
+      }
+    },
+    "0x6FC424D9": {
+      "fnVa": "0x6FC42490",
+      "fn": "MONUMOD_ApplyColdDamageAndLengthStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "umodId": 18,
+        "bChampion": 0,
+        "stats": [
+          54,
+          55,
+          56
+        ],
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 525
+      },
+      "control": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 525
+      },
+      "sentinelNl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 525
+      },
+      "sentinelControl": {
+        "s0": 63,
+        "s1": 96,
+        "s2": 525
+      }
+    },
+    "0x6FC4263F": {
+      "fnVa": "0x6FC42600",
+      "fn": "MONUMOD_ApplyLightningEnchantedStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "umodId": 17,
+        "bChampion": 0,
+        "stats": [
+          50,
+          51,
+          -1
+        ],
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 0
+      },
+      "control": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 0
+      },
+      "sentinelNl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 0
+      },
+      "sentinelControl": {
+        "s0": 63,
+        "s1": 96,
+        "s2": 0
+      }
+    },
+    "0x6FC4277F": {
+      "fnVa": "0x6FC42740",
+      "fn": "MONUMOD_ApplyFireEnchantedStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "umodId": 9,
+        "bChampion": 0,
+        "stats": [
+          48,
+          49,
+          -1
+        ],
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 0
+      },
+      "control": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 0
+      },
+      "sentinelNl": {
+        "s0": 31,
+        "s1": 48,
+        "s2": 0
+      },
+      "sentinelControl": {
+        "s0": 63,
+        "s1": 96,
+        "s2": 0
+      }
+    },
+    "0x6FC438BE": {
+      "fnVa": "0x6FC43850",
+      "fn": "MONUMOD_ApplyChampionGhostlyStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 86,
+        "effectiveMonLvlRow": 85,
+        "umodId": 37,
+        "bBoss": 1,
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "physRes": 80,
+        "coldMin": 31,
+        "coldMax": 48,
+        "coldLen": 150,
+        "postMlvl": 85
+      },
+      "control": {
+        "physRes": 80,
+        "coldMin": 31,
+        "coldMax": 48,
+        "coldLen": 150,
+        "postMlvl": 85
+      },
+      "sentinelNl": {
+        "physRes": 80,
+        "coldMin": 31,
+        "coldMax": 48,
+        "coldLen": 150,
+        "postMlvl": 85
+      },
+      "sentinelControl": {
+        "physRes": 80,
+        "coldMin": 63,
+        "coldMax": 96,
+        "coldLen": 150,
+        "postMlvl": 85
+      }
+    },
+    "0x6FC45822": {
+      "fnVa": "0x6FC457D0",
+      "fn": "MONSTER_OnDeathSuicideMinionExplosion",
+      "kind": "nonladder",
+      "input": {
+        "classId": 461,
+        "mlvl": 85,
+        "seedLo": 305419896,
+        "seedHi": 666,
+        "sentinelLDmH": 192
+      },
+      "nl": {
+        "splash": {
+          "calls": 1,
+          "radius": 4,
+          "physRadSq": 0,
+          "findFlags": 1409,
+          "wResultFlags": 0,
+          "dwHitFlags": 8,
+          "physDmg": 25088,
+          "fireDmg": 0,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 25088,
+          "poisDmg": 0,
+          "coldLen": 15,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            8,
+            25088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25088,
+            0,
+            0,
+            15,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      },
+      "control": {
+        "splash": {
+          "calls": 1,
+          "radius": 4,
+          "physRadSq": 0,
+          "findFlags": 1409,
+          "wResultFlags": 0,
+          "dwHitFlags": 8,
+          "physDmg": 25088,
+          "fireDmg": 0,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 25088,
+          "poisDmg": 0,
+          "coldLen": 15,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            8,
+            25088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25088,
+            0,
+            0,
+            15,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      },
+      "sentinelNl": {
+        "splash": {
+          "calls": 1,
+          "radius": 4,
+          "physRadSq": 0,
+          "findFlags": 1409,
+          "wResultFlags": 0,
+          "dwHitFlags": 8,
+          "physDmg": 25088,
+          "fireDmg": 0,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 25088,
+          "poisDmg": 0,
+          "coldLen": 15,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            8,
+            25088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25088,
+            0,
+            0,
+            15,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      },
+      "sentinelControl": {
+        "splash": {
+          "calls": 1,
+          "radius": 4,
+          "physRadSq": 0,
+          "findFlags": 1409,
+          "wResultFlags": 0,
+          "dwHitFlags": 8,
+          "physDmg": 61952,
+          "fireDmg": 0,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 61952,
+          "poisDmg": 0,
+          "coldLen": 15,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            8,
+            61952,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            61952,
+            0,
+            0,
+            15,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      }
+    },
+    "0x6FC46755": {
+      "fnVa": "0x6FC466B0",
+      "fn": "MONSTER_OnDeathCorpseExplosionScaledByMonLvl",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "seedLo": 305419896,
+        "seedHi": 666
+      },
+      "nl": {
+        "splash": {
+          "calls": 1,
+          "radius": 6,
+          "physRadSq": 0,
+          "findFlags": 1409,
+          "wResultFlags": 0,
+          "dwHitFlags": 0,
+          "physDmg": 6464,
+          "fireDmg": 6464,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 0,
+          "poisDmg": 0,
+          "coldLen": 0,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            0,
+            6464,
+            0,
+            6464,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      },
+      "control": {
+        "splash": {
+          "calls": 1,
+          "radius": 6,
+          "physRadSq": 0,
+          "findFlags": 1409,
+          "wResultFlags": 0,
+          "dwHitFlags": 0,
+          "physDmg": 6784,
+          "fireDmg": 6784,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 0,
+          "poisDmg": 0,
+          "coldLen": 0,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            0,
+            6784,
+            0,
+            6784,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      }
+    },
+    "0x6FC6E33B": {
+      "fnVa": "0x6FC6E2A0",
+      "fn": "SKILLS_ApplySummonLevelAcAndToHit",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "overrideLevel": 85,
+        "levelBonus": 0
+      },
+      "nl": {
+        "ret": 1,
+        "level": 85,
+        "ac": 1403,
+        "toHit": 3408,
+        "fullAc": 1403,
+        "fullToHit": 3409
+      },
+      "control": {
+        "ret": 1,
+        "level": 85,
+        "ac": 1651,
+        "toHit": 3408,
+        "fullAc": 1651,
+        "fullToHit": 3409
+      }
+    },
+    "0x6FC6F584": {
+      "fnVa": "0x6FC6F4D0",
+      "fn": "SKILLS_SrvDo_CorpseExplosion",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "casterLevel": 85,
+        "skillId": 74,
+        "skillLevel": 1,
+        "seedLo": 305419896,
+        "seedHi": 666
+      },
+      "nl": {
+        "ret": 1,
+        "aura": {
+          "calls": 1,
+          "radius": 4,
+          "physRadSq": 16,
+          "findFlags": 0,
+          "wResultFlags": 0,
+          "dwHitFlags": 0,
+          "physDmg": 594800,
+          "fireDmg": 594800,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 0,
+          "poisDmg": 0,
+          "coldLen": 0,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            0,
+            594800,
+            0,
+            594800,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      },
+      "control": {
+        "ret": 1,
+        "aura": {
+          "calls": 1,
+          "radius": 4,
+          "physRadSq": 16,
+          "findFlags": 0,
+          "wResultFlags": 0,
+          "dwHitFlags": 0,
+          "physDmg": 795800,
+          "fireDmg": 795800,
+          "ltngDmg": 0,
+          "magDmg": 0,
+          "coldDmg": 0,
+          "poisDmg": 0,
+          "coldLen": 0,
+          "poisLen": 0,
+          "rawDwords": [
+            0,
+            0,
+            795800,
+            0,
+            795800,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      }
+    },
+    "0x6FC713F2": {
+      "fnVa": "0x6FC71340",
+      "fn": "SKILLS_SrvDo_MonsterConvert",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "mlvl": 85,
+        "casterLevel": 85,
+        "skillId": 95,
+        "skillLevel": 1,
+        "seedLo": 305419896,
+        "seedHi": 666
+      },
+      "nl": {
+        "ret": 1,
+        "baseHp": 3448896,
+        "baseMaxHp": 3448896,
+        "fullHp": 3448896,
+        "fullMaxHp": 3448896
+      },
+      "control": {
+        "ret": 1,
+        "baseHp": 4541128,
+        "baseMaxHp": 4541128,
+        "fullHp": 4541128,
+        "fullMaxHp": 4541128
+      }
+    },
+    "0x6FC93059": {
+      "fnVa": "0x6FC92FC0",
+      "fn": "CUBE_TransmuteHoradricCubeItems",
+      "kind": "nonladder",
+      "input": {
+        "itemCodes": [
+          "r14",
+          "r14",
+          "r14",
+          "gcg"
+        ],
+        "itemClassIds": [
+          623,
+          623,
+          623,
+          572
+        ]
+      },
+      "nl": {
+        "matchedCalls": 0,
+        "recipeIdx": -1
+      },
+      "control": {
+        "matchedCalls": 1,
+        "recipeIdx": 104,
+        "outputCubeCount": 1,
+        "outputItemClassId": 624,
+        "outputItemCode": "r15"
+      }
+    },
+    "0x6FC94ED3": {
+      "fnVa": "0x6FC94E60",
+      "fn": "MONSTER_StartNeutral",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "aidel": [
+          15,
+          14,
+          13
+        ]
+      },
+      "nl": {
+        "aiDelay": 15
+      },
+      "control": {
+        "aiDelay": 13
+      }
+    },
+    "0x6FC972B7": {
+      "fnVa": "0x6FC97240",
+      "fn": "MONSTER_ApplyElementalDamageAndResistStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 73,
+        "mlvl": 85,
+        "mode": 4,
+        "playerCount": 1,
+        "bExpansion": 1,
+        "seedLo": 305419896,
+        "seedHi": 666,
+        "sentinelLThH": 5112,
+        "sentinelLDmH": 192,
+        "statIds": [
+          19,
+          21,
+          22,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      "nl": {
+        "stats": [
+          4600,
+          57,
+          76,
+          57,
+          67,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "control": {
+        "stats": [
+          4600,
+          57,
+          76,
+          57,
+          67,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "sentinelNl": {
+        "stats": [
+          4600,
+          57,
+          76,
+          57,
+          67,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "sentinelControl": {
+        "stats": [
+          6901,
+          115,
+          153,
+          115,
+          134,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "0x6FCCFFFB": {
+      "fnVa": "0x6FCCFDB0",
+      "fn": "MONSTER_InitStats",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "roomLevelId": 0,
+        "initialMlvl": 85,
+        "bExpansion": 1,
+        "seedLo": 305419896,
+        "seedHi": 666,
+        "monStatsLvl2": 68
+      },
+      "nl": {
+        "level": 1,
+        "hp": 156160,
+        "maxHp": 156160,
+        "ac": 147,
+        "exp": 0
+      },
+      "control": {
+        "level": 1,
+        "hp": 198912,
+        "maxHp": 198912,
+        "ac": 173,
+        "exp": 0
+      }
+    },
+    "0x6FCFBE41": {
+      "fnVa": "0x6FCFBD90",
+      "fn": "SUNITDMG_OnStunOrFreezeEndNeutralCallback",
+      "kind": "nonladder",
+      "input": {
+        "classId": 0,
+        "state": 55,
+        "aidel": [
+          15,
+          14,
+          13
+        ]
+      },
+      "nl": {
+        "aiDelay": 15
+      },
+      "control": {
+        "aiDelay": 13
+      }
+    },
+    "0x6FCEFE75": {
+      "fnVa": "0x6FCEFE40",
+      "fn": "PLAYER_TeleportToCoordsWithRateLimitDelay",
+      "kind": "realm_only",
+      "input": {
+        "seedLo": 305419896,
+        "seedHi": 666,
+        "rateLimitExceeded": true,
+        "controlGameType": 3
+      },
+      "nl": {
+        "ret": 1,
+        "delayFrames": 3000,
+        "postSeed": [
+          62524658,
+          127388308
+        ]
+      },
+      "control": {
+        "ret": 1,
+        "delayFrames": 125,
+        "postSeed": [
+          305419896,
+          666
+        ]
+      }
+    },
+    "0x6FC579BC": {
+      "fnVa": "0x6FC579A0",
+      "fn": "GAME_GetEffectivePlayerCount",
+      "kind": "realm_only",
+      "input": {
+        "livingPlayers": 1,
+        "playersXGlobal": 8,
+        "controlGameType": 3
+      },
+      "nl": {
+        "effectivePlayers": 1
+      },
+      "control": {
+        "effectivePlayers": 8
+      }
+    }
+  }
+}

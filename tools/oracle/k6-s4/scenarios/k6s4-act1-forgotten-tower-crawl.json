@@ -1,0 +1,435 @@
+{
+  "name": "k6s4-act1-forgotten-tower-crawl",
+  "description": "Act 1 Black Marsh -> Forgotten Tower -> Tower Cellar L1..L5 full dungeon descent and Nova clear, exercising Act 1 Crypts DRLG presets and Act 1 Q3/Q5 quest callbacks",
+  "seed": 12345,
+  "difficulty": 0,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-act1-forgotten-tower-crawl.d2s",
+  "frames": 1040,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 4,
+      "c2s": "030c161417"
+    },
+    {
+      "frame": 24,
+      "c2s": "0304160817"
+    },
+    {
+      "frame": 46,
+      "c2s": "0302160317"
+    },
+    {
+      "frame": 62,
+      "c2s": "13020000000f000000"
+    },
+    {
+      "frame": 72,
+      "c2s": "490f00000006000000"
+    },
+    {
+      "frame": 76,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 82,
+      "c2s": "0cc63a4016"
+    },
+    {
+      "frame": 92,
+      "c2s": "0cb83a4e16"
+    },
+    {
+      "frame": 102,
+      "c2s": "0ca33a4916"
+    },
+    {
+      "frame": 114,
+      "c2s": "130500000001000000"
+    },
+    {
+      "frame": 140,
+      "c2s": "0c12274d1f"
+    },
+    {
+      "frame": 152,
+      "c2s": "130500000002000000"
+    },
+    {
+      "frame": 178,
+      "c2s": "0c37311f14"
+    },
+    {
+      "frame": 188,
+      "c2s": "0c34310e14"
+    },
+    {
+      "frame": 198,
+      "c2s": "0c37310314"
+    },
+    {
+      "frame": 208,
+      "c2s": "0c2731f313"
+    },
+    {
+      "frame": 218,
+      "c2s": "0c3731e713"
+    },
+    {
+      "frame": 228,
+      "c2s": "0c2731e513"
+    },
+    {
+      "frame": 238,
+      "c2s": "0c1b31e713"
+    },
+    {
+      "frame": 251,
+      "c2s": "0c0f31db13"
+    },
+    {
+      "frame": 261,
+      "c2s": "0c0031e813"
+    },
+    {
+      "frame": 271,
+      "c2s": "0cf030de13"
+    },
+    {
+      "frame": 281,
+      "c2s": "0ce430de13"
+    },
+    {
+      "frame": 291,
+      "c2s": "0cd530ed13"
+    },
+    {
+      "frame": 303,
+      "c2s": "130500000005000000"
+    },
+    {
+      "frame": 329,
+      "c2s": "0ced309219"
+    },
+    {
+      "frame": 339,
+      "c2s": "0cfc309f19"
+    },
+    {
+      "frame": 349,
+      "c2s": "0c0a319119"
+    },
+    {
+      "frame": 359,
+      "c2s": "0c0a318319"
+    },
+    {
+      "frame": 369,
+      "c2s": "0c02317919"
+    },
+    {
+      "frame": 381,
+      "c2s": "130500000007000000"
+    },
+    {
+      "frame": 407,
+      "c2s": "0c8c31501f"
+    },
+    {
+      "frame": 417,
+      "c2s": "0c7c314e1f"
+    },
+    {
+      "frame": 427,
+      "c2s": "0c7031501f"
+    },
+    {
+      "frame": 437,
+      "c2s": "0c60314e1f"
+    },
+    {
+      "frame": 447,
+      "c2s": "0c5431501f"
+    },
+    {
+      "frame": 457,
+      "c2s": "0c52315c1f"
+    },
+    {
+      "frame": 467,
+      "c2s": "0c5731691f"
+    },
+    {
+      "frame": 480,
+      "c2s": "0c4c31791f"
+    },
+    {
+      "frame": 490,
+      "c2s": "0c5a31871f"
+    },
+    {
+      "frame": 500,
+      "c2s": "0c5a31951f"
+    },
+    {
+      "frame": 510,
+      "c2s": "0c5231a51f"
+    },
+    {
+      "frame": 522,
+      "c2s": "130500000009000000"
+    },
+    {
+      "frame": 548,
+      "c2s": "0c3c317c25"
+    },
+    {
+      "frame": 558,
+      "c2s": "0c2c317a25"
+    },
+    {
+      "frame": 568,
+      "c2s": "0c20317c25"
+    },
+    {
+      "frame": 578,
+      "c2s": "0c10316c25"
+    },
+    {
+      "frame": 588,
+      "c2s": "0c04317c25"
+    },
+    {
+      "frame": 598,
+      "c2s": "0c02318825"
+    },
+    {
+      "frame": 608,
+      "c2s": "0c07319525"
+    },
+    {
+      "frame": 621,
+      "c2s": "0cfc30a525"
+    },
+    {
+      "frame": 631,
+      "c2s": "0ced30b425"
+    },
+    {
+      "frame": 641,
+      "c2s": "0ce030c125"
+    },
+    {
+      "frame": 651,
+      "c2s": "0cda30d125"
+    },
+    {
+      "frame": 663,
+      "c2s": "13050000000b000000"
+    },
+    {
+      "frame": 689,
+      "c2s": "0c5f313f2b"
+    },
+    {
+      "frame": 699,
+      "c2s": "0c4f313d2b"
+    },
+    {
+      "frame": 709,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 710,
+      "c2s": "0c4f313d2b"
+    },
+    {
+      "frame": 720,
+      "c2s": "0c4f313d2b"
+    },
+    {
+      "frame": 730,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 732,
+      "c2s": "0c43313f2b"
+    },
+    {
+      "frame": 742,
+      "c2s": "0c33312f2b"
+    },
+    {
+      "frame": 752,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 753,
+      "c2s": "0c33312f2b"
+    },
+    {
+      "frame": 763,
+      "c2s": "0c33312f2b"
+    },
+    {
+      "frame": 773,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 775,
+      "c2s": "0c4331232b"
+    },
+    {
+      "frame": 785,
+      "c2s": "0c4131132b"
+    },
+    {
+      "frame": 795,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 796,
+      "c2s": "0c4131132b"
+    },
+    {
+      "frame": 806,
+      "c2s": "0c4131132b"
+    },
+    {
+      "frame": 816,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 818,
+      "c2s": "0c4331072b"
+    },
+    {
+      "frame": 828,
+      "c2s": "0c3431102b"
+    },
+    {
+      "frame": 838,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 839,
+      "c2s": "0c3431102b"
+    },
+    {
+      "frame": 849,
+      "c2s": "0c3431102b"
+    },
+    {
+      "frame": 859,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 861,
+      "c2s": "0c2731232b"
+    },
+    {
+      "frame": 871,
+      "c2s": "0c25312f2b"
+    },
+    {
+      "frame": 881,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 882,
+      "c2s": "0c25312f2b"
+    },
+    {
+      "frame": 892,
+      "c2s": "0c25312f2b"
+    },
+    {
+      "frame": 902,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 904,
+      "c2s": "0c27313f2b"
+    },
+    {
+      "frame": 914,
+      "c2s": "0c25314b2b"
+    },
+    {
+      "frame": 924,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 925,
+      "c2s": "0c25314b2b"
+    },
+    {
+      "frame": 935,
+      "c2s": "0c25314b2b"
+    },
+    {
+      "frame": 945,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 947,
+      "c2s": "0c27315b2b"
+    },
+    {
+      "frame": 957,
+      "c2s": "0c33314b2b"
+    },
+    {
+      "frame": 967,
+      "c2s": "3c30000000ffffffff"
+    },
+    {
+      "frame": 968,
+      "c2s": "0c33314b2b"
+    },
+    {
+      "frame": 978,
+      "c2s": "0c33314b2b"
+    },
+    {
+      "frame": 988,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 990,
+      "c2s": "0c43315b2b"
+    }
+  ]
+}

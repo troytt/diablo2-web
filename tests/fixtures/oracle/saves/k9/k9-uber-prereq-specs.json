@@ -1,0 +1,159 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k9/k9-hell-pal-uber-ready.d2s",
+      "charClass": 3,
+      "level": 95,
+      "gold": 500000,
+      "stats": [
+        [0, 5],
+        [3, 135]
+      ],
+      "skills": [
+        [122, 2],
+        [125, 3]
+      ],
+      "unequip": [1, 4, 8],
+      "difficulty": 2,
+      "act": 4,
+      "progression": 15,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1, 3, 4, 5, 6, 27, 29, 32, 35,
+        40, 48, 42, 57, 43, 44, 52, 74, 46,
+        75, 76, 77, 78, 79, 80, 81, 83, 101,
+        103, 106, 107,
+        109, 111, 112, 113, 115, 123, 117, 118, 129
+      ],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "39": 1,
+        "40": 1025
+      },
+      "items": [
+        { "code": "ci2", "bodyLoc": 1, "quality": 7, "ilvl": 90 },
+        { "code": "7ws", "bodyLoc": 4, "quality": 7, "ilvl": 90 },
+        { "code": "zhb", "bodyLoc": 8, "quality": 7, "ilvl": 90 },
+        { "code": "pk1", "quality": 2, "ilvl": 85 },
+        { "code": "pk2", "quality": 2, "ilvl": 85 },
+        { "code": "pk3", "quality": 2, "ilvl": 85 }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-uber-pal-keysets.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k9/k9-hell-pal-uber-ready.d2s",
+      "charClass": 3,
+      "level": 95,
+      "gold": 500000,
+      "stats": [
+        [0, 5],
+        [3, 135]
+      ],
+      "skills": [
+        [122, 2],
+        [125, 3]
+      ],
+      "unequip": [1, 4, 8],
+      "difficulty": 2,
+      "act": 4,
+      "progression": 15,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1, 3, 4, 5, 6, 27, 29, 32, 35,
+        40, 48, 42, 57, 43, 44, 52, 74, 46,
+        75, 76, 77, 78, 79, 80, 81, 83, 101,
+        103, 106, 107,
+        109, 111, 112, 113, 115, 123, 117, 118, 129
+      ],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "39": 1,
+        "40": 1025
+      },
+      "items": [
+        { "code": "ci2", "bodyLoc": 1, "quality": 7, "ilvl": 90 },
+        { "code": "7ws", "bodyLoc": 4, "quality": 7, "ilvl": 90 },
+        { "code": "zhb", "bodyLoc": 8, "quality": 7, "ilvl": 90 },
+        { "code": "dhn", "quality": 2, "ilvl": 99 },
+        { "code": "bey", "quality": 2, "ilvl": 99 },
+        { "code": "mbr", "quality": 2, "ilvl": 99 }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-uber-pal-organs.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k9/k9-hell-pal-uber-ready.d2s",
+      "charClass": 3,
+      "level": 95,
+      "gold": 500000,
+      "stats": [
+        [0, 5],
+        [3, 135]
+      ],
+      "skills": [
+        [122, 2],
+        [125, 3]
+      ],
+      "unequip": [1, 4, 8],
+      "difficulty": 2,
+      "act": 0,
+      "progression": 15,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [
+        1, 3, 4, 5, 6, 27, 29, 32, 35,
+        40, 48, 42, 57, 43, 44, 52, 74, 46,
+        75, 76, 77, 78, 79, 80, 81, 83, 101,
+        103, 106, 107,
+        109, 111, 112, 113, 115, 123, 117, 118, 129
+      ],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "39": 1,
+        "40": 1025
+      },
+      "items": [
+        { "code": "ci2", "bodyLoc": 1, "quality": 7, "ilvl": 90 },
+        { "code": "7ws", "bodyLoc": 4, "quality": 7, "ilvl": 90 },
+        { "code": "zhb", "bodyLoc": 8, "quality": 7, "ilvl": 90 },
+        {
+          "code": "rin",
+          "quality": 7,
+          "ilvl": 85,
+          "identified": true,
+          "uniqueItemId": 122,
+          "stats": [
+            [9, 5120],
+            [50, 1],
+            [51, 12],
+            [77, 25],
+            [127, 1]
+          ]
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-uber-pal-dclone.d2s"
+    }
+  ]
+}

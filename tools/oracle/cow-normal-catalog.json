@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "act": "cow",
+  "difficulty": 0,
+  "excludedLevels": [133, 134, 135, 136],
+  "cells": [
+    {
+      "cellId": "cow-portal-and-king",
+      "group": "COW",
+      "title": "Secret Cow Level full 2-milestone run (L1 Cube leg+tbk -> Obj 60 Red Portal + global w4 & 0x0800 -> L39 Moo Moo Farm hellbovine 391 + Cow King SU#39 -> player w4 & 0x0400)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-cow-ready.d2s",
+      "seed": 12345,
+      "difficulty": 0,
+      "maxFrames": 3600,
+      "goal": "quest-cow-portal",
+      "targetLevels": [39],
+      "expectedMonsters": [391],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 2048,
+          "milestoneId": "cow-transmute-portal",
+          "description": "Transmute Wirt's Leg (leg) + Tome of Town Portal (tbk) in Horadric Cube (box) in L1 Rogue Encampment -> spawns Obj 60 Red Portal to L39 and sets global word 4 bit 11 (0x0800)"
+        },
+        {
+          "questWordIndex": 4,
+          "requiredBitsMask": 1024,
+          "milestoneId": "cow-enter-and-clear",
+          "description": "Enter Obj 60 Red Portal into L39 Moo Moo Farm, engage hellbovine (391), and kill The Cow King (SU#39 -> ACT1Q4 death callback 0x6FC85A70 sets player word 4 bit 10 = 0x0400)"
+        }
+      ],
+      "params": {
+        "primarySkillId": 64,
+        "returnToTown": false
+      }
+    },
+    {
+      "cellId": "cow-moo-moo-farm-seed2",
+      "group": "COW",
+      "title": "Secret Cow Level secondary seed multi-room hellbovine herd sweep with Blizzard/Fire Ball/Chain Lightning/Frozen Orb and Obj 60 return to L1",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-cow-ready.d2s",
+      "seed": 23456,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [39],
+      "expectedMonsters": [391],
+      "expectedSkills": [47, 53, 59, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": true,
+        "primarySkillId": 47
+      }
+    },
+    {
+      "cellId": "cow-moo-moo-farm-seed3",
+      "group": "COW",
+      "title": "Secret Cow Level tertiary seed outdoor hellbovine combat sweep (Chain Lightning / Frozen Orb / Fire Ball)",
+      "prereqSave": "tests/fixtures/oracle/saves/k8/k8b-cow-ready.d2s",
+      "seed": 34567,
+      "difficulty": 0,
+      "maxFrames": 2400,
+      "goal": "visit-and-clear-levels",
+      "targetLevels": [39],
+      "expectedMonsters": [391],
+      "expectedSkills": [47, 53, 64],
+      "expectedQuestMilestones": [],
+      "params": {
+        "clearRoomsPerLevel": 4,
+        "returnToTown": false,
+        "primarySkillId": 53
+      }
+    }
+  ]
+}

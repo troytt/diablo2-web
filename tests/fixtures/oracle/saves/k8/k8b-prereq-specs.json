@@ -1,0 +1,188 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 3,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 106, 107],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1
+      },
+      "items": [
+        {
+          "code": "mss"
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 3,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 106, 107],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "25": 1,
+        "26": 0,
+        "27": 1,
+        "28": 0
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a4-wp-river.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 4,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 112],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1
+      },
+      "items": [
+        {
+          "code": "cap",
+          "quality": 2,
+          "ilvl": 25
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a5-fresh.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 4,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 112, 113, 115, 117],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "37": 0
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-crystalline-glacial.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 4,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 112, 113, 115, 123],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "37": 1,
+        "38": 0
+      },
+      "items": [
+        {
+          "code": "cap",
+          "quality": 2,
+          "ilvl": 25
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a5-q3-done-wp-halls.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 4,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 112, 113, 115, 117, 118],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "37": 1,
+        "39": 0
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-ancients.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 4,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 112, 113, 115, 117, 118, 129],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "39": 1,
+        "40": 0
+      },
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-wsk2.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 0,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109],
+      "questWords": {
+        "4": 0,
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "40": 1025
+      },
+      "items": [
+        {
+          "code": "box"
+        },
+        {
+          "code": "leg"
+        },
+        {
+          "code": "tbk",
+          "quantity": 1
+        }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-cow-ready.d2s"
+    }
+  ]
+}

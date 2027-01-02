@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "reject-ladder-in-nonladder",
+  "description": "Ladder char (status 0x60, fresh playerInfo > seasonStart) attempts to join non-ladder game (0x00100004) -> S2C 0xB4 1A 00 00 00, zeroed LeaveGame, NO EnterGame.",
+  "recordedWith": {
+    "stock113c": true,
+    "d2serverIni": false
+  },
+  "game": {
+    "gameId": 1,
+    "gameName": "probegame",
+    "gamePass": "pw",
+    "gameDesc": "probe description",
+    "flags": 1048580,
+    "flagsHex": "0x00100004",
+    "arenaFlags": 1048580,
+    "arenaFlagsHex": "0x00100004",
+    "gameType": 0,
+    "templateBytes": [
+      17,
+      34,
+      51
+    ],
+    "difficulty": 0,
+    "expansion": true,
+    "ladder": false,
+    "hardcore": false,
+    "itemFormat": 101,
+    "gameData": 1195655508,
+    "gameDataHex": "0x47444154",
+    "initSeed": 305419896,
+    "initSeedHex": "0x12345678",
+    "objectSeed": 3291996366,
+    "objectSeedHex": "0xc437e0ce",
+    "seedFixed": 1,
+    "gameSeedLo": 136243954,
+    "gameSeedHi": 1079983119,
+    "monRegSeed": 62524658
+  },
+  "hostConfig": {
+    "seasonStart": {
+      "lo": 0,
+      "hi": 0
+    },
+    "playerInfo": {
+      "lo": 1296126539,
+      "hi": 30408704
+    },
+    "playerData": 1347571522,
+    "rejectToken": null,
+    "accountsByChar": {
+      "LadderHero": "TestAcct"
+    }
+  },
+  "clients": [
+    {
+      "charName": "LadderHero",
+      "accountName": "TestAcct",
+      "classId": 1,
+      "token": 4660,
+      "clientId": 1,
+      "saveFile": "saves/LadderHero.d2s",
+      "saveSha256": "6c953fdee227a17ae6b47966b6391a8905b15e39e5bf76f5830255468921f599",
+      "saveSize": 1048
+    }
+  ],
+  "timeline": [
+    {
+      "seq": 0,
+      "frame": 0,
+      "slot": "0x34",
+      "slotIndex": 13,
+      "name": "SetGameData",
+      "ret": "0x6fc4c791",
+      "args": {
+        "returnedGameData": 1195655508,
+        "returnedGameDataHex": "0x47444154"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 1,
+      "kind": "c2s_recv",
+      "frame": 8,
+      "queue": 0,
+      "clientId": 1,
+      "len": 37,
+      "hex": "68341200000100010d00000050cc5dedb619a591004c61646465724865726f000000000000"
+    },
+    {
+      "seq": 2,
+      "frame": 8,
+      "slot": "0x18",
+      "slotIndex": 6,
+      "name": "FindPlayerToken",
+      "ret": "0x6fc4a823",
+      "args": {
+        "char": "LadderHero",
+        "token": 4660,
+        "tokenHex": "0x00001234",
+        "gameId": 1,
+        "accepted": true,
+        "acct": "TestAcct"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 3,
+      "frame": 8,
+      "slot": "0x08",
+      "slotIndex": 2,
+      "name": "GetDatabaseCharacter",
+      "ret": "0x6fc4bc57",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "char": "LadderHero",
+        "clientId": 1,
+        "acct": "TestAcct"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 4,
+      "kind": "shell_action",
+      "frame": 8,
+      "frameBefore": 8,
+      "frameAfter": 8,
+      "action": "deliver_char",
+      "clientId": 1,
+      "char": "LadderHero",
+      "acct": "TestAcct",
+      "size": 1048,
+      "rejected": false,
+      "playerInfoLo": 1296126539,
+      "playerInfoHi": 30408704,
+      "playerData": "0x50524f42",
+      "ok": 1048
+    },
+    {
+      "seq": 5,
+      "frame": 9,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 1,
+      "packetCount": 3
+    },
+    {
+      "seq": 6,
+      "kind": "c2s_recv",
+      "frame": 21,
+      "queue": 0,
+      "clientId": 1,
+      "len": 1,
+      "hex": "6b"
+    },
+    {
+      "seq": 7,
+      "frame": 21,
+      "slot": "0x54",
+      "slotIndex": 21,
+      "name": "slot54",
+      "ret": "0x6fd0bb38",
+      "args": {
+        "seasonLo": 0,
+        "seasonHi": 0,
+        "seasonHex": "0x00000000:0x00000000",
+        "statusWord": 96,
+        "statusWordHex": "0x0060"
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 8,
+      "frame": 21,
+      "kind": "s2c_send",
+      "clientId": 1,
+      "queue": 0,
+      "packetCount": 1
+    },
+    {
+      "seq": 9,
+      "frame": 21,
+      "slot": "0x04",
+      "slotIndex": 1,
+      "name": "LeaveGame",
+      "ret": "0x6fc6bcb7",
+      "args": {
+        "gameData": 58720256,
+        "gameDataHex": "0x03800000",
+        "gameId": 1,
+        "charClass": 0,
+        "level": 0,
+        "expLow": 0,
+        "expHigh": 0,
+        "status": 0,
+        "statusHex": "0x0000",
+        "char": "LadderHero",
+        "portraitHex": "00800000000000000000000000000000000000000000000000000000000000000000",
+        "locked": 1,
+        "acct": "TestAcct",
+        "playerData": 1347571522,
+        "playerDataHex": "0x50524f42",
+        "playerInfoLo": 1296126539,
+        "playerInfoHi": 30408704
+      },
+      "kind": "eng_cb"
+    },
+    {
+      "seq": 10,
+      "kind": "c2s_recv",
+      "frame": 21,
+      "queue": 0,
+      "clientId": 1,
+      "len": 1,
+      "hex": "70"
+    }
+  ],
+  "expectedCallbacks": [
+    {
+      "frame": 0,
+      "slot": "0x34",
+      "slotIndex": 13,
+      "name": "SetGameData",
+      "ret": "0x6fc4c791",
+      "args": {
+        "returnedGameData": 1195655508,
+        "returnedGameDataHex": "0x47444154"
+      }
+    },
+    {
+      "frame": 8,
+      "slot": "0x18",
+      "slotIndex": 6,
+      "name": "FindPlayerToken",
+      "ret": "0x6fc4a823",
+      "args": {
+        "char": "LadderHero",
+        "token": 4660,
+        "tokenHex": "0x00001234",
+        "gameId": 1,
+        "accepted": true,
+        "acct": "TestAcct"
+      }
+    },
+    {
+      "frame": 8,
+      "slot": "0x08",
+      "slotIndex": 2,
+      "name": "GetDatabaseCharacter",
+      "ret": "0x6fc4bc57",
+      "args": {
+        "gameData": 0,
+        "gameDataHex": "0x00000000",
+        "char": "LadderHero",
+        "clientId": 1,
+        "acct": "TestAcct"
+      }
+    },
+    {
+      "frame": 21,
+      "slot": "0x54",
+      "slotIndex": 21,
+      "name": "slot54",
+      "ret": "0x6fd0bb38",
+      "args": {
+        "seasonLo": 0,
+        "seasonHi": 0,
+        "seasonHex": "0x00000000:0x00000000",
+        "statusWord": 96,
+        "statusWordHex": "0x0060"
+      }
+    },
+    {
+      "frame": 21,
+      "slot": "0x04",
+      "slotIndex": 1,
+      "name": "LeaveGame",
+      "ret": "0x6fc6bcb7",
+      "args": {
+        "gameData": 58720256,
+        "gameDataHex": "0x03800000",
+        "gameId": 1,
+        "charClass": 0,
+        "level": 0,
+        "expLow": 0,
+        "expHigh": 0,
+        "status": 0,
+        "statusHex": "0x0000",
+        "char": "LadderHero",
+        "portraitHex": "00800000000000000000000000000000000000000000000000000000000000000000",
+        "locked": 1,
+        "acct": "TestAcct",
+        "playerData": 1347571522,
+        "playerDataHex": "0x50524f42",
+        "playerInfoLo": 1296126539,
+        "playerInfoHi": 30408704
+      }
+    }
+  ],
+  "expectedS2cByClient": {
+    "1": {
+      "charName": "LadderHero",
+      "serverSends": [
+        {
+          "frame": 9,
+          "queue": 1,
+          "packets": [
+            {
+              "opcode": 1,
+              "opcodeHex": "0x01",
+              "len": 8,
+              "hex": "0100040010000100"
+            },
+            {
+              "opcode": 0,
+              "opcodeHex": "0x00",
+              "len": 1,
+              "hex": "00"
+            },
+            {
+              "opcode": 2,
+              "opcodeHex": "0x02",
+              "len": 1,
+              "hex": "02"
+            }
+          ]
+        },
+        {
+          "frame": 21,
+          "queue": 0,
+          "packets": [
+            {
+              "opcode": 180,
+              "opcodeHex": "0xb4",
+              "len": 5,
+              "hex": "b41a000000"
+            }
+          ]
+        }
+      ],
+      "serverPackets": [
+        {
+          "opcode": 1,
+          "opcodeHex": "0x01",
+          "len": 8,
+          "hex": "0100040010000100"
+        },
+        {
+          "opcode": 0,
+          "opcodeHex": "0x00",
+          "len": 1,
+          "hex": "00"
+        },
+        {
+          "opcode": 2,
+          "opcodeHex": "0x02",
+          "len": 1,
+          "hex": "02"
+        },
+        {
+          "opcode": 180,
+          "opcodeHex": "0xb4",
+          "len": 5,
+          "hex": "b41a000000"
+        }
+      ],
+      "clientWirePackets": [
+        {
+          "opcode": 175,
+          "opcodeHex": "0xaf",
+          "len": 2,
+          "hex": "af01"
+        },
+        {
+          "opcode": 1,
+          "opcodeHex": "0x01",
+          "len": 8,
+          "hex": "0100040010000100"
+        },
+        {
+          "opcode": 0,
+          "opcodeHex": "0x00",
+          "len": 1,
+          "hex": "00"
+        },
+        {
+          "opcode": 2,
+          "opcodeHex": "0x02",
+          "len": 1,
+          "hex": "02"
+        },
+        {
+          "opcode": 180,
+          "opcodeHex": "0xb4",
+          "len": 5,
+          "hex": "b41a000000"
+        }
+      ],
+      "serverUncompressedByteLength": 15,
+      "clientWireByteLength": 17,
+      "clientWireWithoutAfByteLength": 15,
+      "serverVsWireExactMatch": true,
+      "serverVsWireMatchedPrefixCount": 4,
+      "opcodeHistogram": {
+        "0x01": 1,
+        "0x00": 1,
+        "0x02": 1,
+        "0xb4": 1
+      }
+    }
+  },
+  "expectedSaves": [],
+  "summary": {
+    "totalFrames": 21,
+    "callbackNames": [
+      "SetGameData",
+      "FindPlayerToken",
+      "GetDatabaseCharacter",
+      "slot54",
+      "LeaveGame"
+    ],
+    "saveDatabaseCharacterCount": 0,
+    "saveUnchangedCount": 0,
+    "updateCharacterLadderCount": 0
+  }
+}

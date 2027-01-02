@@ -1,0 +1,169 @@
+{
+  "name": "k6s4-world-act35-drlg-quests",
+  "description": "Act 3 & Act 5 multi-zone waypoint tour exercising Kurast jungle border builders, Ice Caves & Baal Keep DRLG presets, Act 5 Q3 Frozen Anya quest callbacks, Sand Maggot burrowing AI, and Imp/Putrid Defiler AI",
+  "seed": 12345,
+  "difficulty": 0,
+  "save": "tests/fixtures/oracle/k6-s4/saves/k6s4-world-act35-drlg-quests.d2s",
+  "frames": 481,
+  "statIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    39,
+    41,
+    43,
+    45
+  ],
+  "oracleSetExp": [
+    2,
+    1200000000
+  ],
+  "oracleSetGold": [
+    2,
+    500000
+  ],
+  "oracleSnapshot": [
+    2
+  ],
+  "inputs": [
+    {
+      "frame": 4,
+      "c2s": "030c161417",
+      "note": "run toward Act 1 waypoint"
+    },
+    {
+      "frame": 24,
+      "c2s": "0304160817"
+    },
+    {
+      "frame": 46,
+      "c2s": "0302160317"
+    },
+    {
+      "frame": 62,
+      "c2s": "13020000000f000000",
+      "note": "open Rogue Encampment waypoint"
+    },
+    {
+      "frame": 72,
+      "c2s": "490f0000004c000000",
+      "note": "waypoint to level 76"
+    },
+    {
+      "frame": 76,
+      "c2s": "3c36000000ffffffff"
+    },
+    {
+      "frame": 98,
+      "c2s": "130200000028000000"
+    },
+    {
+      "frame": 106,
+      "c2s": "49280000004d000000",
+      "note": "waypoint to level 77"
+    },
+    {
+      "frame": 132,
+      "c2s": "130200000029000000"
+    },
+    {
+      "frame": 140,
+      "c2s": "49290000004e000000",
+      "note": "waypoint to level 78"
+    },
+    {
+      "frame": 166,
+      "c2s": "130200000031000000"
+    },
+    {
+      "frame": 174,
+      "c2s": "49310000004f000000",
+      "note": "waypoint to level 79"
+    },
+    {
+      "frame": 200,
+      "c2s": "13020000003b000000"
+    },
+    {
+      "frame": 208,
+      "c2s": "493b00000050000000",
+      "note": "waypoint to level 80"
+    },
+    {
+      "frame": 234,
+      "c2s": "130200000057000000"
+    },
+    {
+      "frame": 242,
+      "c2s": "495700000051000000",
+      "note": "waypoint to level 81"
+    },
+    {
+      "frame": 268,
+      "c2s": "130200000075000000"
+    },
+    {
+      "frame": 276,
+      "c2s": "49750000006f000000",
+      "note": "waypoint to level 111"
+    },
+    {
+      "frame": 302,
+      "c2s": "130200000089000000"
+    },
+    {
+      "frame": 310,
+      "c2s": "498900000070000000",
+      "note": "waypoint to level 112"
+    },
+    {
+      "frame": 336,
+      "c2s": "130200000090000000"
+    },
+    {
+      "frame": 344,
+      "c2s": "499000000071000000",
+      "note": "waypoint to level 113"
+    },
+    {
+      "frame": 370,
+      "c2s": "1302000000a1000000"
+    },
+    {
+      "frame": 378,
+      "c2s": "49a100000073000000",
+      "note": "waypoint to level 115"
+    },
+    {
+      "frame": 404,
+      "c2s": "1302000000ae000000"
+    },
+    {
+      "frame": 412,
+      "c2s": "49ae00000075000000",
+      "note": "waypoint to level 117"
+    },
+    {
+      "frame": 438,
+      "c2s": "1302000000bb000000"
+    },
+    {
+      "frame": 446,
+      "c2s": "49bb0000007b000000",
+      "note": "waypoint to level 123"
+    }
+  ]
+}

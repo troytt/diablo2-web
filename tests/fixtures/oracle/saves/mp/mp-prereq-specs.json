@@ -1,0 +1,416 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-amazon-l1.d2s",
+      "charName": "MpAma",
+      "charClass": 0,
+      "level": 20,
+      "gold": 3000,
+      "stats": [
+        [0, 15],
+        [2, 25],
+        [3, 25]
+      ],
+      "skills": [
+        [6, 5],
+        [12, 5],
+        [22, 5]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "r03" },
+        { "code": "hp1" },
+        { "code": "mp1" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-ama-guest.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-necromancer-l1.d2s",
+      "charName": "MpNec",
+      "charClass": 2,
+      "level": 25,
+      "gold": 3000,
+      "stats": [
+        [1, 30],
+        [3, 35]
+      ],
+      "skills": [
+        [66, 5],
+        [67, 5],
+        [68, 3],
+        [78, 3],
+        [84, 5],
+        [88, 3]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "hp1" },
+        { "code": "mp1" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-nec-guest.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/barbarian-l40-warcries.d2s",
+      "charName": "MpBarb",
+      "charClass": 4,
+      "gold": 10000,
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "mp3" },
+        { "code": "mp3" },
+        { "code": "hp3" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-barb-warcry.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/druid-l40-base.d2s",
+      "charName": "MpDru",
+      "charClass": 5,
+      "gold": 10000,
+      "skills": [
+        [221, 5],
+        [226, 15],
+        [227, 10]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "mp3" },
+        { "code": "mp3" },
+        { "code": "hp3" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-dru-summon.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-paladin-l1.d2s",
+      "charName": "MpBuyer",
+      "charClass": 3,
+      "level": 20,
+      "gold": 15000,
+      "stats": [
+        [0, 20],
+        [3, 25]
+      ],
+      "skills": [
+        [97, 5],
+        [98, 5]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "qui", "quality": 2, "ilvl": 10 },
+        { "code": "qui", "quality": 2, "ilvl": 10 },
+        { "code": "qui", "quality": 2, "ilvl": 10 },
+        { "code": "qui", "quality": 2, "ilvl": 10 },
+        { "code": "cap", "quality": 2, "ilvl": 10 },
+        { "code": "r03" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" },
+        { "code": "hp1" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-trade-fullinv.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-necromancer-l1.d2s",
+      "charName": "MpHellNec",
+      "charClass": 2,
+      "level": 85,
+      "gold": 500000,
+      "stats": [
+        [0, 55],
+        [2, 40],
+        [3, 160],
+        [1, 45]
+      ],
+      "skills": [
+        [66, 5],
+        [72, 1],
+        [76, 1],
+        [77, 1],
+        [82, 1],
+        [87, 5],
+        [91, 16],
+        [67, 1],
+        [68, 1],
+        [73, 1],
+        [74, 10],
+        [78, 1],
+        [83, 1],
+        [84, 15],
+        [92, 20]
+      ],
+      "unequip": [4],
+      "difficulty": 2,
+      "act": 0,
+      "progression": 10,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3, 4, 6],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1
+      },
+      "questWordsByDifficulty": {
+        "0": {
+          "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1,
+          "9": 1, "10": 1, "11": 1, "12": 1, "13": 1, "14": 1, "15": 1,
+          "17": 1, "18": 1, "19": 1, "20": 1, "21": 1, "22": 1, "23": 1,
+          "25": 1, "26": 1, "27": 1, "28": 1,
+          "35": 1, "36": 1, "37": 1, "38": 1, "39": 1, "40": 1025
+        },
+        "1": {
+          "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1,
+          "9": 1, "10": 1, "11": 1, "12": 1, "13": 1, "14": 1, "15": 1,
+          "17": 1, "18": 1, "19": 1, "20": 1, "21": 1, "22": 1, "23": 1,
+          "25": 1, "26": 1, "27": 1, "28": 1,
+          "35": 1, "36": 1, "37": 1, "38": 1, "39": 1, "40": 1025
+        }
+      },
+      "items": [
+        { "code": "uap", "bodyLoc": 1, "quality": 7, "ilvl": 85 },
+        { "code": "xea", "bodyLoc": 3, "quality": 7, "ilvl": 85 },
+        { "code": "7gw", "bodyLoc": 4, "quality": 7, "ilvl": 85 },
+        { "code": "nea", "bodyLoc": 5, "quality": 7, "ilvl": 85 },
+        { "code": "zlb", "bodyLoc": 8, "quality": 7, "ilvl": 85 },
+        { "code": "xvb", "bodyLoc": 9, "quality": 7, "ilvl": 85 },
+        { "code": "tgl", "bodyLoc": 10, "quality": 7, "ilvl": 85 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-hell-nec.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charName": "MpHellSorc",
+      "charClass": 1,
+      "level": 75,
+      "exp": 461077369,
+      "gold": 250000,
+      "stats": [
+        [1, 60],
+        [3, 10]
+      ],
+      "skills": [
+        [36, 1],
+        [37, 1],
+        [47, 20],
+        [61, 1],
+        [42, 10],
+        [43, 1],
+        [54, 1],
+        [39, 5],
+        [40, 1],
+        [44, 1],
+        [45, 1],
+        [55, 1],
+        [59, 1],
+        [64, 20],
+        [65, 5]
+      ],
+      "difficulty": 2,
+      "act": 0,
+      "progression": 10,
+      "statusFlags": 32,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3, 4, 6],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1
+      },
+      "questWordsByDifficulty": {
+        "0": {
+          "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1,
+          "9": 1, "10": 1, "11": 1, "12": 1, "13": 1, "14": 1, "15": 1,
+          "17": 1, "18": 1, "19": 1, "20": 1, "21": 1, "22": 1, "23": 1,
+          "25": 1, "26": 1, "27": 1, "28": 1,
+          "35": 1, "36": 1, "37": 1, "38": 1, "39": 1, "40": 1025
+        },
+        "1": {
+          "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1,
+          "9": 1, "10": 1, "11": 1, "12": 1, "13": 1, "14": 1, "15": 1,
+          "17": 1, "18": 1, "19": 1, "20": 1, "21": 1, "22": 1, "23": 1,
+          "25": 1, "26": 1, "27": 1, "28": 1,
+          "35": 1, "36": 1, "37": 1, "38": 1, "39": 1, "40": 1025
+        }
+      },
+      "items": [
+        { "code": "cap", "bodyLoc": 1, "quality": 2, "ilvl": 1 },
+        { "code": "lbl", "bodyLoc": 8, "quality": 2, "ilvl": 1 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-hell-sorc.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k7/k7-a1-wp-innercloister-cata2.d2s",
+      "charName": "MpHostOne",
+      "charClass": 1,
+      "level": 70,
+      "gold": 25000,
+      "stats": [[0, 65], [1, 80], [3, 250]],
+      "skills": [[37, 5], [42, 5], [47, 15], [53, 15], [61, 15], [64, 15], [65, 10]],
+      "unequip": [1, 3, 4, 5, 8, 10],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 3, 4, 5, 6, 27, 29, 32, 35],
+      "questWords": {},
+      "items": [
+        { "code": "uap", "bodyLoc": 1, "quality": 7, "ilvl": 75 },
+        { "code": "xea", "bodyLoc": 3, "quality": 7, "ilvl": 75 },
+        { "code": "bsh", "bodyLoc": 5, "quality": 7, "ilvl": 75 },
+        { "code": "zlb", "bodyLoc": 8, "quality": 7, "ilvl": 75 },
+        { "code": "tgl", "bodyLoc": 10, "quality": 7, "ilvl": 75 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-world-host-a1.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k8/k8a-a2-wp-arcane-canyon.d2s",
+      "charName": "MpHostTwo",
+      "charClass": 1,
+      "level": 70,
+      "gold": 25000,
+      "stats": [[0, 65], [1, 80], [3, 250]],
+      "skills": [[37, 5], [42, 5], [47, 15], [53, 15], [61, 15], [64, 15], [65, 10]],
+      "unequip": [1, 3, 4, 5, 8, 10],
+      "difficulty": 0,
+      "act": 1,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 40, 48, 42, 57, 43, 44, 52, 74, 46],
+      "questWords": { "6": 1, "7": 1 },
+      "items": [
+        { "code": "uap", "bodyLoc": 1, "quality": 7, "ilvl": 75 },
+        { "code": "xea", "bodyLoc": 3, "quality": 7, "ilvl": 75 },
+        { "code": "bsh", "bodyLoc": 5, "quality": 7, "ilvl": 75 },
+        { "code": "zlb", "bodyLoc": 8, "quality": 7, "ilvl": 75 },
+        { "code": "tgl", "bodyLoc": 10, "quality": 7, "ilvl": 75 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-world-host-a2.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k8/k8a-a3-wp-kurast-trav.d2s",
+      "charName": "MpHostThree",
+      "charClass": 1,
+      "level": 70,
+      "gold": 25000,
+      "stats": [[0, 65], [1, 80], [3, 250]],
+      "skills": [[37, 5], [42, 5], [47, 15], [53, 15], [61, 15], [64, 15], [65, 10]],
+      "unequip": [1, 3, 4, 5, 8, 10],
+      "difficulty": 0,
+      "act": 2,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 40, 75, 76, 77, 78, 79, 80, 81, 83, 101],
+      "questWords": { "6": 1, "7": 1, "14": 1, "15": 1 },
+      "items": [
+        { "code": "uap", "bodyLoc": 1, "quality": 7, "ilvl": 75 },
+        { "code": "xea", "bodyLoc": 3, "quality": 7, "ilvl": 75 },
+        { "code": "bsh", "bodyLoc": 5, "quality": 7, "ilvl": 75 },
+        { "code": "zlb", "bodyLoc": 8, "quality": 7, "ilvl": 75 },
+        { "code": "tgl", "bodyLoc": 10, "quality": 7, "ilvl": 75 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-world-host-a3.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k8/k8b-a4-fresh.d2s",
+      "charName": "MpHostFour",
+      "charClass": 1,
+      "level": 70,
+      "gold": 25000,
+      "stats": [[0, 65], [1, 80], [3, 250]],
+      "skills": [[37, 5], [42, 5], [47, 15], [53, 15], [61, 15], [64, 15], [65, 10]],
+      "unequip": [1, 3, 4, 5, 8, 10],
+      "difficulty": 0,
+      "act": 3,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 106, 107],
+      "questWords": { "6": 1, "7": 1, "14": 1, "15": 1, "22": 1, "23": 1 },
+      "items": [
+        { "code": "uap", "bodyLoc": 1, "quality": 7, "ilvl": 75 },
+        { "code": "xea", "bodyLoc": 3, "quality": 7, "ilvl": 75 },
+        { "code": "bsh", "bodyLoc": 5, "quality": 7, "ilvl": 75 },
+        { "code": "zlb", "bodyLoc": 8, "quality": 7, "ilvl": 75 },
+        { "code": "tgl", "bodyLoc": 10, "quality": 7, "ilvl": 75 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-world-host-a4.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/k8/k8b-a5-wp-ancients.d2s",
+      "charName": "MpHostFive",
+      "charClass": 1,
+      "level": 70,
+      "gold": 25000,
+      "stats": [[0, 65], [1, 80], [3, 250]],
+      "skills": [[37, 5], [42, 5], [47, 15], [53, 15], [61, 15], [64, 15], [65, 10]],
+      "unequip": [1, 3, 4, 5, 8, 10],
+      "difficulty": 0,
+      "act": 4,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 118, 129],
+      "questWords": { "6": 1, "7": 1, "14": 1, "15": 1, "22": 1, "23": 1, "26": 1, "28": 1 },
+      "items": [
+        { "code": "uap", "bodyLoc": 1, "quality": 7, "ilvl": 75 },
+        { "code": "xea", "bodyLoc": 3, "quality": 7, "ilvl": 75 },
+        { "code": "bsh", "bodyLoc": 5, "quality": 7, "ilvl": 75 },
+        { "code": "zlb", "bodyLoc": 8, "quality": 7, "ilvl": 75 },
+        { "code": "tgl", "bodyLoc": 10, "quality": 7, "ilvl": 75 },
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" },
+        { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }, { "code": "rvl" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/mp/mp-world-host-a5.d2s"
+    }
+  ]
+}

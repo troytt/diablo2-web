@@ -1,0 +1,86 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charName": "MpSorc",
+      "charClass": 1,
+      "level": 25,
+      "gold": 5000,
+      "stats": [
+        [1, 40],
+        [3, 40]
+      ],
+      "skills": [
+        [36, 10],
+        [47, 14]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "r01" },
+        { "code": "mp1" },
+        { "code": "mp1" },
+        { "code": "hp1" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-mp-sorc-host.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-paladin-l1.d2s",
+      "charName": "MpPal",
+      "charClass": 3,
+      "level": 12,
+      "gold": 3000,
+      "stats": [
+        [0, 10]
+      ],
+      "skills": [
+        [97, 5],
+        [98, 5]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {},
+      "items": [
+        { "code": "r02" },
+        { "code": "hp1" },
+        { "code": "hp1" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-mp-pal-guest.d2s"
+    },
+    {
+      "baseSave": "tests/fixtures/oracle/saves/a1-sorceress-l1.d2s",
+      "charName": "MpHost",
+      "charClass": 1,
+      "level": 25,
+      "gold": 5000,
+      "stats": [
+        [1, 40],
+        [3, 40]
+      ],
+      "skills": [
+        [36, 10],
+        [47, 14]
+      ],
+      "difficulty": 0,
+      "act": 0,
+      "mapSeed": 12345,
+      "unlockWaypointAreaIds": [1],
+      "questWords": {
+        "2": 1
+      },
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "mp1" },
+        { "code": "mp1" },
+        { "code": "hp1" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k9/k9-mp-sorc-a1q2done.d2s"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "stock113c": true,
+  "d2serverIni": false,
+  "source": "D2GSSendClientChatMessage via d2gsprobe.exe serve (unmodified d2server.dll + D2Game.dll)",
+  "cases": [
+    {
+      "chatType": 4,
+      "color": 4,
+      "senderName": "Server",
+      "message": "Hello realm broadcast!",
+      "apiReturnLen": 40,
+      "queue": 1,
+      "wireLen": 62,
+      "wireHex": "260400020000000004005365727665720048656c6c6f207265616c6d2062726f61646361737421008a010a000000670a00000001b1165f110100074b0005"
+    },
+    {
+      "chatType": 2,
+      "color": 1,
+      "senderName": "Admin",
+      "message": "Maintenance in 5m",
+      "apiReturnLen": 34,
+      "queue": 1,
+      "wireLen": 34,
+      "wireHex": "2602000200000000010041646d696e004d61696e74656e616e636520696e20356d00"
+    },
+    {
+      "chatType": 1,
+      "color": 0,
+      "senderName": "System",
+      "message": "General notice",
+      "apiReturnLen": 32,
+      "queue": 1,
+      "wireLen": 32,
+      "wireHex": "2601000200000000000053797374656d0047656e6572616c206e6f7469636500"
+    }
+  ]
+}

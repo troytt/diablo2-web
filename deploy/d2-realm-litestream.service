@@ -1,0 +1,65 @@
+# Hardened systemd service unit for Litestream continuous SQLite WAL replication
+# on the Diablo II 1.13c Closed-Realm Server Control Plane host.
+#
+# Install path:
+#   /etc/systemd/system/d2-realm-litestream.service
+#
+# Companion files (outside repo):
+#   /etc/d2-realm/litestream.yml  (copied from deploy/litestream.example.yml, root:d2realm 0640)
+#   /etc/d2-realm/litestream.env  (owned root:root, mode 0600, holding
+#                                  LITESTREAM_ACCESS_KEY_ID and LITESTREAM_SECRET_ACCESS_KEY)
+#
+# Shutdown ordering guarantee (CRITICAL):
+#   Declares Before=d2-realm.service (and intentionally omits reverse ordering or
+#   coupled stop triggers). systemd stops units in reverse startup order, ensuring
+#   d2-realm.service stops FIRST and completes its graceful shutdown save flush
+#   into SQLite WAL while Litestream stays alive to replicate those final WAL
+#   frames to S3/OSS before Litestream itself terminates.
+#
+# Co-location requirement:
+#   Must run on the SAME Control Plane host as d2-realm.service under User=d2realm
+#   against local POSIX storage at /srv/d2-realm/data.
+
+[Unit]
+Description=Litestream SQLite WAL Replication for Diablo II 1.13c Closed-Realm Server
+After=network-online.target
+Wants=network-online.target
+Before=d2-realm.service
+
+[Service]
+Type=simple
+User=d2realm
+Group=d2realm
+# Root-only env file (chown root:root, chmod 0600) holding LITESTREAM_ACCESS_KEY_ID and
+# LITESTREAM_SECRET_ACCESS_KEY, loaded by systemd prior to privilege drop.
+EnvironmentFile=/etc/d2-realm/litestream.env
+ExecStart=/usr/local/bin/litestream replicate -config /etc/d2-realm/litestream.yml
+
+# Keep Litestream running continuously to avoid unbounded SQLite WAL growth when
+# sqliteWalAutocheckpoint=0 is configured on d2-realm.service.
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+LimitNOFILE=65536
+UMask=0077
+
+# Least-privilege & filesystem sandboxing (aligned with deploy/d2-realm.service)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectControlGroups=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ReadWritePaths=/srv/d2-realm/data
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+# Structured logs to journald
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=d2-realm-litestream
+
+[Install]
+WantedBy=multi-user.target

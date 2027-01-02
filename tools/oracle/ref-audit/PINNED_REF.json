@@ -1,0 +1,30 @@
+{
+  "schema": "d2w-ref-audit-pin-v1",
+  "targetRevision": "1.14d",
+  "originalBinarySha1": "af0ea93d2a652ceb11ac01ee2e4ae1ef613444c2",
+  "repoUrl": "https://github.com/jaenster/redivivus.git",
+  "pinnedCommit": "7accf8325fa12892f5bbf6a3b180884cfc39ab0b",
+  "ghidraDbVersion": "v2139",
+  "modules": [
+    "D2Game",
+    "D2Common",
+    "D2Client",
+    "D2Win",
+    "D2CMP",
+    "D2Sound",
+    "D2gfx",
+    "D2Lang"
+  ],
+  "dllFilenames": {
+    "D2Game": "D2Game.dll",
+    "D2Common": "D2Common.dll",
+    "D2Client": "D2Client.dll",
+    "D2Net": "D2Net.dll",
+    "D2Win": "D2Win.dll",
+    "D2CMP": "D2CMP.dll",
+    "D2Sound": "D2sound.dll",
+    "D2gfx": "D2gfx.dll",
+    "D2Lang": "D2Lang.dll"
+  },
+  "note": "External read-only reference only; local v1.13c native DLLs are the sole authoritative ground truth."
+}

@@ -1,0 +1,76 @@
+{
+  "host": "127.0.0.1",
+  "port": 8443,
+  "tls": false,
+  "dataDir": "/srv/d2-realm/data",
+  "drlgBundleDir": "/opt/diablo2-web/public/act-packs/tiles",
+  "realmInfo": {
+    "id": 1,
+    "title": "Classic 1.13c",
+    "description": "Closed Realm (1.13c)"
+  },
+  "defaultChatChannel": "Diablo II",
+  "corsAllowedOrigins": [
+    "https://realm.example.com"
+  ],
+  "trustProxy": true,
+  "trustedProxyHops": 1,
+  "logLevel": "info",
+  "workerMode": "thread",
+  "maxGamesPerWorker": 6,
+  "maxWorkers": 8,
+  "minWorkers": 1,
+  "maxGames": 1000,
+  "maxCharsPerAccount": 8,
+  "maxBackupsPerChar": 20,
+  "persistSessions": false,
+  "tickIntervalMs": 40,
+  "periodicSaveIntervalMs": 300000,
+  "saveRetryDelaysMs": [
+    50,
+    200,
+    500
+  ],
+  "shutdownSaveTimeoutMs": 15000,
+  "maxConsecutiveWorkerCrashes": 5,
+  "workerHealthyResetMs": 10000,
+  "enableBattleNetEvents": false,
+  "ladderSeasonStart": {
+    "lo": 0,
+    "hi": 0
+  },
+  "limits": {
+    "maxHttpBodyBytes": 65536,
+    "maxChatFrameBytes": 8192,
+    "maxGamePayloadBytes": 65536,
+    "maxWsOutboundBufferBytes": 1048576,
+    "maxConnectionsPerIp": 2000,
+    "maxGlobalConnections": 2000,
+    "rateLimit": {
+      "register": {
+        "maxRequests": 5,
+        "windowMs": 60000,
+        "burst": 5
+      },
+      "login": {
+        "maxRequests": 15,
+        "windowMs": 60000,
+        "burst": 10
+      },
+      "api": {
+        "maxRequests": 120,
+        "windowMs": 60000,
+        "burst": 40
+      }
+    }
+  },
+  "admin": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 9090,
+    "allowNonLocalhostAdmin": false,
+    "actorHeader": "x-admin-actor",
+    "maxSaveImportBytes": 32768,
+    "maxFailedAuthPerMinute": 30
+  }
+}

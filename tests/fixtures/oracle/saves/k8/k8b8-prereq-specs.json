@@ -1,0 +1,63 @@
+{
+  "specs": [
+    {
+      "baseSave": "tests/fixtures/oracle/saves/sorceress-l40-elemental.d2s",
+      "charClass": 1,
+      "difficulty": 0,
+      "act": 4,
+      "unlockWaypointAreaIds": [1, 40, 75, 103, 109, 111, 112, 113, 115, 117, 118, 129],
+      "questWords": {
+        "6": 1,
+        "7": 1,
+        "14": 1,
+        "15": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "28": 1,
+        "39": 1,
+        "40": 0
+      },
+      "items": [
+        { "code": "tbk", "quantity": 20 },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "rvl" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "mp5" },
+        { "code": "hp5" },
+        { "code": "hp5" },
+        { "code": "hp5" },
+        { "code": "hp5" },
+        { "code": "hp5" },
+        { "code": "hp5" }
+      ],
+      "outPath": "tests/fixtures/oracle/saves/k8/k8b-a5-baal-ready.d2s"
+    }
+  ]
+}
